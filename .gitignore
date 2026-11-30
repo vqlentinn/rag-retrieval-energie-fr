@@ -1,0 +1,26 @@
+# Environnements et caches Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Journaux d'exécution
+run.log
+*.log
+
+# Fichiers intermédiaires LaTeX (le PDF compilé est versionné)
+rapport/*.aux
+rapport/*.bbl
+rapport/*.blg
+rapport/*.out
+rapport/*.toc
+rapport/*.synctex.gz
+rapport/*.fls
+rapport/*.fdb_latexmk
+
+# Système et éditeurs
+.DS_Store
+.idea/
+.vscode/
+
+# Restes de téléchargement Hugging Face (non utilisés par le notebook)
+data/raw/

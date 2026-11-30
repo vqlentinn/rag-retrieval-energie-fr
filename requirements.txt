@@ -1,0 +1,17 @@
+# Versions utilisées pour les résultats du rapport (Python 3.12)
+numpy==2.5.5
+pandas==3.1.1
+pyarrow==26.0.1
+scipy==1.18.1
+scikit-learn==1.9.1
+statsmodels==0.15.0
+matplotlib==3.11.2
+tqdm==4.70.1
+huggingface_hub==2.4.0
+spacy==3.8.18
+torch==2.15.0
+transformers==5.24.0
+sentence-transformers==6.3.0
+jupyter==1.1.1
+nbconvert==7.17.2
+ipykernel==7.4.0
