@@ -1,0 +1,405 @@
+% =============================================================================
+% Note de recherche UE16 TAL — Master Management & IA, Dauphine-PSL (2026)
+% Compilation : pdflatex + bibtex (PLMlatex / Overleaf) ou `tectonic main.tex`.
+% Sur PLMlatex : téléverser aussi le dossier figures/ du projet (même niveau que main.tex).
+% Tous les chiffres proviennent du notebook RAG_Energie_FR.ipynb.
+% =============================================================================
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage{siunitx}
+\sisetup{output-decimal-marker={,}, group-separator={\,}}
+\usepackage{enumitem}
+\setlist{itemsep=1pt,topsep=3pt}
+
+\graphicspath{{../figures/}{figures/}}
+
+\newcommand{\ndcg}{nDCG@10}
+\newcommand{\best}[1]{\textbf{#1}}
+
+\title{\textbf{Quand les mots ne suffisent plus}\\[2pt]
+\large Recherche lexicale, dense et hybride pour le RAG sur des rapports énergétiques français :\\
+décalage de vocabulaire, transfert interlingue et coût de la réécriture par LLM}
+\author{Valentin Proux \quad\&\quad Constantin Beraud\\ \small Master Management \& IA, Université Paris Dauphine-PSL\\
+\small UE16 Traitement Automatique du Langage --- A. Bourgois}
+\date{18 décembre 2026}
+
+\begin{document}
+\maketitle
+
+% -----------------------------------------------------------------------------
+\begin{abstract}
+La qualité d'un système de RAG dépend d'abord de son étape de recherche : une page non retrouvée ne peut pas être citée par le modèle de langue. Sur un corpus technique français, on ne sait pas a priori si la recherche lexicale ou la recherche dense l'emporte. Nous comparons de façon contrôlée une quinzaine de systèmes (TF-IDF, BM25, trois encodeurs denses, des hybrides, un reranker et trois réécritures par un LLM local) sur ViDoRe~v3 Energy : 2\,225 pages de rapports publics et 308 requêtes posées en six langues, avec séparation dev/test, intervalles bootstrap et tests appariés. L'hybride BM25 + Solon (\ndcg{} 0,610) fait jeu égal avec le reranker (0,622, $p=0{,}36$) pour une latence 170 fois plus faible ; l'avantage du dense s'explique par le recouvrement lexical requête/page, avec un croisement des courbes, et ces conclusions tiennent sur 20 séparations ; ce recouvrement ne se prédit toutefois pas avant la recherche, ce qui justifie de fusionner plutôt que de choisir. En interlingue, l'effondrement d'un encodeur s'explique par la hubness ($\rho=-0{,}93$), et la corriger (CSLS) récupère jusqu'à 9 points. Régler le poids de l'hybride pour chaque langue récupère jusqu'à 14 points de \ndcg{} sans coût. Traduire la requête avec un LLM local en ajoute 3 à 6, soit jusqu'à 21 points au total, et égale le reranker pour une latence deux fois plus faible. En français, en revanche, HyDE et la décomposition n'apportent aucun gain significatif. Nous en tirons un guide de décision coût/performance pour le RAG en français.
+\end{abstract}
+
+% -----------------------------------------------------------------------------
+\section{Introduction}
+\label{sec:intro}
+
+Les systèmes de génération augmentée par la recherche (RAG) sont devenus la façon standard de brancher un grand modèle de langue sur la documentation d'une organisation. Leur chaîne comporte deux étapes : retrouver les passages utiles, puis générer une réponse à partir de ces passages. La seconde ne peut pas compenser les échecs de la première : si la bonne page n'est pas retrouvée, le modèle répond sans source ou invente. Le choix de la méthode de recherche est donc une décision structurante. Nous l'étudions sur un domaine où elle est particulièrement délicate : les rapports publics français sur l'énergie (SDES, CRE, Programmation pluriannuelle de l'énergie\ldots), riches en sigles (TURPE, ARENH, GNL), en chiffres et en tableaux.
+
+Deux familles de méthodes s'opposent. La recherche \emph{lexicale} (TF-IDF, BM25), dans le prolongement du modèle sac-de-mots, compare les mots de la requête à ceux des documents : elle est rapide, peu coûteuse et interprétable, mais elle échoue dès que la requête et le document n'emploient pas les mêmes mots, ce que \citet{furnas1987vocabulary} ont appelé le \emph{vocabulary problem}. La recherche \emph{dense}, héritière de l'hypothèse distributionnelle, compare des plongements de phrases : elle capte la paraphrase et la synonymie, mais elle est plus coûteuse, moins interprétable et réputée fragile sur les entités et les nombres. Le banc d'essai BEIR \citep{thakur2021beir} a d'ailleurs montré que BM25 reste une référence difficile à battre hors du domaine d'entraînement. Le choix d'une méthode relève donc d'un compromis entre performance, coût et souveraineté, et c'est ce compromis que nous cherchons à objectiver.
+
+Nous posons cinq questions. \textbf{RQ1} : quelle est la performance comparée des méthodes lexicales, denses, hybrides et avec reranking sur des requêtes françaises, et à quel coût ? \textbf{RQ2} : le recouvrement lexical entre une requête et sa page pertinente explique-t-il l'écart entre recherche dense et lexicale ? \textbf{RQ3} : comment les performances varient-elles selon le type, le format et l'origine des requêtes, et la modalité des pages ? \textbf{RQ4} : que devient chaque méthode lorsque la même requête est posée dans une autre langue ? \textbf{RQ5} : une réécriture de la requête par un LLM améliore-t-elle la recherche, et à quel coût ?
+
+Nos contributions sont les suivantes :
+\begin{itemize}
+\item un banc d'essai contrôlé et reproductible sur un corpus technique français, avec séparation dev/test sans fuite entre langues, intervalles de confiance bootstrap, tests appariés corrigés et une vérification sur 20 séparations ;
+\item une analyse requête par requête montrant que le recouvrement lexical explique l'écart dense $-$ BM25, avec un croisement des courbes : le dense gagne quand les mots diffèrent, BM25 quand ils coïncident ;
+\item l'identification de la hubness comme mécanisme de l'effondrement interlingue d'un encodeur : corrélation ($\rho=-0{,}93$ entre hubness et performance) puis intervention (la corriger rend jusqu'à 9 points, d'autant plus que la hubness initiale est forte) ;
+\item une évaluation coût/bénéfice de trois réécritures par un LLM local, face à une solution gratuite (un poids de fusion par langue) : la traduction reste rentable en interlingue, HyDE et la décomposition ne le sont pas en français ;
+\item un résultat négatif instructif : l'oracle qui choisit le meilleur système par requête laisse 5 points de marge, mais un routeur appris ne sait pas prédire ce choix (AUC 0,47), ce qui justifie de fusionner plutôt que de choisir.
+\end{itemize}
+
+% -----------------------------------------------------------------------------
+\section{Travaux connexes}
+\label{sec:related}
+
+\paragraph{Recherche lexicale et dense.} BM25 \citep{robertson2009bm25} reste la référence lexicale. Les encodeurs denses ont été popularisés par DPR \citep{karpukhin2020dpr}, puis déclinés en modèles multilingues entraînés par contraste comme E5 \citep{wang2024me5} et BGE-M3 \citep{chen2024bgem3}. BEIR \citep{thakur2021beir} a montré que leur avantage se réduit, voire s'inverse, hors domaine. Les évaluations en français sur des domaines techniques restent rares ; nous en proposons une, avec une analyse de \emph{quand} chaque famille gagne.
+
+\paragraph{Hybridation et reranking.} La fusion des rangs (RRF) \citep{cormack2009rrf} et la combinaison linéaire de scores sont les deux façons usuelles d'hybrider. Les cross-encoders \citep{nogueira2019passage} réordonnent ensuite les meilleurs candidats. Ces travaux rapportent surtout des gains ; nous mesurons aussi ce qu'ils coûtent en latence.
+
+\paragraph{Interlingue et hubness.} En grande dimension, certains points deviennent les plus proches voisins d'un nombre anormal d'autres points : ce sont des \emph{hubs} \citep{radovanovic2010hubs}. Le phénomène a été documenté pour les plongements multilingues et la recherche de plus proches voisins \citep{dinu2015hubness}, et des corrections comme CSLS ont été proposées pour l'induction de lexiques bilingues \citep{lample2018word}. Nous relions quantitativement la hubness à la chute de performance d'un encodeur selon la langue de la requête, puis nous testons sa correction en recherche.
+
+\paragraph{Réécriture de requête par LLM.} HyDE \citep{gao2023hyde} fait rédiger un document hypothétique dont on cherche les voisins ; query2doc \citep{wang2023query2doc} l'adapte à BM25 ; la décomposition en sous-questions \citep{press2023selfask} cible les questions composites. Nous évaluons ces trois idées, plus la traduction, avec un LLM exécuté localement et en tenant compte de leur coût.
+
+\paragraph{Corpus.} ViDoRe~v3 \citep{loison2026vidore} a été conçu pour la recherche visuelle de documents. Nous n'en utilisons que le texte extrait des pages, ce qui en fait un banc d'essai de recherche textuelle sur des documents réels, avec des métadonnées de requêtes rarement disponibles.
+
+% -----------------------------------------------------------------------------
+\section{Données}
+\label{sec:data}
+
+Le sous-ensemble Energy de ViDoRe~v3 rassemble 41 rapports publics français (Tab.~\ref{tab:data}), soit 2\,225 pages dont nous utilisons le texte au format Markdown issu de l'OCR. Les 308 requêtes existent en six langues (français, espagnol, italien, portugais, anglais, allemand) : la requête $i$ en français correspond exactement à sa traduction dans chaque autre langue, avec les mêmes jugements de pertinence. Ce parallélisme offre un contrôle parfait pour RQ4 : seule la langue change. Les jugements sont gradués (1 = partiellement pertinent, 2 = pertinent), avec 3,6 pages pertinentes par requête en moyenne. Chaque requête porte des métadonnées : un ou plusieurs types (extractive, numérique, ouverte, énumérative, comparaison, booléenne, multi-sauts), un format (question, instruction, mots-clés), la modalité de la page visée (texte, tableau, graphique, infographie) et son origine (194 requêtes humaines, 114 synthétiques).
+
+\begin{table}[h]
+\centering\small
+\caption{Corpus ViDoRe~v3 Energy (texte OCR, licence CC-BY-4.0).}
+\label{tab:data}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lr@{\hspace{1.2em}}lr}
+\toprule
+Documents & 41 & Requêtes uniques & 308 \\
+Pages & \num{2225} & Langues de requête & 6 \\
+Mots (corpus) & \num{878389} & Requêtes humaines / synthétiques & 194 / 114 \\
+Mots par page (médiane, IQR) & 401 (248--539) & Mots par requête FR (médiane) & 18 \\
+Pages quasi vides exclues & 87 (3,9\,\%) & Pages pertinentes par requête & 3,58 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Environ 4\,\% des pages contiennent moins de 20 mots après nettoyage : couvertures, pages blanches, colophons ou figures sans légende reconnue. Elles n'apportent aucune information interrogeable, et nous les excluons de l'index pour tous les systèmes, selon un seuil fixé avant toute évaluation. Un contrôle a posteriori confirme qu'aucune de ces 87 pages n'est jugée pertinente pour une requête.
+
+% -----------------------------------------------------------------------------
+\section{Méthodes}
+\label{sec:methods}
+
+\subsection{Systèmes de recherche}
+
+\paragraph{Lexical.} Pages et requêtes sont analysées avec spaCy (\texttt{fr\_core\_news\_sm}) : passage en minuscules, suppression des accents, de la ponctuation et des mots vides, conservation des nombres. On obtient deux vues : les formes et les lemmes. Nous évaluons TF-IDF (cosinus) sur chaque vue et sur les n-grammes de caractères de 3 à 5, puis BM25 \citep{robertson2009bm25}, implémenté en matrice creuse :
+\[
+\text{BM25}(q,d) = \sum_{t \in q} \text{idf}(t)\,\frac{f(t,d)\,(k_1+1)}{f(t,d) + k_1\left(1-b+b\,\frac{|d|}{\overline{|d|}}\right)},
+\]
+où $f(t,d)$ est la fréquence du terme $t$ dans $d$. Les paramètres $k_1$ et $b$ sont réglés sur le dev.
+
+\paragraph{Dense.} Nous comparons trois encodeurs : multilingual-e5-base (278\,M paramètres, multilingue et compact), BGE-M3 (568\,M, multilingue) et Solon-embeddings-large (560\,M, spécialisé en français). Les pages dépassent souvent la fenêtre des encodeurs. Nous les découpons donc en passages de 200 mots avec un pas de 150, et le score d'une page est le maximum des scores de ses passages. Une ablation sur e5 justifie ce choix : encoder la page tronquée fait chuter le \ndcg{} de 0,493 à 0,436.
+
+\paragraph{Hybride et reranking.} Nous testons la fusion RRF ($k=60$) et une combinaison convexe des scores normalisés par requête (min-max) : $s = \alpha\,\tilde s_{\text{dense}} + (1-\alpha)\,\tilde s_{\text{BM25}}$, avec $\alpha$ réglé sur le dev ($\alpha^\star=0{,}7$). Le reranker est le cross-encoder BGE-reranker-v2-m3, appliqué aux 30 premiers candidats de l'hybride ; on lui présente le passage le mieux classé de chaque page candidate.
+
+\subsection{Réécriture de requête par un LLM local (RQ5)}
+
+Les réécritures sont produites par Qwen2.5-7B-Instruct, quantifié en 4 bits et servi localement par Ollama : aucune requête ne quitte la machine, ce qui répond au critère de souveraineté. Le décodage est glouton (température 0, graine fixée) et les sorties sont mises en cache. Trois réécritures sont évaluées. (a)~La \emph{traduction} vers le français des requêtes étrangères. (b)~\emph{HyDE} : le LLM rédige un court extrait de rapport qui répondrait à la question ; côté dense, on cherche avec la moyenne normalisée des plongements de la requête et de cet extrait \citep{gao2023hyde} ; côté BM25, on suit query2doc \citep{wang2023query2doc}, avec la requête répétée cinq fois puis concaténée à l'extrait. (c)~La \emph{décomposition} en une à trois sous-requêtes, chacune cherchée avec l'hybride ; les classements sont fusionnés par RRF avec celui de la requête d'origine. Aucune réécriture n'introduit de nouvel hyperparamètre : $\alpha$, $k_1$ et $b$ restent ceux choisis sur le dev. Les consignes figurent en annexe~\ref{app:prompts}.
+
+\subsection{Protocole d'évaluation}
+
+\paragraph{Séparation.} Les 308 requêtes sont réparties en 30\,\% de dev et 70\,\% de test (92 / 216) \emph{par identifiant de requête}, de façon commune aux six langues : aucune traduction d'une requête de test ne sert au réglage. Tous les choix (vue et paramètres de BM25, encodeur retenu, $\alpha$) sont faits sur le dev français. Sur le dev, BM25 sur les formes devance BM25 sur les lemmes de 0,004 (IC 95\,\% de l'écart $[-0{,}032 ; 0{,}039]$, $p=0{,}83$). Cet écart est dans le bruit, et nous retenons les lemmes par cohérence avec la mesure de recouvrement de RQ2 ; la section~\ref{sec:robust} montre qu'une sélection stricte sur le dev choisit d'ailleurs les lemmes dans 18 séparations sur 20.
+
+\paragraph{Métriques et statistiques.} La métrique principale est le \ndcg{} gradué ; nous rapportons aussi Recall@\{10, 100\} et MRR@10. Les intervalles de confiance à 95\,\% sont obtenus par bootstrap (\num{10000} tirages). Les systèmes sont comparés par un test de permutation apparié (inversion de signe des différences par requête), avec correction de Holm pour les comparaisons multiples.
+
+\paragraph{Coût.} Nous mesurons le temps d'indexation et la latence médiane par requête, à chaud et une requête à la fois, sur un ordinateur portable Apple (GPU intégré, MPS, sur secteur), ainsi que le nombre de tokens pour le LLM.
+
+\paragraph{Recouvrement lexical (RQ2).} Pour une requête $q$ d'ensemble de lemmes pleins $L(q)$ et une page pertinente de gain maximal $d^\star$, on définit $o(q) = |L(q) \cap L(d^\star)| / |L(q)|$ (maximum sur les pages $d^\star$ ex aequo). On relie $o(q)$ à l'écart $\Delta(q) = \ndcg_{\text{dense}}(q) - \ndcg_{\text{BM25}}(q)$ par une corrélation de Spearman puis par une régression linéaire avec erreurs robustes HC3, en contrôlant le format, l'origine et la longueur de la requête.
+
+\paragraph{Hubness.} Pour chaque système et chaque langue, $N_{10}(d)$ compte le nombre de requêtes dont la page $d$ figure dans le top~10. L'asymétrie (\emph{skewness}) de la distribution de $N_{10}$ mesure la hubness \citep{radovanovic2010hubs} ; nous rapportons aussi la part des top-1 captée par les cinq plus gros hubs.
+
+% -----------------------------------------------------------------------------
+\section{Résultats}
+\label{sec:results}
+
+\subsection{RQ1 --- Lexical, dense, hybride : performance et coût}
+
+\begin{table}[t]
+\centering\small
+\caption{Requêtes françaises, split test ($n=216$). IC 95\,\% bootstrap. Latence médiane par requête, à chaud. $^\dagger$ : différence non significative avec le meilleur système (permutation appariée, Holm, 5\,\%).}
+\label{tab:main}
+\setlength{\tabcolsep}{4pt}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccrr}
+\toprule
+Système & \ndcg & IC 95\,\% & R@10 & R@100 & MRR@10 & Index (s) & ms/req. \\
+\midrule
+Hybride + reranker & \best{0,622} & [0,577 ; 0,665] & 0,693 & 0,930 & \best{0,707} & 1\,770 & 5\,635 \\
+Hybride convexe ($\alpha=0{,}7$)$^\dagger$ & 0,610 & [0,566 ; 0,652] & \best{0,697} & \best{0,930} & 0,670 & 1\,770 & 33 \\
+Hybride RRF$^\dagger$ & 0,597 & [0,553 ; 0,640] & 0,694 & 0,930 & 0,649 & 1\,770 & 33 \\
+\midrule
+Dense BGE-M3 & 0,575 & [0,528 ; 0,620] & 0,639 & 0,884 & 0,668 & 1\,584 & 32 \\
+Dense Solon & 0,575 & [0,529 ; 0,619] & 0,654 & 0,920 & 0,645 & 1\,770 & 33 \\
+Dense e5 & 0,493 & [0,446 ; 0,539] & 0,583 & 0,835 & 0,560 & 271 & 16 \\
+\quad e5, page tronquée & 0,436 & [0,389 ; 0,482] & 0,510 & 0,799 & 0,513 & 365 & 16 \\
+\midrule
+BM25 lemmes & 0,550 & [0,504 ; 0,597] & 0,635 & 0,889 & 0,602 & 0,1 & 0,012 \\
+BM25 formes & 0,535 & [0,488 ; 0,582] & 0,625 & 0,888 & 0,598 & 0,1 & \best{0,009} \\
+TF-IDF lemmes & 0,497 & [0,452 ; 0,543] & 0,617 & 0,884 & 0,531 & 0,1 & 0,012 \\
+TF-IDF formes & 0,481 & [0,435 ; 0,528] & 0,604 & 0,894 & 0,515 & 0,1 & 0,010 \\
+TF-IDF n-grammes car.\ 3--5 & 0,466 & [0,419 ; 0,511] & 0,583 & 0,874 & 0,497 & 2,4 & 0,19 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.75\linewidth]{pareto_cout_performance.png}
+\caption{Frontière de Pareto \ndcg{} / latence par requête (FR, test, échelle logarithmique).}
+\label{fig:pareto}
+\end{figure}
+
+Le tableau~\ref{tab:main} conduit à quatre constats.
+
+\emph{BM25 bien réglé est une référence solide.} Avec les lemmes, il atteint 0,550 : il bat nettement le petit encodeur e5 (0,493) et ne reste qu'à 2,5 points des grands encodeurs, pour un coût d'indexation environ \num{15000} fois inférieur (0,1~s contre 26 à 30~min). La lemmatisation apporte un gain régulier, de 1,5 point pour BM25 et pour TF-IDF. Les n-grammes de caractères, utiles en interlingue (\S\ref{sec:rq4}), sont les moins bons des systèmes lexicaux en français.
+
+\emph{L'encodeur spécialisé en français ne domine pas le multilingue.} Solon et BGE-M3 obtiennent le même score au test (0,575). Solon a été retenu parce qu'il était meilleur sur le dev (0,622 contre 0,606), mais les deux sont interchangeables, comme le confirment les 20 séparations de la section~\ref{sec:robust}.
+
+\emph{L'hybride bat ses deux composantes.} La combinaison convexe gagne 3,5 points sur Solon seul (IC de l'écart $[0{,}011 ; 0{,}059]$, $p_{\text{Holm}}=0{,}004$) et 5,9 points sur BM25 seul ($[0{,}035 ; 0{,}084]$, $p_{\text{Holm}}<0{,}001$). Le rappel à 100 le montre : 0,930 pour l'hybride, contre 0,889 et 0,920 pour ses composantes. Les deux familles retrouvent donc des pages différentes, ce que RQ2 explique. La combinaison convexe devance RRF de 1,3 point, sans différence significative.
+
+\emph{Le reranker ne paie pas sa latence.} Il ajoute 1,2 point de \ndcg{} sur l'hybride, un écart non significatif ($p=0{,}36$), pour une latence 170 fois plus élevée (5,6~s contre 33~ms). Son seul gain net porte sur le MRR (0,707 contre 0,670) : il remonte mieux la première page pertinente. Sur la frontière de Pareto (Fig.~\ref{fig:pareto}), l'hybride forme le coude : au-delà, chaque point de \ndcg{} coûte plusieurs ordres de grandeur de latence. H1 est confirmée : l'hybride domine, et le BM25 bien prétraité reste compétitif face à un petit modèle dense.
+
+\subsection{RQ2 --- Le décalage de vocabulaire explique l'avantage du dense}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.9\linewidth]{rq2_overlap.png}
+\caption{Gauche : \ndcg{} de BM25 et des encodeurs denses par quartile de recouvrement lexical entre la requête et sa page pertinente. Droite : écart Solon $-$ BM25 par requête (FR, test).}
+\label{fig:rq2}
+\end{figure}
+
+Pour les trois encodeurs, l'écart dense $-$ BM25 décroît quand le recouvrement lexical augmente ($\rho$ de Spearman : $-0{,}14$ pour e5, $-0{,}14$ pour BGE-M3, $-0{,}19$ pour Solon, tous avec $p<0{,}05$). La figure~\ref{fig:rq2} montre que les courbes \emph{se croisent}. Dans le premier quartile, où la requête partage peu de mots avec la page pertinente, Solon atteint 0,38 contre 0,27 pour BM25. Dans le dernier quartile, BM25 reprend l'avantage (0,75 contre 0,68). La régression confirme l'effet en contrôlant les autres caractéristiques de la requête : le coefficient du recouvrement vaut $-0{,}45$ (IC $[-0{,}66 ; -0{,}24]$, $p<0{,}001$), alors que le format, l'origine et la longueur ne sont pas significatifs. Le $R^2$ reste modeste (0,07) : le recouvrement est \emph{un} déterminant de l'écart, pas le seul. La difficulté intrinsèque de la question et la qualité de l'OCR jouent aussi.
+
+H2 est confirmée. Ce résultat illustre directement la limite du modèle sac-de-mots, que la représentation distributionnelle compense : le dense est utile précisément quand les mots diffèrent, et cède la place au lexical quand ils coïncident. C'est aussi ce qui explique le gain de l'hybride : chacune des deux familles couvre les requêtes où l'autre échoue.
+
+\subsection{RQ3 --- Hétérogénéité des requêtes}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{rq3_heterogeneite.png}
+\caption{\ndcg{} par type de question, modalité de la page, format et origine de la requête (FR, test ; cellules de moins de 5 requêtes masquées ; une requête peut avoir plusieurs types).}
+\label{fig:rq3}
+\end{figure}
+
+La figure~\ref{fig:rq3} stratifie les résultats. Les effectifs sont petits par cellule : ces constats sont descriptifs.
+
+\emph{Types de question.} Les questions multi-sauts (0,36--0,48) et ouvertes (0,31--0,48) sont les plus difficiles pour tous les systèmes, car leur réponse est dispersée sur plusieurs pages. BM25 est au niveau des grands encodeurs sur les questions numériques (0,66 contre 0,64 pour Solon) et booléennes, et l'hybride en tire le meilleur parti (0,70 sur les numériques, 0,72 avec le reranker).
+
+\emph{Modalité et format.} Contrairement à notre hypothèse, les pages de graphiques ne pénalisent pas la recherche (0,60 à 0,65 pour les meilleurs systèmes) : leur titre et leur légende, conservés par l'OCR, suffisent souvent. Les tableaux sont plus difficiles (0,50 à 0,57), et e5 y décroche (0,41). Le format \og{}mots-clés\fg{} ne favorise pas le lexical : les encodeurs y font au moins aussi bien que BM25. En revanche, e5 s'effondre sur les requêtes formulées comme des instructions (0,36), alors que les autres encodeurs s'y maintiennent.
+
+\emph{Origine.} Les requêtes synthétiques sont plus difficiles que les requêtes humaines pour \emph{tous} les systèmes (0,47 contre 0,60 pour BM25 ; 0,49 contre 0,62 pour Solon). Nous attendions l'inverse pour le lexical, en supposant que les requêtes générées reprendraient le vocabulaire des pages. H3 est donc largement réfutée : seul l'avantage relatif du lexical sur les questions numériques se confirme.
+
+\subsection{RQ4 --- Transfert interlingue et hubness}
+\label{sec:rq4}
+
+\begin{table}[t]
+\centering\small
+\caption{Performance relative au français (\ndcg{} dans la langue / \ndcg{} en français, test). $^\ast$ : asymétrie de la distribution de $N_{10}$, mesure de la hubness.}
+\label{tab:rq4}
+\begin{tabular}{lccccc}
+\toprule
+Système & ES & IT & PT & EN & DE \\
+\midrule
+BM25 lemmes & 0,32 & 0,28 & 0,29 & 0,09 & 0,21 \\
+TF-IDF n-grammes car.\ 3--5 & 0,66 & 0,67 & 0,67 & 0,46 & 0,47 \\
+Dense e5 & 0,91 & 0,84 & \textbf{0,60} & 0,80 & 0,83 \\
+Dense BGE-M3 & 0,97 & 0,95 & 0,96 & 0,94 & 0,90 \\
+Dense Solon & 0,95 & 0,93 & 0,91 & 0,92 & 0,89 \\
+Hybride ($\alpha=0{,}7$) & 0,85 & 0,80 & 0,81 & \textbf{0,60} & 0,71 \\
+\midrule
+Hubness e5 (asymétrie $N_{10}$)$^\ast$ & 5,9 & 5,7 & \textbf{15,2} & 9,6 & 5,3 \\
+Hubness Solon et BGE-M3$^\ast$ & \multicolumn{5}{c}{entre 2,0 et 2,4 dans toutes les langues} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Le tableau~\ref{tab:rq4} montre trois régimes. BM25 s'effondre dès que la requête n'est plus en français : il ne conserve que 9\,\% de sa performance en anglais. Les n-grammes de caractères résistent mieux pour les langues romanes, dont ils captent les mots apparentés (environ deux tiers de la performance), qu'en anglais et en allemand (moins de la moitié). H4 est confirmée, avec un gradient de distance linguistique. Les grands encodeurs multilingues perdent peu (89 à 97\,\% conservés).
+
+Le cas d'e5 en portugais fait exception : 60\,\% seulement, bien moins qu'en espagnol ou en italien. La cause est la \emph{hubness}. Avec e5, les requêtes portugaises se concentrent sur quelques pages : l'asymétrie de $N_{10}$ atteint 15,2, contre 2,1 pour Solon et BGE-M3 dans la même langue, et les cinq plus gros hubs captent 47\,\% des top-1. Sans filtrage, le principal hub est une page de garde (\og{}Note méthodologique --- Données locales d'énergie\fg{}), classée première pour 18 des 216 requêtes portugaises. Le filtrage des pages quasi vides ne suffit pas : d'autres pages prennent le relais. Sur les 24 couples encodeur $\times$ langue, la hubness est très fortement corrélée à la perte de performance ($\rho=-0{,}93$, $p=5\times10^{-11}$). La chute portugaise d'e5 relève donc de la géométrie de son espace de représentation pour cette langue, et non du contenu des pages.
+
+\paragraph{Corriger la hubness.} Une corrélation ne prouve pas la cause. Nous avons donc \emph{corrigé} la hubness et observé l'effet sur la performance. La correction CSLS \citep{lample2018word} pénalise chaque page par sa similarité moyenne avec les 10 requêtes dont elle est la plus proche : $\text{CSLS}(q,d) = 2\cos(q,d) - r(d)$. Ce terme $r(d)$ est calculé sur les seules requêtes du dev de la même langue, sans aucun jugement de pertinence. Pour e5, la performance remonte dans toutes les langues, et d'autant plus que la hubness initiale était forte (Fig.~\ref{fig:csls}) : $+8{,}9$ points en portugais (de 60\,\% à 76\,\% du français, $p_{\text{Holm}}=0{,}002$), $+5{,}4$ en anglais, $+0{,}9$ seulement en français. Sur les 18 couples encodeur $\times$ langue, le gain est corrélé à la hubness de départ ($\rho=0{,}75$, $p<0{,}001$). Pour Solon et BGE-M3, peu sujets à la hubness, la correction n'apporte rien et coûte même 1 à 2 points à Solon. Le diagnostic est donc aussi un remède ciblé : la correction ne sert que là où la hubness est forte. Elle reste partielle en portugais, où l'asymétrie ne tombe que de 15,2 à 11,8.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{hubness_csls.png}
+\caption{Effet de la correction CSLS par langue (test) : forte remontée pour e5, sujet à la hubness ; aucun gain pour Solon.}
+\label{fig:csls}
+\end{figure}
+
+Enfin, l'hybride réglé sur le français \emph{dégrade} les requêtes étrangères (60\,\% conservés en anglais, contre 92\,\% pour Solon seul) : le poids de 0,3 donné à BM25 injecte du bruit quand le lexical ne fonctionne plus. Deux remèdes sont possibles : ajuster ce poids à chaque langue, ou traduire la requête (RQ5).
+
+\subsection{RQ5 --- La réécriture par LLM paie-t-elle ?}
+
+\begin{table}[t]
+\centering\small
+\caption{Réécriture par Qwen2.5-7B local. Haut : requêtes étrangères (test), \ndcg. Bas : requêtes françaises (test) ; $p$ : permutation appariée contre l'hybride, Holm. Latence mesurée à chaud, une requête à la fois.}
+\label{tab:rq5}
+\begin{tabular}{lccccc}
+\toprule
+ & ES & IT & PT & EN & DE \\
+\midrule
+Hybride direct ($\alpha=0{,}7$, réglé sur FR) & 0,519 & 0,490 & 0,493 & 0,365 & 0,435 \\
+Hybride, $\alpha$ réglé par langue (0,8--0,9) & 0,548 & 0,544 & 0,536 & 0,509 & 0,525 \\
+Traduction $\to$ hybride & \best{0,588} & \best{0,578} & \best{0,588} & \best{0,573} & \best{0,557} \\
+Hybride + reranker & -- & -- & 0,586 & 0,567 & -- \\
+Fidélité de la traduction (Jaccard des lemmes) & 0,75 & 0,67 & 0,72 & 0,67 & 0,58 \\
+\bottomrule
+\end{tabular}
+
+\vspace{6pt}
+\begin{tabular}{lccrr}
+\toprule
+Système (FR) & \ndcg & $\Delta$ vs hybride & $p_{\text{Holm}}$ & ms/req. \\
+\midrule
+Hybride convexe & 0,610 & -- & -- & 33 \\
+HyDE hybride & 0,620 & $+0{,}010$ & 0,89 & \num{22051} \\
+Décomposition (RRF) & 0,603 & $-0{,}006$ & 0,89 & \num{9263} \\
+Hybride + reranker & 0,622 & $+0{,}012$ & 0,89 & \num{5635} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{rq5_reecriture_llm.png}
+\caption{Gauche : frontière de Pareto avec les réécritures LLM (FR, test). Droite : traduire avant de chercher (requêtes étrangères, test).}
+\label{fig:rq5}
+\end{figure}
+
+\paragraph{Traduction.} Traduire la requête en français avant de chercher est très rentable (Tab.~\ref{tab:rq5}, Fig.~\ref{fig:rq5}). Le gain sur l'hybride est significatif dans les cinq langues ($p_{\text{Holm}}<0{,}001$) et atteint 21 points en anglais (de 0,365 à 0,573). Il ne reste alors que 2 à 5 points d'écart avec les requêtes posées directement en français. Cet écart résiduel suit la fidélité de la traduction, mesurée par le recouvrement de ses lemmes avec la requête française d'origine : l'allemand, le moins fidèle (0,58), garde le plus grand écart (5,3 points). On retrouve le décalage de vocabulaire de RQ2, introduit cette fois par la traduction. Ce gain se décompose. Une partie ne demande aucun LLM : régler $\alpha$ sur le dev de chaque langue (il monte à 0,8--0,9, donc presque tout le poids au dense) récupère déjà de 2,8 à 14,4 points, significativement dans les cinq langues. La traduction ajoute ensuite 3,2 à 6,4 points par-dessus, de façon significative sauf en allemand ($p_{\text{Holm}}=0{,}06$). En anglais, sur les 21 points gagnés, environ deux tiers viennent du réglage de $\alpha$ et un tiers de la traduction. La traduction égale le reranker en portugais et en anglais, pour une latence deux fois plus faible (2,6~s contre 5,6~s par requête), et elle profite aussi à l'encodeur seul (+1,2 à 2,9 points), Solon étant spécialisé en français.
+
+\paragraph{Requêtes françaises.} Ici, aucune réécriture n'apporte de gain significatif. HyDE améliore l'encodeur seul de 1,8 point, mais l'hybride d'un point seulement : BM25 capte déjà une partie de ce que le document hypothétique apporte. La décomposition ne gagne rien en moyenne et \emph{nuit} aux questions multi-sauts ($-3{,}5$ points, $n=23$), alors même que 128 requêtes sur 216 ont été découpées : les sous-requêtes perdent le contexte qui relie les deux informations cherchées. Ces réécritures coûtent 280 à 670 fois la latence de l'hybride. H5 est donc confirmée pour le rapport coût/bénéfice et pour l'interlingue, mais réfutée pour les questions multi-sauts. Les latences du LLM sont à lire avec prudence : celle de HyDE (22~s) a été mesurée sur une machine bridée thermiquement après plusieurs heures de calcul (7~s mesurées à froid). La conclusion n'en dépend pas.
+
+\subsection{Robustesse : 20 séparations dev/test}
+\label{sec:robust}
+
+\begin{table}[t]
+\centering\small
+\caption{Toute la sélection (vue de BM25, $k_1$, $b$, encodeur, $\alpha$) refaite sur le dev pour 20 séparations (graines 0 à 19) ; résultats sur le test français correspondant.}
+\label{tab:robust}
+\begin{tabular}{lc}
+\toprule
+\ndcg{} hybride (moyenne $\pm$ écart-type) & 0,628 $\pm$ 0,015 \\
+\ndcg{} dense / BM25 & 0,586 $\pm$ 0,012 \;/\; 0,562 $\pm$ 0,012 \\
+Hybride $>$ dense, significatif ($p<0{,}05$) & 20 / 20 \\
+Hybride $>$ BM25, significatif & 20 / 20 \\
+Dense $>$ BM25 (en moyenne) & 19 / 20 \\
+RQ2 : $\rho < 0$ (dont significatif) & 20 / 20 (18 / 20) ; $\bar\rho = -0{,}19$ \\
+Choix sur le dev : vue BM25 lemmes / formes & 18 / 2 \\
+Choix sur le dev : encodeur Solon / BGE-M3 ; $\alpha$ & 12 / 8 ; 0,6 à 0,8 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.85\linewidth]{robustesse_graines.png}
+\caption{Distribution sur 20 séparations : \ndcg{} des trois familles (gauche) et $\rho$ de RQ2 (droite).}
+\label{fig:robust}
+\end{figure}
+
+Les résultats précédents reposent sur une seule séparation dev/test. Nous avons donc refait toute la chaîne de sélection sur 20 autres séparations (Tab.~\ref{tab:robust}, Fig.~\ref{fig:robust}). Les conclusions de RQ1 et RQ2 tiennent : l'hybride bat significativement le dense et BM25 dans les 20 cas ; le dense devance BM25 dans 19 cas ; l'effet du recouvrement lexical est négatif dans les 20 cas, et significatif dans 18. Notre séparation principale est plutôt défavorable (hybride à 0,610 contre 0,628 en moyenne) : les chiffres rapportés plus haut sont prudents. Le reranker et les réécritures, trop coûteux à recalculer, n'ont pas été refaits ; leurs conclusions valent pour la séparation principale.
+
+% -----------------------------------------------------------------------------
+\section{Discussion}
+\label{sec:discussion}
+
+\paragraph{Un guide de décision.} Nos résultats se traduisent en recommandations pratiques pour qui construit un RAG sur des documents français :
+\begin{itemize}
+\item \emph{requêtes en français} : un hybride BM25 (lemmes) + encodeur dense, pour environ 30~ms par requête sur un ordinateur portable. C'est le coude de la frontière de Pareto ; un encodeur multilingue fait aussi bien qu'un encodeur spécialisé ;
+\item \emph{requêtes multilingues} : au minimum, régler le poids de l'hybride pour chaque langue, ce qui ne coûte rien. Si 3 à 6 points de plus valent 2,6~s par requête, traduire la requête avant l'hybride. Il faut éviter l'hybride réglé sur le français appliqué tel quel à d'autres langues ;
+\item \emph{encodeur sujet à la hubness} : appliquer CSLS, qui ne coûte rien et ne demande aucune annotation, mais seulement si la hubness mesurée est forte ;
+\item \emph{reranker, HyDE, décomposition} : seulement si un point de \ndcg{} vaut plusieurs secondes de latence par requête, ce qui est rarement le cas en usage interactif ;
+\item \emph{contrôle qualité} : mesurer la hubness d'un encodeur dans chaque langue cible avant de le déployer ; c'est un diagnostic peu coûteux, qui ne demande pas de jugements de pertinence.
+\end{itemize}
+
+\paragraph{Pourquoi l'hybride fonctionne.} RQ2 montre que les deux familles échouent sur des requêtes différentes. L'analyse d'erreurs (annexe~\ref{app:errors}) l'illustre : le dense retrouve les paraphrases, par exemple une question sur la reprise des secteurs sidérurgiques dont la page pertinente n'emploie pas ces mots. BM25 retrouve les identifiants rares (\og{}variable PARTR\fg{}, \og{}projet Phoenix\fg{}) et les dates précises, que l'encodeur noie dans des pages thématiquement proches. Combiner les deux couvre les deux régimes.
+
+\paragraph{Fusionner plutôt que choisir.} Si les deux familles réussissent sur des requêtes différentes, pourquoi ne pas choisir la bonne pour chaque requête ? Un oracle qui garde, pour chaque requête, le meilleur de BM25 et du dense atteindrait 0,664, soit 5,4 points au-dessus de l'hybride : la marge existe. Nous avons entraîné un routeur, une régression logistique validée en 10 plis, pour prédire ce choix à partir d'indices calculables sur toute nouvelle requête : longueur, IDF des lemmes, présence de chiffres ou de sigles, scores et écarts de scores des deux systèmes. Il échoue : son AUC est de 0,47, au niveau du hasard. Choisir un seul système d'après sa prédiction fait \emph{perdre} 4 points sur l'hybride ($p=0{,}001$). L'utiliser comme poids propre à chaque requête n'apporte rien non plus (0,602, non significatif). Ce résultat négatif est cohérent avec le faible $R^2$ de RQ2 : le recouvrement explique \emph{en moyenne} quand le dense l'emporte, mais il n'est pas observable avant la recherche, puisqu'il dépend de la page pertinente. La fusion, qui ne parie sur aucun des deux systèmes, est donc la stratégie robuste.
+
+\paragraph{Souveraineté et coût.} Toute la chaîne, y compris le LLM de réécriture, tourne sur un ordinateur portable, avec des modèles ouverts et sans API externe. Cette contrainte n'a coûté aucune performance mesurable sur les requêtes françaises : le meilleur compromis n'utilise même pas de LLM.
+
+\paragraph{Limites.} (a)~Le corpus est petit (2\,225 pages) : les scores absolus sont plus élevés qu'à l'échelle d'une base documentaire réelle, mais les comparaisons relatives restent informatives. (b)~Nous n'utilisons que le texte OCR : l'information des graphiques et infographies est appauvrie. (c)~Le reranker et les réécritures ne sont évalués que sur une séparation, et les latences dépendent de l'état de la machine : sur batterie, elles sont environ trois fois plus élevées que sur secteur, mais leurs ordres de grandeur relatifs sont stables. (d)~Une partie des requêtes est synthétique et les versions non françaises sont des traductions automatiques. (e)~Un seul LLM a été testé, et le routeur ne repose que sur une régression logistique et quelques indices simples.
+
+% -----------------------------------------------------------------------------
+\section{Conclusion}
+
+Sur des rapports énergétiques français, un BM25 bien prétraité reste une référence solide. Un hybride lexical + dense le dépasse ainsi que les encodeurs seuls, de façon stable sur 20 séparations, pour une latence de l'ordre de 30~ms sur un ordinateur portable. Sur les requêtes françaises, un reranker ou une réécriture par LLM n'y ajoutent rien de significatif. Le recouvrement lexical entre la requête et la page explique quand le dense l'emporte, avec un croisement net des performances. Ce recouvrement ne se prédit toutefois pas avant la recherche, ce qui fait de la fusion la stratégie robuste. En interlingue, la hubness explique l'effondrement d'un encodeur, et la corriger le répare en partie. Un poids de fusion par langue récupère sans coût l'essentiel de la perte, et traduire la requête avec un LLM local est la seule réécriture qui ajoute un gain rentable. Trois prolongements se dessinent : un routage selon la langue détectée, une comparaison avec la recherche visuelle sur les mêmes pages, et des LLM plus petits pour la traduction.
+
+\paragraph{Reproductibilité.} Le notebook \texttt{RAG\_\allowbreak Energie\_\allowbreak FR.ipynb} reproduit l'ensemble des résultats, tableaux et figures, en local ou sur Colab. Les plongements et les sorties du LLM sont mis en cache.
+
+% -----------------------------------------------------------------------------
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+% -----------------------------------------------------------------------------
+\appendix
+\section{Consignes de réécriture}
+\label{app:prompts}
+
+Modèle : \texttt{qwen2.5:7b} (Ollama, Q4\_K\_M), température 0, graine 42. La requête est passée telle quelle comme message utilisateur.
+
+\begin{description}[style=nextline,font=\normalfont\bfseries]
+\item[Traduction (120 tokens max.)] \small\og{}Tu es un traducteur professionnel. Traduis la requête de recherche suivante en français. Conserve exactement les sigles, noms propres, nombres et unités. Réponds uniquement par la traduction, sans guillemets ni commentaire.\fg{}
+\item[HyDE (220 tokens max.)] \small\og{}Tu es un expert du secteur de l'énergie en France. Rédige un court extrait (environ 80 mots) d'un rapport public français (SDES, CRE, Insee, PPE...) qui répondrait à la question. Écris en français, dans le style d'un rapport, sans introduction ni conclusion. Si tu ne connais pas les chiffres exacts, invente des valeurs plausibles.\fg{}
+\item[Décomposition (150 tokens max.)] \small\og{}Décompose la question de recherche suivante en 1 à 3 sous-requêtes autonomes et courtes, en français, chacune ciblant une seule information à retrouver dans des rapports sur l'énergie. Si la question est déjà simple, renvoie-la telle quelle. Réponds par une sous-requête par ligne, sans numérotation.\fg{}
+\end{description}
+
+\paragraph{Exemple.} Requête : \og{}En 2024, les importations de GNL en France ont-elles été supérieures à celles par gazoduc ?\fg{} HyDE produit un extrait plausible mais inventé (\og{}35,2 milliards de mètres cubes\fg{}, attribué à une source erronée) : c'est le principe de la méthode, qui ne cherche qu'à rapprocher le vocabulaire de celui des pages. La décomposition donne deux sous-requêtes : \og{}Quelles ont été les importations de GNL en France en 2024 ?\fg{} et \og{}Quelles ont été les importations par gazoduc en France en 2024 ?\fg{}.
+
+\section{Hyperparamètres choisis sur le dev}
+
+BM25 : grille $k_1 \in \{0{,}6 ; 0{,}9 ; 1{,}2 ; 1{,}5 ; 2{,}0\}$ $\times$ $b \in \{0{,}3 ; 0{,}5 ; 0{,}75 ; 0{,}9\}$ sur chaque vue ; retenu pour les lemmes : $k_1=1{,}5$, $b=0{,}9$ (\ndcg{} dev 0,615). Encodeurs (\ndcg{} dev) : e5 0,555 ; BGE-M3 0,606 ; Solon 0,622. Hybride convexe : $\alpha \in \{0 ; 0{,}1 ; \ldots ; 1\}$, retenu $\alpha^\star=0{,}7$. Reranker : 30 candidats, longueur maximale 512 tokens.
+
+\section{Analyse d'erreurs qualitative}
+\label{app:errors}
+
+\begin{table}[h]
+\centering\small
+\caption{Exemples où l'une des deux familles trouve la page pertinente en tête et l'autre aucune page pertinente dans son top~3 (FR, test).}
+\label{tab:errors}
+\begin{tabular}{p{0.62\linewidth}cc}
+\toprule
+Requête & BM25 & Solon \\
+\midrule
+\multicolumn{3}{l}{\emph{Le dense gagne : paraphrase, vocabulaire différent de la page}} \\
+Les secteurs sidérurgiques ont-ils retrouvé leurs niveaux de production d'avant-crise après la baisse des prix de l'énergie en 2023 ? & -- & 1\textsuperscript{er} \\
+Décrire l'impact des conditions météorologiques inhabituelles de 2023 sur la consommation et la production énergétiques en Auvergne-Rhône-Alpes. & -- & 1\textsuperscript{er} \\
+Quelles sont les activités incluses dans le secteur énergie du modèle technico-économique TiTAN ? & -- & 1\textsuperscript{er} \\
+\midrule
+\multicolumn{3}{l}{\emph{BM25 gagne : identifiant rare, nom propre ou date précise}} \\
+Quelle est la signification de la variable PARTR ? & 1\textsuperscript{er} & -- \\
+Le projet Phoenix s'inscrit-il dans la stratégie de stockage d'énergie amorcée en France ? & 1\textsuperscript{er} & -- \\
+Calculer l'augmentation en pourcentage des prix de l'énergie en France entre juin 2021 et mars 2023. & 1\textsuperscript{er} & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Le tableau~\ref{tab:errors} rassemble les cas les plus nets dans chaque sens. Quand le dense gagne, la page pertinente traite du sujet avec d'autres mots, et BM25 remonte des pages qui partagent des termes génériques (\og{}énergie\fg{}, \og{}2023\fg{}). Quand BM25 gagne, la requête contient un identifiant discriminant que l'encodeur ne distingue pas des pages thématiquement proches : il remonte d'autres pages sur le stockage, ou d'autres définitions de variables du même document.
+
+\end{document}
