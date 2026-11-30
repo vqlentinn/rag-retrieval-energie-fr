@@ -1,0 +1,5402 @@
+{
+"309": {
+"text": "En 2024, les importations de gaz naturel liquéfié en France ont-elles été supérieures aux importations par pipeline ?",
+"in_tok": 87,
+"out_tok": 34
+},
+"312": {
+"text": "Quelle est la distinction entre les systèmes de stockage d'électricité destinés à des durées courtes et ceux conçus pour un stockage saisonnier en France ?",
+"in_tok": 90,
+"out_tok": 39
+},
+"313": {
+"text": "Quels facteurs ont influencé les changements dans la consommation d'énergie en Auvergne-Rhône-Alpes en 2023 ?",
+"in_tok": 93,
+"out_tok": 37
+},
+"314": {
+"text": "L'augmentation des investissements annuels prévus pour RTE sous TURPE 7 est-elle supérieure à celle prévue pour Enedis ?",
+"in_tok": 92,
+"out_tok": 36
+},
+"315": {
+"text": "Expliquer les défis liés à l'équilibre entre l'exploitation du hydrogène naturel et la protection des droits environnementaux en France.",
+"in_tok": 90,
+"out_tok": 36
+},
+"316": {
+"text": "Comment se différencient les systèmes électriques métropolitains et ultramarins en termes de mix énergétique et de niveau d'interconnexion ?",
+"in_tok": 89,
+"out_tok": 36
+},
+"317": {
+"text": "L'augmentation des prix de l'énergie en France a-t-elle entraîné un transfert massif d'entreprises vers les États-Unis ou la Chine ?",
+"in_tok": 91,
+"out_tok": 41
+},
+"318": {
+"text": "pourcentage de ménages en pauvreté énergétique en France métropolitaine en 2021",
+"in_tok": 84,
+"out_tok": 27
+},
+"319": {
+"text": "impact environnemental du vent sur la biodiversité en France",
+"in_tok": 78,
+"out_tok": 14
+},
+"321": {
+"text": "La différence entre les prédictions théoriques et les économies d'énergie réelles est-elle plus marquée pour l'électricité que pour le gaz après l'isolation thermique ?",
+"in_tok": 90,
+"out_tok": 43
+},
+"322": {
+"text": "Identifiez les facteurs contribuant au gap entre les économies d'énergie théoriques et réelles après le travail d'isolation thermique dans les maisons françaises.",
+"in_tok": 91,
+"out_tok": 40
+},
+"323": {
+"text": "taux total d'investissements industriels verticaux en France en 2021",
+"in_tok": 83,
+"out_tok": 22
+},
+"324": {
+"text": "L'augmentation de la valeur des importations de bois d'energy depuis 2013 est-elle due uniquement à la hausse des volumes importés ?",
+"in_tok": 94,
+"out_tok": 37
+},
+"325": {
+"text": "comparison nucléaire électricité et renouvelables en France année 2024",
+"in_tok": 82,
+"out_tok": 21
+},
+"326": {
+"text": "exportations d'électricité nettes en France 2024 TWh",
+"in_tok": 80,
+"out_tok": 18
+},
+"328": {
+"text": "Aveugle-nucléaire dans la région Auvergne-Rhône-Alpes représentait-elle 22% de la totalité nationale en 2018 ?",
+"in_tok": 101,
+"out_tok": 42
+},
+"329": {
+"text": "Quel a été l'impact de la crise énergétique qui s'est produite entre 2021 et 2022 sur le développement des tarifs réglementés de vente de l'électricité en France ?",
+"in_tok": 101,
+"out_tok": 51
+},
+"330": {
+"text": "Comment se comparait-il les taux d'achèvement des objectifs entre les photovoltaïques et l'éolien offshore en France en 2023 ?",
+"in_tok": 92,
+"out_tok": 38
+},
+"331": {
+"text": "Quels facteurs déterminent la décision de ramener la production des composants des panneaux solaires en Europe ?",
+"in_tok": 84,
+"out_tok": 27
+},
+"335": {
+"text": "Examinez les transformations des divers secteurs d'énergie renouvelable en France au cours des dix dernières années, en mettant en évidence les développements divergents entre la production hydroélectrique et l'énergie éolienne.",
+"in_tok": 100,
+"out_tok": 55
+},
+"336": {
+"text": "Quelle est la différence d'objectif entre l'utilisation du bois comme source de chaleur et l'utilisation du biogaz dans la stratégie énergétique de la France en 2028 ?",
+"in_tok": 97,
+"out_tok": 43
+},
+"338": {
+"text": "Les secteurs acier ont-ils repris leur production au niveau pré-crise après la baisse des prix de l'énergie en 2023 ?",
+"in_tok": 95,
+"out_tok": 35
+},
+"339": {
+"text": "la biomasse non-méthanisée nécessite 2030",
+"in_tok": 81,
+"out_tok": 16
+},
+"340": {
+"text": "Combien de unités de pompes à chaleur géothermiques ont été vendues en France en 2022?",
+"in_tok": 88,
+"out_tok": 29
+},
+"342": {
+"text": "Quel est l'estimation totale du volume d'énergie produite par les biomasses en 2028, en tenant compte du biométhane et des bois recyclables, exprimé en TWh ?",
+"in_tok": 104,
+"out_tok": 47
+},
+"343": {
+"text": "Comment les mesures de protection de la vie privée influencent-elles l'analyse des tendances de la consommation d'énergie résidentielle en France entre 2018 et 2022 ?",
+"in_tok": 97,
+"out_tok": 50
+},
+"344": {
+"text": "Quel pourcentage d'IRIS est exclu pour les données gazeuses en raison du seuil de 300 points de livraison ?",
+"in_tok": 91,
+"out_tok": 32
+},
+"345": {
+"text": "comparison de la croissance de l'énergie renouvelable en France visant 2030",
+"in_tok": 80,
+"out_tok": 23
+},
+"347": {
+"text": "Quels sont les principaux facteurs influençant l'exactitude des données sur la consommation d'énergie dans les réseaux de chauffage et de climatisation en France depuis 2018 ?",
+"in_tok": 96,
+"out_tok": 48
+},
+"349": {
+"text": "Les pompes à chaleur réduisent-elles les émissions de CO₂ plus que des chaudières individuelles au gaz ?",
+"in_tok": 82,
+"out_tok": 30
+},
+"350": {
+"text": "Peut-on expliquer principalement l'augmentation de la facture énergétique industrielle en France en 2021 par la hausse des prix plutôt que par une augmentation des volumes de consommation ?",
+"in_tok": 97,
+"out_tok": 47
+},
+"351": {
+"text": "technologies de décarburation industrie acier ciment",
+"in_tok": 76,
+"out_tok": 13
+},
+"352": {
+"text": "Quelles sont les raisons du déclin de la consommation finale d'énergie en France entre 2020 et 2050 ?",
+"in_tok": 95,
+"out_tok": 34
+},
+"353": {
+"text": "Quelle a été l'évolution de la consommation de polysilicium de 2013 à 2019, et quelles innovations technologiques sont responsables de cette diminution ?",
+"in_tok": 101,
+"out_tok": 46
+},
+"355": {
+"text": "Listez les types de réseaux énergétiques concernés par la publication des données et les seuils de confidentialité associés à leurs informations résidentielles.",
+"in_tok": 89,
+"out_tok": 37
+},
+"356": {
+"text": "Calculez l'augmentation du taux de couverture des réseaux de chaleur entre 2020 et 2021.",
+"in_tok": 93,
+"out_tok": 34
+},
+"357": {
+"text": "Analyse des facteurs influençant la demande de ressources critiques pour les systèmes photovoltaïques d'ici 2030.",
+"in_tok": 91,
+"out_tok": 33
+},
+"360": {
+"text": "Quel pourcentage de consommateurs résidentiels a bénéficié des prix réglementés de l'électricité en France à la fin de 2024 ?",
+"in_tok": 91,
+"out_tok": 41
+},
+"363": {
+"text": "Comparez la consommation d'énergie des industries métallurgiques et chimiques dans la région des Hauts-de-France en 2019, en pourcentage de la consommation nationale totale de chaque secteur.",
+"in_tok": 110,
+"out_tok": 52
+},
+"365": {
+"text": "Quelles sont les régions de la France métropolitaine où la pauvreté énergétique est la plus prononcée, ainsi que les proportions correspondantes ?",
+"in_tok": 90,
+"out_tok": 38
+},
+"366": {
+"text": "évolution de l'utilisation du biogaz en France de 2012 à 2022",
+"in_tok": 86,
+"out_tok": 23
+},
+"367": {
+"text": "Quel secteur a enregistré une baisse plus importante de sa production entre 2021 et 2024 : l'industrie sidérurgique ou l'industrie des produits chimiques de base ?",
+"in_tok": 101,
+"out_tok": 52
+},
+"368": {
+"text": "Comparez l'évolution des tarifs de l'électricité entre 2021 et 2024 pour les contrats à faible puissance (C4-C5) et ceux à haute tension (C2-C3).",
+"in_tok": 108,
+"out_tok": 52
+},
+"371": {
+"text": "Describe l'impact des conditions météorologiques inhabituelles observées en 2023 sur la consommation et la production d'énergie dans la région Auvergne-Rhône-Alpes.",
+"in_tok": 102,
+"out_tok": 46
+},
+"373": {
+"text": "Identifiez la demande projetée de biomasse non méthanisée en France pour 2030 selon les scénarios énergétiques.",
+"in_tok": 94,
+"out_tok": 33
+},
+"374": {
+"text": "Comparez les risques de approvisionnement associés au tellure et au plomb dans les chaînes de approvisionnement photovoltaïques, et expliquez leurs principales origines.",
+"in_tok": 94,
+"out_tok": 42
+},
+"375": {
+"text": "Quel est le objectif de la France en matière d'énergie renouvelable pour 2030 et dans quel cadre stratégique cela se situe-t-il ?",
+"in_tok": 92,
+"out_tok": 38
+},
+"377": {
+"text": "Quelle proportion de consommateurs domestiques était couverte par les tarifs de vente d'électricité régulés à la fin de 2024 ?",
+"in_tok": 91,
+"out_tok": 37
+},
+"379": {
+"text": "différence émissions polysilicium France Chine kgCO2eq/kg",
+"in_tok": 81,
+"out_tok": 18
+},
+"380": {
+"text": "Décrivez les actions nécessaires pour renforcer la gouvernance du cadre de l'article 179 en s'appuyant sur les retours des parties prenantes impliquées",
+"in_tok": 93,
+"out_tok": 42
+},
+"381": {
+"text": "Quelles sont les différences environnementales entre l'utilisation de biomasse agricole et forestière en France d'ici 2050 ?",
+"in_tok": 91,
+"out_tok": 34
+},
+"382": {
+"text": "Décrivez comment les différentes sources d'énergie démontrent une synergie dans le cadre du système électrique français, selon l'analyse effectuée par le modèle TiTAN.",
+"in_tok": 99,
+"out_tok": 41
+},
+"384": {
+"text": "Listez les défis techniques identifiés dans la mise en œuvre de l'article 179 et leurs impacts sur la qualité des données énergétiques",
+"in_tok": 92,
+"out_tok": 35
+},
+"386": {
+"text": "Les rénovations énergétiques complètes permettent-elles d'atteindre des réductions plus importantes des émissions de CO₂ par rapport aux travaux isolés ?",
+"in_tok": 85,
+"out_tok": 40
+},
+"387": {
+"text": "Listez les catégories des parties prenantes impliquées dans le schéma Article 179 ainsi que leurs domaines respectifs d'intervention.",
+"in_tok": 90,
+"out_tok": 36
+},
+"389": {
+"text": "Rôle du TRVE dans la stabilité des prix de l'électricité en France 2023",
+"in_tok": 83,
+"out_tok": 25
+},
+"391": {
+"text": "Pourquoi les tarifs réglementés sont-ils perçus comme plus stables que les offres des fournisseurs alternatifs, même avec l'élimination progressive de l'ARENH ?",
+"in_tok": 94,
+"out_tok": 44
+},
+"392": {
+"text": "Listez les mesures d'aide du gouvernement mentionnées pour atténuer la hausse des prix de l'énergie entre 2021 et 2024, ainsi que leurs domaines respectifs d'application.",
+"in_tok": 102,
+"out_tok": 52
+},
+"393": {
+"text": "Quels sont les sept métiers de rénovation énergétique identifiés dans l'étude Tremi 2020 ?",
+"in_tok": 88,
+"out_tok": 29
+},
+"394": {
+"text": "Quels métaux ou ores sont essentiels pour le développement des technologies photovoltaïques décrites dans le texte, et où se situent leurs principales sources de supply ?",
+"in_tok": 99,
+"out_tok": 38
+},
+"395": {
+"text": "comparison de l'emploi dans les pompes à chaleur et le secteur de l'énergie bois dans le secteur des énergies renouvelables en France",
+"in_tok": 85,
+"out_tok": 36
+},
+"396": {
+"text": "Est-il vrai que les échanges électriques internationaux contribuent à la stabilité du réseau sans toujours nécessiter de renforcements de lignes ?",
+"in_tok": 87,
+"out_tok": 34
+},
+"398": {
+"text": "Décrivez le rôle de l'industrie nucléaire dans les dynamiques économiques et sociales des régions d'Auvergne-Rhône-Alpes et de Normandie.",
+"in_tok": 98,
+"out_tok": 44
+},
+"399": {
+"text": "Quel impact a l'implémentation de RE 2020 eu sur la mesure des émissions de CO₂ dans les réseaux de chauffage et de climatisation en France ?",
+"in_tok": 95,
+"out_tok": 42
+},
+"400": {
+"text": "Examinez les facteurs qui ont contribué au rapide développement de la production d'énergie solaire photovoltaïque en France depuis 2009.",
+"in_tok": 96,
+"out_tok": 35
+},
+"401": {
+"text": "Quels sont les impacts environnementaux et sociaux associés à la production du cuivre et de l'aluminium, et comment le recyclage peut-il atténuer ces effets ?",
+"in_tok": 93,
+"out_tok": 40
+},
+"402": {
+"text": "Quel est le ratio approximatif entre la moyenne des investissements des grandes établissements et celle des petites établissements en 2021 ?",
+"in_tok": 93,
+"out_tok": 38
+},
+"403": {
+"text": "Calculez le pourcentage de part de production photovoltaïque auto-consommée par rapport à la production totale en métropole en France pour l'année 2022.",
+"in_tok": 99,
+"out_tok": 42
+},
+"405": {
+"text": "Examinez comment les consultations et auditions publiques ont contribué au développement des décisions prises par le CRE en 2024.",
+"in_tok": 93,
+"out_tok": 32
+},
+"407": {
+"text": "réduction des investissements en consommation énergétique énergies propres questions prioritaires secteur industriel 2021",
+"in_tok": 85,
+"out_tok": 31
+},
+"410": {
+"text": "Quelles sont les différences entre les réservoirs naturels de hydrogène piégés et celui dissous dans les aquifères en termes de potentiel d'exploitation ?",
+"in_tok": 91,
+"out_tok": 42
+},
+"411": {
+"text": "Quel était, en 2021, le montant total des études consacrées à la préparation des investissements en protection de l'environnement ?",
+"in_tok": 92,
+"out_tok": 38
+},
+"413": {
+"text": "A-t-il été principalement l'augmentation de la facture énergétique de l'industrie française entre 2019 et 2022 imputable à la hausse des prix de l'énergie plutôt qu'à la consommation en volume ?",
+"in_tok": 102,
+"out_tok": 60
+},
+"414": {
+"text": "évolution du marché du gaz selon le PPE versus stratégie industrielle 2020-2030",
+"in_tok": 90,
+"out_tok": 24
+},
+"416": {
+"text": "Quels éléments justifient le maintien de TRVE comme référence tarifaire, même avec les changements annoncés jusqu'en 2026 ?",
+"in_tok": 93,
+"out_tok": 35
+},
+"417": {
+"text": "Évaluez l'impact de l'intégration des données finales sur les certificats d'économies d'énergie sur les estimations du nombre de ménages ayant bénéficié d'une aide et des gains énergétiques réalisés en 2019.",
+"in_tok": 104,
+"out_tok": 63
+},
+"418": {
+"text": "investissement éolien offshore RTE millions d'euros",
+"in_tok": 76,
+"out_tok": 12
+},
+"419": {
+"text": "L'augmentation de la dépendance à l'égard de matériaux tels que le cuivre et le ruthenium dans les réseaux intelligents augmente-t-elle les risques de approvisionnement en raison de leur concentration géographique ?",
+"in_tok": 94,
+"out_tok": 57
+},
+"420": {
+"text": "Comparez les facteurs qui intensifient la vulnérabilité énergétique dans les zones rurales et urbaines en France en 2021.",
+"in_tok": 92,
+"out_tok": 36
+},
+"421": {
+"text": "L'enlèvement progressif de l'option Base pour les puissances de 9 à 15 kVA a-t-il commencé en février 2025 ?",
+"in_tok": 97,
+"out_tok": 40
+},
+"422": {
+"text": "Comparaison des autorisations de fourniture de gaz entre les principaux acteurs pour différents types de clients",
+"in_tok": 83,
+"out_tok": 22
+},
+"423": {
+"text": "À des températures supérieures à 200 °C, quel type de réaction se produit pendant la migration de H₂ ?",
+"in_tok": 91,
+"out_tok": 31
+},
+"424": {
+"text": "Le taux de raccordement au chauffage urbain en France est-il inférieur à celui des autres pays européens ?",
+"in_tok": 84,
+"out_tok": 28
+},
+"425": {
+"text": "Comparez le potentiel hydroélectrique des sites non développés et des barrages existants en MW et en GWh/an.",
+"in_tok": 92,
+"out_tok": 29
+},
+"427": {
+"text": "Expliquez comment l'isolation thermique depuis 2020 a réduit la consommation de gaz et pourquoi ces économies actuelles diffèrent des prédictions théoriques.",
+"in_tok": 95,
+"out_tok": 42
+},
+"428": {
+"text": "Analysez comment le TRV et la date prévue pour la fermeture de ARENH influencent la stabilité des prix et la protection des consommateurs en France.",
+"in_tok": 90,
+"out_tok": 39
+},
+"429": {
+"text": "Quels sont les inquiétants concernant la disponibilité des terres rares, en considérant la demande pour l'énergie éolienne et les véhicules électriques ?",
+"in_tok": 91,
+"out_tok": 42
+},
+"430": {
+"text": "Comparaison des volumes et des utilisations : bois taillé vs. bois énergétique dans le secteur forêt-bois en France",
+"in_tok": 90,
+"out_tok": 29
+},
+"431": {
+"text": "Analyse des facteurs déterminants de l'stockage saisonnier de l'hydrogène en France.",
+"in_tok": 82,
+"out_tok": 25
+},
+"432": {
+"text": "Prix du diesel routier hors taxe 2024 (€/l)",
+"in_tok": 84,
+"out_tok": 20
+},
+"433": {
+"text": "Quelle est l'année de atteinte du potentiel maximum de la ressource \"maize cane\" en Bretagne ?",
+"in_tok": 89,
+"out_tok": 27
+},
+"436": {
+"text": "A-t-il été le secteur de l'industrie alimentaire qui a engendré la plus importante dépense anti-pollution en France en 2021 ?",
+"in_tok": 94,
+"out_tok": 39
+},
+"437": {
+"text": "Quelles étaient les pourcentages de communes et de population couvertes chaque année par les opérateurs électriques de 2018 à 2022 ?",
+"in_tok": 95,
+"out_tok": 41
+},
+"438": {
+"text": "Résumer l'impact environnemental de la distribution de grande envergure des magasins.",
+"in_tok": 81,
+"out_tok": 23
+},
+"441": {
+"text": "Listez les secteurs industriels en France qui consomment la plus grande quantité d'énergie selon les données de 2022.",
+"in_tok": 89,
+"out_tok": 32
+},
+"443": {
+"text": "Comparaison de la réduction moyenne en kgCO₂eq : maisons de plus de 150 m² vs maisons de moins de 70 m²",
+"in_tok": 97,
+"out_tok": 37
+},
+"444": {
+"text": "Quelle est la différence dans la diffusion des données au niveau des adresses pour les entreprises et pour le secteur résidentiel en 2020 ?",
+"in_tok": 96,
+"out_tok": 34
+},
+"445": {
+"text": "Quelle est le sens de la variable PARTR ?",
+"in_tok": 79,
+"out_tok": 12
+},
+"447": {
+"text": "région française qui produit le plus de déchets par habitant",
+"in_tok": 78,
+"out_tok": 16
+},
+"448": {
+"text": "Quels sont les principaux types de biomasse agricole identifiés et comment leur contribution change-t-elle期间翻译有些问题，让我直接用法语翻译：Quels sont les principaux types de biomasse agricole identifiés et comment leur contribution change-t-elle de 2016 à 2028 ?",
+"in_tok": 98,
+"out_tok": 74
+},
+"449": {
+"text": "Indiquez l'amount en TWh de l'objectif cumulé d'économies d'énergie fixé par le CEE pour la période 2006-2010.",
+"in_tok": 101,
+"out_tok": 45
+},
+"450": {
+"text": "Quelles sont les principales sources de pollution des eaux superficielles dans la bassin d'Artois-Picardie ?",
+"in_tok": 89,
+"out_tok": 29
+},
+"452": {
+"text": "Listez les variables CONSO, PDL, INDQUAL et THERMOR avec leur signification.",
+"in_tok": 89,
+"out_tok": 23
+},
+"455": {
+"text": "Indiquez le taux d'émission de l'éolien offshore français en gCO₂ eq/kWh.",
+"in_tok": 88,
+"out_tok": 25
+},
+"456": {
+"text": "Indiquez le processus le plus utilisé dans la production du métal titane.",
+"in_tok": 82,
+"out_tok": 19
+},
+"457": {
+"text": "Identifiez les secteurs énergétiques couverts, puis indiquez pour chacun la période de disponibilité des données dans la DROM.",
+"in_tok": 90,
+"out_tok": 34
+},
+"459": {
+"text": "Quels travaux d'isolation entraînent la plus grande réduction de la consommation d'électricité ?",
+"in_tok": 81,
+"out_tok": 28
+},
+"462": {
+"text": "Quels sont les symboles chimiques des nutriments qui composent les résidus forestiers ?",
+"in_tok": 83,
+"out_tok": 24
+},
+"463": {
+"text": "Analyse des risques environnementaux associés à l'augmentation de la mobilisation du biomasse forestière et des mesures proposées pour y remédier.",
+"in_tok": 90,
+"out_tok": 37
+},
+"464": {
+"text": "Quelles sont les instructions pour mettre en œuvre le procédé d'anonymisation des données ?",
+"in_tok": 82,
+"out_tok": 22
+},
+"465": {
+"text": "Indiquez la puissance du moteur électrique en kW des nouvelles générations de véhicules électriques de la groupe PSA.",
+"in_tok": 91,
+"out_tok": 28
+},
+"468": {
+"text": "Quels sont les principaux secteurs responsables de la pollution lumineuse dans le Pas-de-Calais en 2012 ?",
+"in_tok": 90,
+"out_tok": 30
+},
+"469": {
+"text": "Listez les indicateurs macroéconomiques mentionnés dans le PPE pour l'année 2016 en France.",
+"in_tok": 90,
+"out_tok": 28
+},
+"471": {
+"text": "Quels fournisseurs d'énergie ont reçu un carton rouge du médiateur national de l'énergie en 2024 ?",
+"in_tok": 88,
+"out_tok": 32
+},
+"472": {
+"text": "Indiquez les régions dont on étudie le développement de la production d'énergie thermique solaire.",
+"in_tok": 84,
+"out_tok": 25
+},
+"473": {
+"text": "Le coût marginal en €/MWh des réacteurs nucléaires",
+"in_tok": 80,
+"out_tok": 16
+},
+"474": {
+"text": "Analyse de l'impact du travail d'isolation thermique sur la consommation d'électricité et de gaz en France entre 2018 et 2023.",
+"in_tok": 97,
+"out_tok": 42
+},
+"475": {
+"text": "Comment les conditions climatiques et les conditions de vie des ménages influencent-elles l'efficacité des rénovations thermiques dans la réduction de la consommation d'énergie ?",
+"in_tok": 89,
+"out_tok": 45
+},
+"476": {
+"text": "Expliquez comment l'analyse INSEE en 2021 considère les ménages les plus riches dont le TEE dépasse le seuil de 9,2 %.",
+"in_tok": 98,
+"out_tok": 41
+},
+"478": {
+"text": "Quel est le ratio entre la quantité d'aluminium requise en kg par m2 pour un module photovoltaïque monté au sol et celle d'un module toiture standard ?",
+"in_tok": 99,
+"out_tok": 40
+},
+"480": {
+"text": "Indiquez les mesures fournies par l'État pour la mise en œuvre des zones à faible émission (ZFE).",
+"in_tok": 88,
+"out_tok": 30
+},
+"482": {
+"text": "Indiquez le facteur d'émission nucléaire en gCO2/kWh publié par l'IPCC.",
+"in_tok": 85,
+"out_tok": 26
+},
+"483": {
+"text": "Les externalités non climatiques telles que la santé ou la pollution sont-elles prises en compte dans le modèle techno-économique français d'optimisation du système énergétique TiTAN ?",
+"in_tok": 94,
+"out_tok": 44
+},
+"484": {
+"text": "Combien de sources d'énergie renouvelable produisent-elles uniquement de l'électricité ?",
+"in_tok": 78,
+"out_tok": 25
+},
+"485": {
+"text": "Quel est le montant maximal estimé, en euros, des investissements nécessaires pour la production locale de lingots, de wafers, de cellules et d'assemblages ?",
+"in_tok": 98,
+"out_tok": 43
+},
+"489": {
+"text": "Quel a été le pourcentage de réduction des déchets industriels dans le Nord-Pas-de-Calais entre 2011 et 2012 ?",
+"in_tok": 97,
+"out_tok": 38
+},
+"490": {
+"text": "Indiquez le seuil de confidentialité en MWh pour les données résidentielles.",
+"in_tok": 81,
+"out_tok": 21
+},
+"491": {
+"text": "Production d'énergie renouvelable en France en 2022 : déchets domestiques versus biogaz",
+"in_tok": 89,
+"out_tok": 27
+},
+"492": {
+"text": "Est-ce que Kseniya Khromova est nommée co-présidente du comité directeur du REMIT de l'ACER?",
+"in_tok": 88,
+"out_tok": 32
+},
+"494": {
+"text": "A-t-il été accusé le fournisseur EDF d'avoir incorrectement évalué les paiements mensuels d'un consommateur qui a changé de fournisseur de gaz ?",
+"in_tok": 89,
+"out_tok": 40
+},
+"495": {
+"text": "Quel est le objectif cumulé d'économies d'énergie en TWh fixé par le CEE pour la période 2015-2017 ?",
+"in_tok": 98,
+"out_tok": 40
+},
+"496": {
+"text": "Différences : surface réglée des maisons semi-detachées classées DPE : France",
+"in_tok": 84,
+"out_tok": 23
+},
+"497": {
+"text": "Expliquez comment le climat, le revenu et les composantes des bâtiments influencent les taux régionaux de vulnérabilité énergétique en France en 2022.",
+"in_tok": 94,
+"out_tok": 43
+},
+"498": {
+"text": "Quel secteur a la plus haute intensité énergétique selon INSEE?",
+"in_tok": 81,
+"out_tok": 18
+},
+"500": {
+"text": "Pourcentage d'études montrant des effets négatifs des digestats sur la microflora",
+"in_tok": 82,
+"out_tok": 24
+},
+"501": {
+"text": "Listez les différents types de capitaux sociaux définis dans TiTAN.",
+"in_tok": 82,
+"out_tok": 18
+},
+"502": {
+"text": "Comparaison des méthodes de diffusion des données de consommation d'énergie : Enedis/GRDF vs Agence ORE",
+"in_tok": 86,
+"out_tok": 28
+},
+"503": {
+"text": "A-t-il été produit plus d'énergie thermique renouvelable en France en 2017 à partir de la combustion de biomasse solide que de toute autre source de biomasse ?",
+"in_tok": 98,
+"out_tok": 43
+},
+"504": {
+"text": "Potentiel hydroélectrique des sites non développés et des barrages existants (MW et GWh/an)",
+"in_tok": 89,
+"out_tok": 26
+},
+"506": {
+"text": "Listez les stratégies EDF utilise pour renforcer sa sécurité approvisionnement.",
+"in_tok": 81,
+"out_tok": 18
+},
+"507": {
+"text": "Quelles activités sont incluses dans le secteur énergétique du modèle techno-économique TiTAN ?",
+"in_tok": 86,
+"out_tok": 24
+},
+"508": {
+"text": "Comparaison du potentiel résiduel dans les sites vierges en France : 2013 vs 2022",
+"in_tok": 90,
+"out_tok": 28
+},
+"509": {
+"text": "pressions sur les eaux superficielles en Artois-Picardie",
+"in_tok": 82,
+"out_tok": 18
+},
+"511": {
+"text": "Identifiez les éléments qui positionnent la conception écologique comme un levier stratégique pour réduire la vulnérabilité de la France aux perturbations de l'approvisionnement en semi-conducteurs.",
+"in_tok": 91,
+"out_tok": 49
+},
+"512": {
+"text": "Le rapport 2024 du Médiateur national de l'énergie mentionne-t-il que les litiges consommateurs représentent 35% des cas?",
+"in_tok": 100,
+"out_tok": 38
+},
+"514": {
+"text": "Indique ce qui influence de manière importante l'acceptabilité sociale du hydrogène.",
+"in_tok": 81,
+"out_tok": 19
+},
+"516": {
+"text": "Quantité en TWh d'importations de bois-énergie en France pour 2022",
+"in_tok": 85,
+"out_tok": 22
+},
+"517": {
+"text": "Le projet Phoenix correspond-il à la stratégie d' STOCKAGE D'ÉNERGIE initiée en France ?",
+"in_tok": 83,
+"out_tok": 24
+},
+"518": {
+"text": "Indiquez les facteurs expliquant la diminution des rejets d'eaux usées industrielles entre 2005 et 2012 dans le Nord-Pas-de-Calais.",
+"in_tok": 101,
+"out_tok": 45
+},
+"519": {
+"text": "Évolution de la consommation d'énergie pour les logements soumis à des travaux d'isolation thermique en France sur la période 2018-2023",
+"in_tok": 95,
+"out_tok": 42
+},
+"520": {
+"text": "Comparez les économies moyennes de CO2 (en kgCO2eq par logement) entre les pompes à chaleur et les systèmes hybrides.",
+"in_tok": 91,
+"out_tok": 36
+},
+"521": {
+"text": "Listez les différents pourcentages de correspondance selon Fideli 2022.",
+"in_tok": 85,
+"out_tok": 21
+},
+"523": {
+"text": "Quels sont les trois types de prix dans lesquels l'évolution des prix de l'électricité pour les ménages en France est présentée ?",
+"in_tok": 90,
+"out_tok": 34
+},
+"524": {
+"text": "Listez les principaux parties prenantes impliquées dans la collecte et l'utilisation des données énergétiques, telles que les opérateurs de réseau, les autorités locales et le CRE.",
+"in_tok": 94,
+"out_tok": 46
+},
+"526": {
+"text": "Comment les équivalents énergétiques permettent-ils de comparer différentes sources d'énergie renouvelable sur une base commune ?",
+"in_tok": 84,
+"out_tok": 31
+},
+"527": {
+"text": "Quel est l'estimation du CAPEX en 2030 pour un camion lourd à hydrogène selon le modèle TiTAN ?",
+"in_tok": 96,
+"out_tok": 34
+},
+"529": {
+"text": "Analyse des facteurs économiques qui rendent l'énergie bois un secteur important en France en 2022, en tenant compte des dépenses et du plan de commerce extérieur.",
+"in_tok": 100,
+"out_tok": 42
+},
+"530": {
+"text": "Listez les types de travaux d'isolation thermique réalisés ainsi que l'aide financière utilisée par les ménages.",
+"in_tok": 88,
+"out_tok": 31
+},
+"531": {
+"text": "Quel pourcentage des surfaces annuelles des cultures était couverte par CIPAN en 2010 ?",
+"in_tok": 88,
+"out_tok": 25
+},
+"532": {
+"text": "Calculez le nombre total de postes nucléaires en Auvergne-Rhône-Alpes en 2018.",
+"in_tok": 93,
+"out_tok": 30
+},
+"533": {
+"text": "Quantité en Mtep de demande de biomasse non méthanisée qui pourrait être atteinte en 2030",
+"in_tok": 91,
+"out_tok": 26
+},
+"534": {
+"text": "Résumer l'évolution du prix de l'all-in diesel (€/l) entre 2015 et 2024.",
+"in_tok": 98,
+"out_tok": 31
+},
+"536": {
+"text": "Quelle est la totalité du potentiel en 2013 excluant le site 1 (étude SETEC ?)",
+"in_tok": 90,
+"out_tok": 29
+},
+"537": {
+"text": "Quelle est le sens des variables associées aux ventes de carburant superultra?",
+"in_tok": 85,
+"out_tok": 21
+},
+"538": {
+"text": "Quantité Mt de volume additionnel disponible straws céréaliers SMNB 2023",
+"in_tok": 84,
+"out_tok": 22
+},
+"539": {
+"text": "Quel était le pourcentage de couverture géographique et démographique des données de gaz locaux en France en 2022 ?",
+"in_tok": 90,
+"out_tok": 32
+},
+"540": {
+"text": "PPE 2019-2028 réacteurs nucléaires fermer",
+"in_tok": 86,
+"out_tok": 21
+},
+"541": {
+"text": "Quel est l'estimation du potentiel hydroélectrique résiduel en 2022 pour les digues existantes en France ?",
+"in_tok": 91,
+"out_tok": 32
+},
+"543": {
+"text": "Listez les principaux types d'investissements anti-pollution réalisés par les établissements industriels français employant 20 ou plus personnes en 2021.",
+"in_tok": 98,
+"out_tok": 42
+},
+"544": {
+"text": "Expliquez comment, malgré des émissions basses selon la LCA, l'énergie éolienne onshore et offshore en France soulève des questions environnementales, sociales et liées paysage.",
+"in_tok": 97,
+"out_tok": 45
+},
+"545": {
+"text": "Contribution de l'ACER et du CRE à la mise en œuvre opérationnelle de la réglementation REMIT",
+"in_tok": 85,
+"out_tok": 27
+},
+"547": {
+"text": "Identifiez le secteur avec la plus grande différence entre la part actuelle et l'objectif d'énergie renouvelable pour 2030.",
+"in_tok": 92,
+"out_tok": 36
+},
+"548": {
+"text": "Quels sont les principaux intervenants (autorités locales, gestionnaires, associations, institutions) qui ont participé à l'évaluation du schéma \"article 179\" ?",
+"in_tok": 100,
+"out_tok": 41
+},
+"552": {
+"text": "Objectifs globaux et sectoriels pour les énergies renouvelables en France en 2023 selon le Programme d'orientation énergétique (POE)",
+"in_tok": 94,
+"out_tok": 39
+},
+"555": {
+"text": "Calculez le pourcentage d'augmentation des prix de l'énergie en France entre juin 2021 et mars 2023.",
+"in_tok": 93,
+"out_tok": 34
+},
+"556": {
+"text": "Quel segment de la chaîne de production présente la concentration géographique la plus élevée, et quel est son indice HHI ?",
+"in_tok": 89,
+"out_tok": 30
+},
+"557": {
+"text": "Quelle quantité de CO2 en gCO2eq/kWh est émise pour l'éolien onshore en France selon l'analyse du cycle de vie (LCV) ?",
+"in_tok": 98,
+"out_tok": 41
+},
+"558": {
+"text": "Équivalence de 1 Mtoe en gigawattheures (GWh)",
+"in_tok": 86,
+"out_tok": 20
+},
+"559": {
+"text": "Chemins de conversion thermochimiques du biomasse lignocellulosique",
+"in_tok": 81,
+"out_tok": 17
+},
+"561": {
+"text": "Quels sont les impacts économiques et environnementaux du développement de la consommation auto-réelle photovoltaïque sur toit par rapport aux parcs solaires sollicités ?",
+"in_tok": 94,
+"out_tok": 41
+},
+"563": {
+"text": "Quelle conclusion peut-on tirer de l'évolution de la production d'énergie thermique solaire entre 1990 et 2022 pour la DROM ?",
+"in_tok": 99,
+"out_tok": 39
+},
+"564": {
+"text": "L' transmission des données sur les réseaux de chauffage et de refroidissement est-elle prévue au'article 179 du LTECV ?",
+"in_tok": 92,
+"out_tok": 34
+},
+"565": {
+"text": "Quel est le potentiel technique et économique de la self-consommation photovoltaïque estimé par RTE pour l'année 2035 en France ?",
+"in_tok": 98,
+"out_tok": 36
+},
+"566": {
+"text": "Décrivez la méthodologie utilisée pour construire et analyser le corpus bibliographique sur le biomasse en France à l'horizon 2050.",
+"in_tok": 94,
+"out_tok": 39
+},
+"567": {
+"text": "Les coûts de santé liés à la pollution de l'air sont-ils inclus dans le modèle TiTAN ?",
+"in_tok": 85,
+"out_tok": 27
+},
+"568": {
+"text": "Résumer l'aspect technologique des cellules photovoltaïques (matériaux utilisés et processus d'opérations).",
+"in_tok": 87,
+"out_tok": 32
+},
+"570": {
+"text": "Quel décret publié au Journal officiel de la République française a modifié en 2021 la méthode de calcul et les procédures d'établissement du diagnostic d'performance énergétique?",
+"in_tok": 104,
+"out_tok": 48
+},
+"572": {
+"text": "Quels sont les effets du développement nucléaire régional sur l'emploi et l'économie locale ?",
+"in_tok": 84,
+"out_tok": 25
+},
+"573": {
+"text": "risques économiques, technologiques, environnementaux et géopolitiques liés au platine en 2020",
+"in_tok": 86,
+"out_tok": 29
+},
+"575": {
+"text": "Combien de postes directs et indirects dans le secteur biogaz en France en 2013 ?",
+"in_tok": 91,
+"out_tok": 26
+},
+"576": {
+"text": "Fournir la somme totale en milliards d'euros des dépenses en matière d'expenditures environnementales en 2021 par les établissements industriels français ayant 20 employés ou plus.",
+"in_tok": 99,
+"out_tok": 51
+},
+"577": {
+"text": "Quelle est la quantité totale (en tonnes) de biomasse méthanogène estimée pour l'année 2036 selon l'étude ADEME 2013 ?",
+"in_tok": 105,
+"out_tok": 44
+},
+"578": {
+"text": "Quels sont les enjeux liés aux ressources minérales dans la déployment à grande échelle des panneaux solaires photovoltaïques ?",
+"in_tok": 86,
+"out_tok": 36
+},
+"580": {
+"text": "Comparaison de la valeur ajoutée de la chaîne photovoltaïque en France : en aval de la chaîne basé sur la production vs fabrication de modules",
+"in_tok": 94,
+"out_tok": 36
+},
+"581": {
+"text": "Méthodes utilisées par le CRE pour surveiller les marchés de gros",
+"in_tok": 78,
+"out_tok": 18
+},
+"582": {
+"text": "Quelles mesures de rénovation énergétique ont le plus d'impact sur la réduction des émissions de CO₂ selon le sondage Tremi 2020 ?",
+"in_tok": 94,
+"out_tok": 39
+},
+"583": {
+"text": "L'investissement dans les technologies de production, de stockage et de distribution d'énergie constitue-t-il un variable dans le secteur énergétique du modèle techno-économique TiTAN ?",
+"in_tok": 95,
+"out_tok": 43
+},
+"584": {
+"text": "Les surfaces enregistrées par les évaluateurs DPE sont-elles généralement supérieures à celles de Fideli pour des maisons strictement identiques ?",
+"in_tok": 92,
+"out_tok": 38
+},
+"585": {
+"text": "Quel observons-nous lors de la comparaison du nombre de réferrals concernant le JPME entre 2023 et 2024 ?",
+"in_tok": 96,
+"out_tok": 36
+},
+"587": {
+"text": "Comment le fardeau énergétique élevé des ménages à faible revenu influence-t-il les stratégies de transition énergétique en France ?",
+"in_tok": 86,
+"out_tok": 33
+},
+"589": {
+"text": "Expliquez comment la concentration géographique de la consommation d'énergie influence la stratégie financière des entreprises ?",
+"in_tok": 84,
+"out_tok": 26
+},
+"592": {
+"text": "Donnez la part en pourcentage des voitures électriques 100% en 2028 et en 2018.",
+"in_tok": 94,
+"out_tok": 33
+},
+"594": {
+"text": "Comparaison des facteurs d'émission à la consommation entre le charbon et l'huile (kgCO2/kWh)",
+"in_tok": 86,
+"out_tok": 30
+},
+"595": {
+"text": "Analysez comment l'approche budgétoire en carbone et les hypothèses d'économie d'énergie influencent la trajectoire de décotteraison projetée par TiTan.",
+"in_tok": 93,
+"out_tok": 45
+},
+"597": {
+"text": "Nom de l'entreprise électrique française qui a reçu un carton rouge en 2024 pour non-paiement des producteurs d'électricité photovoltaïque",
+"in_tok": 94,
+"out_tok": 38
+},
+"598": {
+"text": "Analyse des limites économiques du modèle TiTAN",
+"in_tok": 80,
+"out_tok": 13
+},
+"603": {
+"text": "pourcentage de ménages vulnérables en Île-de-France : 2022",
+"in_tok": 85,
+"out_tok": 23
+},
+"604": {
+"text": "Quel pourcentage de la production primaire de plomb utilisée dans la technologie perovskite provient de la Chine ?",
+"in_tok": 89,
+"out_tok": 30
+},
+"605": {
+"text": "Quelles sont les sources potentielles de magnétites qui ont été identifiées ?",
+"in_tok": 81,
+"out_tok": 20
+},
+"607": {
+"text": "Indiquez le marché principal mondial pour l'éolien offshore et les véhicules électriques.",
+"in_tok": 82,
+"out_tok": 23
+},
+"608": {
+"text": "Listez les différents types de travaux bénéficiant de l'éco-PTZ à taux zéro ainsi que les économies d'énergie associées en MWh/an pour l'année 2019.",
+"in_tok": 110,
+"out_tok": 49
+},
+"609": {
+"text": "Présenter et expliquer le rôle du Nord-Pas-de-Calais en tant que carrefour européen pour le transport et la logistique.",
+"in_tok": 91,
+"out_tok": 31
+},
+"610": {
+"text": "Le modèle TiTAN couvre-t-il les émissions liées aux forêts et au usage des terres (UTCATF) ?",
+"in_tok": 88,
+"out_tok": 31
+},
+"611": {
+"text": "Quel est le pourcentage de différence en passagers-kilomètres entre 1990 et 2018 ?",
+"in_tok": 92,
+"out_tok": 29
+},
+"612": {
+"text": "Quel est le nombre de postes créés par une unité de méthanisation de 250 kWe lors des phases de construction et d'exploitation ?",
+"in_tok": 95,
+"out_tok": 37
+},
+"615": {
+"text": "À partir de combien de PDL et quelles sont les consommations en MWh pour lesquelles la distribution est bloquée, et pour quel type de professionnel ?",
+"in_tok": 92,
+"out_tok": 38
+},
+"617": {
+"text": "En 2024, les importations de GNL en France ont-elles été supérieures aux importations par gazoduc ?",
+"in_tok": 99,
+"out_tok": 31
+},
+"620": {
+"text": "Quelle est la distinction entre les systèmes de stockage d'électricité prévus pour des durées courtes et ceux conçus pour le stockage sur une période saisonnière en France ?",
+"in_tok": 112,
+"out_tok": 44
+},
+"621": {
+"text": "Quels facteurs ont influencé les changements dans la consommation d'énergie en Auvergne-Rhône-Alpes en 2023?",
+"in_tok": 100,
+"out_tok": 37
+},
+"622": {
+"text": "Est-il plus grand l'augmentation des investissements annuels prévus pour RTE dans le cadre du TURPE 7 que celle prévue pour Enedis ?",
+"in_tok": 102,
+"out_tok": 37
+},
+"623": {
+"text": "Explique les défis liés à l'équilibre entre l'exploitation du gaz naturel et la protection des droits environnementaux en France.",
+"in_tok": 106,
+"out_tok": 34
+},
+"624": {
+"text": "Quels sont les différences entre les systèmes électriques métropolitains et d'outre-mer en termes de mix énergétique et de niveau d'interconnexion?",
+"in_tok": 104,
+"out_tok": 42
+},
+"625": {
+"text": "A-t-on observé une transfert massif d'entreprises vers les États-Unis ou la Chine en raison de l'augmentation des prix de l'énergie en France ?",
+"in_tok": 97,
+"out_tok": 42
+},
+"626": {
+"text": "pourcentage de ménages en situation de précarité énergétique en France métropolitaine en 2021",
+"in_tok": 95,
+"out_tok": 28
+},
+"627": {
+"text": "impact environnemental éolien terrestre sur la biodiversité France",
+"in_tok": 85,
+"out_tok": 17
+},
+"629": {
+"text": "La différence entre les prévisions théoriques et les économies réelles d'énergie est plus marquée pour l'électricité que pour le gaz après l'isolation thermique?",
+"in_tok": 112,
+"out_tok": 41
+},
+"630": {
+"text": "Identifier les facteurs qui contribuent à la différence entre les économies d'énergie théoriques et réelles après des travaux d'isolation thermique dans les habitats français.",
+"in_tok": 114,
+"out_tok": 39
+},
+"631": {
+"text": "valor total des investissements industriels verts en France en 2021",
+"in_tok": 88,
+"out_tok": 18
+},
+"632": {
+"text": "Le renforcement de la valeur des importations de bois-énergie depuis 2013 est-il dû uniquement à une augmentation des volumes importés?",
+"in_tok": 108,
+"out_tok": 34
+},
+"633": {
+"text": "comparaison électricité nucléaire et renouvelables en France année 2024",
+"in_tok": 87,
+"out_tok": 23
+},
+"634": {
+"text": "exportations nettes d'électricité France 2024 TWh",
+"in_tok": 84,
+"out_tok": 17
+},
+"636": {
+"text": "Aveugnie la production d'électricité nucléaire de la région Auvergne-Rhône-Alpes représentait-elle 22 % du total national en 2018 ?",
+"in_tok": 104,
+"out_tok": 44
+},
+"637": {
+"text": "Quel impact a eu la crise énergétique survenue entre 2021 et 2022 sur l'établissement des tarifs régulés de vente d'électricité en France?",
+"in_tok": 114,
+"out_tok": 46
+},
+"638": {
+"text": "Comment se comparent les taux de réalisation des objectifs 2023 entre l'énergie photovoltaïque et l'énergie éolienne marine en France?",
+"in_tok": 105,
+"out_tok": 38
+},
+"639": {
+"text": "Quels éléments déterminent la décision de ramener en Europe la production de pièces pour panneaux solaires?",
+"in_tok": 95,
+"out_tok": 26
+},
+"643": {
+"text": "Examiner les transformations des diverses voies d'énergie renouvelable en France depuis dix ans, mettant en évidence les évolutions divergentes entre la production hydroélectrique et l'énergie éolienne.",
+"in_tok": 117,
+"out_tok": 51
+},
+"644": {
+"text": "Quelle est la différence d'objectif entre l'utilisation de la bois pour la chaleur et l'utilisation du biogaz dans la stratégie énergétique française pour 2028?",
+"in_tok": 114,
+"out_tok": 41
+},
+"646": {
+"text": "Les secteurs sidérurgiques ont-ils repris leurs niveaux de production antérieurs à la crise après la baisse des prix de l'énergie en 2023 ?",
+"in_tok": 108,
+"out_tok": 42
+},
+"647": {
+"text": "nécessités biomasse non méthanisée 2030",
+"in_tok": 84,
+"out_tok": 15
+},
+"648": {
+"text": "Combien de unités de pompes de chaleur géothermiques ont été vendues en France en 2022?",
+"in_tok": 97,
+"out_tok": 29
+},
+"650": {
+"text": "Quel est le volume total estimé de production énergétique à partir de biomasse prévu pour 2028, tenant en compte le biogaz et la bois recyclable, exprimé en TWh ?",
+"in_tok": 119,
+"out_tok": 47
+},
+"651": {
+"text": "Comment influencent les mesures de protection des données sur l'analyse des tendances de consommation énergétique résidentielle en France entre 2018 et 2022?",
+"in_tok": 109,
+"out_tok": 45
+},
+"652": {
+"text": "Quel pourcentage d'IRIS est exclu pour les données de gaz en raison du seuil de 300 points de livraison?",
+"in_tok": 97,
+"out_tok": 32
+},
+"653": {
+"text": "comparaison croissance énergies renouvelables France objectifs 2030",
+"in_tok": 87,
+"out_tok": 21
+},
+"655": {
+"text": "Quels sont les principaux facteurs qui influencent la précision des données sur le consommation énergétique des réseaux de chaleur et de froid en France depuis 2018?",
+"in_tok": 111,
+"out_tok": 45
+},
+"657": {
+"text": "Les pompes à chaleur réduisent-elles plus les émissions de CO₂ que les chaudières individuelles au gaz ?",
+"in_tok": 95,
+"out_tok": 30
+},
+"658": {
+"text": "Est-ce que l'augmentation de la facture énergétique industrielle en France en 2021 s'explique principalement par l'augmentation des prix et non par celui des volumes consommés ?",
+"in_tok": 113,
+"out_tok": 48
+},
+"659": {
+"text": "technologies de décarbonation industrie sidérurgie ciment",
+"in_tok": 83,
+"out_tok": 15
+},
+"660": {
+"text": "Quelles sont les raisons derrière la diminution du consommation finale d'énergie en France entre 2020 et 2050?",
+"in_tok": 105,
+"out_tok": 35
+},
+"661": {
+"text": "Quelle a été l'évolution du consommation de polycrystalline entre 2013 et 2019, et quelles innovations technologiques sont responsables de cette diminution ?",
+"in_tok": 113,
+"out_tok": 47
+},
+"663": {
+"text": "Liste les types de réseaux énergétiques affectés par la publication de données et les seuils de confidentialité associés à leur information résidentielle.",
+"in_tok": 104,
+"out_tok": 37
+},
+"664": {
+"text": "Calculer l'augmentation de la taux de couverture des réseaux de chaleur entre 2020 et 2021.",
+"in_tok": 98,
+"out_tok": 34
+},
+"665": {
+"text": "Analyser les facteurs qui influencent la demande de ressources critiques pour les systèmes photovoltaïques à l'horizon 2030.",
+"in_tok": 101,
+"out_tok": 34
+},
+"668": {
+"text": "Quel pourcentage de consommateurs résidentiels bénéficiait des tarifs régulés de l'électricité en France à la fin de 2024?",
+"in_tok": 105,
+"out_tok": 41
+},
+"671": {
+"text": "Comparez la consommation énergétique des industries métallurgiques et chimiques dans la région Hauts-de-France en 2019, en pourcentage de la consommation totale nationale de chaque secteur.",
+"in_tok": 117,
+"out_tok": 51
+},
+"673": {
+"text": "Quelles sont les régions de la France métropolitaine où la précarité énergétique est la plus marquée, ainsi que les proportions correspondantes ?",
+"in_tok": 106,
+"out_tok": 36
+},
+"674": {
+"text": "évolution utilisation biogaz France 2012 à 2022",
+"in_tok": 89,
+"out_tok": 19
+},
+"675": {
+"text": "Quel secteur a enregistré une diminution plus importante de sa production entre 2021 et 2024 : l'industrie siderurgique ou celle des produits chimiques basiques ?",
+"in_tok": 112,
+"out_tok": 47
+},
+"676": {
+"text": "Compare l'évolution des tarifs de l'électricité entre 2021 et 2024 pour les contrats de basse puissance (C4-C5) et ceux en haute tension (C2-C3).",
+"in_tok": 120,
+"out_tok": 51
+},
+"679": {
+"text": "Décrire l'impact des conditions météorologiques inhabituelles observées en 2023 sur le consommation et la production énergétiques dans la région Auvergne-Rhône-Alpes.",
+"in_tok": 113,
+"out_tok": 48
+},
+"681": {
+"text": "Identifiez la demande projetée en biomasse non méthanisée en France pour 2030 selon les scénarios énergétiques.",
+"in_tok": 101,
+"out_tok": 33
+},
+"682": {
+"text": "Comparer les risques de supply-related associés au tellure et au plomb dans les chaînes photovoltaïques, et exposer leurs origines principales.",
+"in_tok": 106,
+"out_tok": 35
+},
+"683": {
+"text": "Quel est l'objectif de la France en matière d'énergies renouvelables pour 2030 et dans quel cadre stratégique est-il inscrit ?",
+"in_tok": 102,
+"out_tok": 38
+},
+"685": {
+"text": "Quelle proportion de consommateurs domestiques était couverte par les tarifs régulés de vente d'électricité à la fin de l'année 2024?",
+"in_tok": 106,
+"out_tok": 40
+},
+"687": {
+"text": "différence d'émissions de polycarbonate en France et en Chine kgCO2eq/kg",
+"in_tok": 87,
+"out_tok": 22
+},
+"688": {
+"text": "Décrire les actions requises pour renforcer la gouvernance du dispositif article 179 en s'appuyant sur les retours d'expérience des acteurs impliqués",
+"in_tok": 106,
+"out_tok": 40
+},
+"689": {
+"text": "Quelles sont les différences environnementales entre l'utilisation de la biomasse agricole et forestière en France à partir de l'an 2050?",
+"in_tok": 105,
+"out_tok": 37
+},
+"690": {
+"text": "Décrire dans quelle mesure les différentes sources énergétiques montrent une synergie dans le cadre du système électrique français, selon l’analyse réalisée par le modèle TiTAN.",
+"in_tok": 111,
+"out_tok": 40
+},
+"692": {
+"text": "Lister les défis techniques identifiés dans la mise en œuvre de l'article 179 et ses impacts sur la qualité des données énergétiques",
+"in_tok": 103,
+"out_tok": 35
+},
+"694": {
+"text": "Les renouvellements énergétiques globaux permettent-ils des réductions plus importantes des émissions de CO₂ que des mesures isolées ?",
+"in_tok": 99,
+"out_tok": 35
+},
+"695": {
+"text": "Énumère les catégories des acteurs impliqués dans le dispositif de l'article 179 et leurs respectifs domaines d'intervention.",
+"in_tok": 98,
+"out_tok": 35
+},
+"697": {
+"text": "Rôle des TRVE dans la stabilité des prix de l'électricité en France 2023",
+"in_tok": 93,
+"out_tok": 25
+},
+"699": {
+"text": "Pourquoi les prix régulés sont-ils perçus comme plus stables que les offres des fournisseurs alternatifs, même avec la suppression progressive du ARENH ?",
+"in_tok": 108,
+"out_tok": 39
+},
+"700": {
+"text": "Lister les aides gouvernementales mentionnées pour atténuer l'augmentation des prix de l'énergie entre 2021 et 2024, avec leurs respectifs domaines d'application.",
+"in_tok": 113,
+"out_tok": 48
+},
+"701": {
+"text": "Quels sont les sept postes de renouvellement énergétique identifiés dans l'étude Tremi 2020 ?",
+"in_tok": 97,
+"out_tok": 31
+},
+"702": {
+"text": "Quels métaux ou minéraux sont essentiels pour le développement des technologies photovoltaïques décrites dans le texte, et d'où proviennent leurs principaux sources de supply ?",
+"in_tok": 115,
+"out_tok": 43
+},
+"703": {
+"text": "comparaison emploi pompes à chaleur et secteur bois dans le secteur des énergies renouvelables en France",
+"in_tok": 94,
+"out_tok": 28
+},
+"704": {
+"text": "Est-ce que les échanges internationaux d'électricité contribuent à la stabilité de la réseau sans toujours nécessiter des renforts supplémentaires des lignes?",
+"in_tok": 106,
+"out_tok": 39
+},
+"706": {
+"text": "Décrivez le rôle de la chaîne nucléaire dans la dynamique économique et sociale des régions Auvergne-Rhône-Alpes et Normandie.",
+"in_tok": 102,
+"out_tok": 39
+},
+"707": {
+"text": "Quel impact a eu l'implémentation de la RE 2020 sur la mesure des émissions de CO₂ dans les réseaux de chaleur et de froid en France?",
+"in_tok": 111,
+"out_tok": 43
+},
+"708": {
+"text": "Examiner les éléments qui ont favorisé l'essor rapide de la production d'énergie solaire photovoltaïque en France à partir de 2009.",
+"in_tok": 104,
+"out_tok": 36
+},
+"709": {
+"text": "Quels sont les impacts environnementaux et sociaux liés à la production de cuivre et d'aluminium, et comment peut le recyclage atténuer ces effets ?",
+"in_tok": 107,
+"out_tok": 38
+},
+"710": {
+"text": "Quelle est la relation approximative entre la mise en capital moyenne des grands établissements et celle des petits établissements en 2021?",
+"in_tok": 103,
+"out_tok": 37
+},
+"711": {
+"text": "Calcule la part en pourcentage de la production solaire photovoltaïque autoconsommée par rapport à la production totale dans la métropole pour l'année 2022.",
+"in_tok": 107,
+"out_tok": 43
+},
+"713": {
+"text": "Examine comment les consultations publiques et les audiences ont contribué à l'élaboration des décisions prises par la CRE en 2024.",
+"in_tok": 104,
+"out_tok": 35
+},
+"715": {
+"text": "inversiones réduction consommation énergie énergies propres défis prioritaires secteur industriel 2021",
+"in_tok": 92,
+"out_tok": 29
+},
+"718": {
+"text": "Quelles sont les différences entre les gisements de hydrogène naturel capturé et le hydrogène dissous dans les aquifères en termes de potentiel d'exploitation ?",
+"in_tok": 118,
+"out_tok": 45
+},
+"719": {
+"text": "Quel fut le montant total, en 2021, des études consacrées à la préparation des investissements dans le domaine de la protection de l'environnement ?",
+"in_tok": 106,
+"out_tok": 42
+},
+"721": {
+"text": "L'augmentation de la facture énergétique de l'industrie française entre 2019 et 2022 est-elle principalement due à l'augmentation des prix de l'énergie plutôt qu'au volume de consommation ?",
+"in_tok": 116,
+"out_tok": 58
+},
+"722": {
+"text": "évolution du marché gazier selon la PPE versus stratégie industrielle 2020-2030",
+"in_tok": 94,
+"out_tok": 24
+},
+"724": {
+"text": "Quels éléments justifient le maintien des TRVE comme référence tarifaire, même avec les changements annoncés jusqu'en 2026?",
+"in_tok": 101,
+"out_tok": 35
+},
+"725": {
+"text": "Évaluer l'impact de l'intégration des données définitives relatifs aux certificats d'économies d'énergie sur les estimations du volume de maisons qui ont bénéficié d'aides et des gains énergétiques réalisés en 2019.",
+"in_tok": 130,
+"out_tok": 65
+},
+"726": {
+"text": "investissement éolien offshore en mer RTE millions d'euros",
+"in_tok": 79,
+"out_tok": 14
+},
+"727": {
+"text": "La croissante dépendance aux matériaux comme le cuivre et le ruthénium dans les réseaux intelligents augmente-t-elle les risques d'approvisionnement en raison de leur concentration géographique ?",
+"in_tok": 113,
+"out_tok": 49
+},
+"728": {
+"text": "Comparer les éléments qui intensifient la vulnérabilité énergétique dans les zones rurales et les zones urbaines en France en 2021.",
+"in_tok": 105,
+"out_tok": 36
+},
+"729": {
+"text": "A-t-il commencé en février 2025 l'élimination progressive de l'option Base pour les puissances de 9 à 15 kVA ?",
+"in_tok": 106,
+"out_tok": 38
+},
+"730": {
+"text": "Comparaison des autorisations de fourniture de gaz entre grands acteurs pour différents types de clients",
+"in_tok": 90,
+"out_tok": 20
+},
+"731": {
+"text": "À des températures supérieures à 200 °C, quel type de réaction se produit pendant la migration de H₂ ?",
+"in_tok": 98,
+"out_tok": 31
+},
+"732": {
+"text": "Est-ce que le pourcentage de connexion aux réseaux de chaleur en France est inférieur à celui d'autres pays européens ?",
+"in_tok": 92,
+"out_tok": 29
+},
+"733": {
+"text": "Comparez le potentiel hydroélectrique des sites vierges et des seuils existants en MW et en GWh/an.",
+"in_tok": 102,
+"out_tok": 28
+},
+"735": {
+"text": "Explique comment les travaux d'isolation thermique depuis 2020 ont réduit la consommation de gaz et pourquoi ces économies réelles diffèrent des prévisions théoriques.",
+"in_tok": 116,
+"out_tok": 44
+},
+"736": {
+"text": "Analysez comment les TRV et la finalisation programmée du ARENH influencent la stabilité des prix et la protection des consommateurs en France.",
+"in_tok": 104,
+"out_tok": 35
+},
+"737": {
+"text": "Quelles sont les préoccupations concernant la disponibilité des terres rares, en tenant compte de la demande pour l'énergie éolique et les véhicules électriques ?",
+"in_tok": 111,
+"out_tok": 41
+},
+"738": {
+"text": "Comparaison de volumes et usages : bois de construction vs bois énergétique dans la chaîne forestière boisée en France",
+"in_tok": 100,
+"out_tok": 28
+},
+"739": {
+"text": "Analyser les facteurs déterminants du stockage saisonnier d'hydrogène en France.",
+"in_tok": 90,
+"out_tok": 22
+},
+"740": {
+"text": "Prix hors TVA Gasoil B 2024 (€/l)",
+"in_tok": 87,
+"out_tok": 19
+},
+"741": {
+"text": "Quel est l'année d'atteinte du potentiel maximum du \"mais\" en Bretagne?",
+"in_tok": 97,
+"out_tok": 24
+},
+"744": {
+"text": "A-t-il été le secteur de l'alimentation et des boissons qui a engagé le plus de dépenses anticontaminantes en France en 2021 ?",
+"in_tok": 103,
+"out_tok": 40
+},
+"745": {
+"text": "Quels pourcentages de municipalités et de population ont été couverts chaque année par les opérateurs de l'électricité depuis 2018 jusqu'en 2022?",
+"in_tok": 106,
+"out_tok": 43
+},
+"746": {
+"text": "Analysez l'impact environnemental de la grande distribution.",
+"in_tok": 84,
+"out_tok": 15
+},
+"749": {
+"text": "Énumère les secteurs industriels en France qui consomment la plus grande quantité d'énergie selon les données de 2022.",
+"in_tok": 94,
+"out_tok": 33
+},
+"751": {
+"text": "Comparaison de réduction moyenne de CO₂ en kgCO₂eq : maisons de plus de 150 m² vs maisons de moins de 70 m²",
+"in_tok": 106,
+"out_tok": 39
+},
+"752": {
+"text": "Quelle est la différence entre la diffusion des données au niveau du réseau pour les entreprises et pour le secteur résidentiel en 2020 ?",
+"in_tok": 103,
+"out_tok": 33
+},
+"753": {
+"text": "Quel est le significat de la variable PARTR ?",
+"in_tok": 82,
+"out_tok": 13
+},
+"755": {
+"text": "Région de France qui produit le plus de déchets par habitant",
+"in_tok": 82,
+"out_tok": 17
+},
+"756": {
+"text": "Quels sont les principaux types de biomasse agricole identifiés et comment leur contribution change-t-elle期间请提供正确的年份范围，应为2016-2028年。正确的翻译为：\n\nQuels sont les principaux types de biomasse agricole identifiés et comment leur contribution change-t-elle dans la période 2016-2028 ?",
+"in_tok": 106,
+"out_tok": 88
+},
+"757": {
+"text": "Indique la quantité en TWh de l'objectif d'économie d'énergie fixé par la CEE pour le périod 2006-2010 par le cumac.",
+"in_tok": 108,
+"out_tok": 46
+},
+"758": {
+"text": "Quelles sont les principales sources de pollution des eaux superficielles dans la cuvette d'Artois-Picardie?",
+"in_tok": 103,
+"out_tok": 29
+},
+"760": {
+"text": "Énumère les variables CONSO, PDL, INDQUAL et THERMOR avec leur signification.",
+"in_tok": 91,
+"out_tok": 24
+},
+"763": {
+"text": "Indique la tasa de emisión del parque eólico marino francés en gCO₂ eq/kWh.",
+"in_tok": 95,
+"out_tok": 27
+},
+"764": {
+"text": "Indique le processus le plus utilisé dans la production du titane.",
+"in_tok": 83,
+"out_tok": 16
+},
+"765": {
+"text": "Identifiez les chaînes énergétiques couvertes, puis indiquez pour chacune le périod de disponibilité des données dans les DROM.",
+"in_tok": 100,
+"out_tok": 37
+},
+"767": {
+"text": "Quelles œuvres d'isolation permettent une réduction la plus importante de la consommation d'électricité?",
+"in_tok": 94,
+"out_tok": 28
+},
+"770": {
+"text": "Quels sont les symboles chimiques des nutriments qui composent les résidus forestiers?",
+"in_tok": 96,
+"out_tok": 24
+},
+"771": {
+"text": "Analysez les risques environnementaux liés à une plus grande mobilisation de la biomasse forestière et les mesures proposées pour les atténuer.",
+"in_tok": 100,
+"out_tok": 35
+},
+"772": {
+"text": "Quelles sont les instructions pour réaliser le procédé de désidentification des données?",
+"in_tok": 90,
+"out_tok": 19
+},
+"773": {
+"text": "Indique la puissance du moteur électrique en kW de la nouvelle génération de véhicules électriques du Groupe PSA.",
+"in_tok": 97,
+"out_tok": 28
+},
+"776": {
+"text": "Quels sont les principaux secteurs responsables de la pollution lumineuse dans le Pas-de-Calais en 2012?",
+"in_tok": 100,
+"out_tok": 30
+},
+"777": {
+"text": "Énumère les indicateurs macroéconomiques mentionnés dans la PPE pour l'année 2016 en France.",
+"in_tok": 98,
+"out_tok": 29
+},
+"779": {
+"text": "Quels sont les fournisseurs d'énergie qui ont reçu une carte rouge du médiateur national de l'énergie en 2024 ?",
+"in_tok": 102,
+"out_tok": 34
+},
+"780": {
+"text": "Indique les régions dont l'évolution de la production d'énergie solaire thermique est étudiée.",
+"in_tok": 91,
+"out_tok": 25
+},
+"781": {
+"text": "Le coût marginal en €/MWh des réacteurs nucléaires",
+"in_tok": 84,
+"out_tok": 16
+},
+"782": {
+"text": "Analyser l'impact des travaux d'isolation thermique sur la consommation d'électricité et de gaz en France entre 2018 et 2023.",
+"in_tok": 110,
+"out_tok": 42
+},
+"783": {
+"text": "Comment les conditions climatiques et le niveau de vie des ménages influencent-ils l'efficacité des rénovations thermiques pour réduire la consommation d'énergie ?",
+"in_tok": 106,
+"out_tok": 44
+},
+"784": {
+"text": "Explique comment l'analyse de l'Insee en 2021 considère les hogares plus aisés dont le TEE dépasse le seuil de 9,2 %.",
+"in_tok": 109,
+"out_tok": 42
+},
+"786": {
+"text": "Quelle est la relation entre la quantité d'aluminium nécessaire en kg par m2 pour un module photovoltaïque au sol et celui monté sur toit ?",
+"in_tok": 116,
+"out_tok": 36
+},
+"788": {
+"text": "Indique les mesures prévues par l'État pour la mise en œuvre des zones à faibles émissions (ZFE).",
+"in_tok": 96,
+"out_tok": 30
+},
+"790": {
+"text": "Énoncer le facteur d'émission d'énergie nucléaire en gCO2/kWh publié par l'IPCC.",
+"in_tok": 93,
+"out_tok": 29
+},
+"791": {
+"text": "On évalue-t-on les externalités non climatiques, comme la santé ou la pollution, dans le modèle technoéconomique d'optimisation du système énergétique français TiTAN ?",
+"in_tok": 110,
+"out_tok": 41
+},
+"792": {
+"text": "Combien de sources d'énergie renouvelable produisent exclusivement de l'électricité?",
+"in_tok": 86,
+"out_tok": 23
+},
+"793": {
+"text": "Quel est l'import montant maximal estimé, en euros, des investissements nécessaires pour la production locale de lingots, de wafer, de cellules et d'assemblage ?",
+"in_tok": 109,
+"out_tok": 44
+},
+"797": {
+"text": "Quel est le pourcentage de réduction des residus industriels dans le Nord-Pas-de-Calais entre 2011 et 2012?",
+"in_tok": 106,
+"out_tok": 36
+},
+"798": {
+"text": "Indiquez l'umbral de confidencialité en MWh pour les données résidentielles.",
+"in_tok": 89,
+"out_tok": 24
+},
+"799": {
+"text": "Production d'énergie renouvelable en France en 2022 : déchets ménagers contre biogaz",
+"in_tok": 94,
+"out_tok": 28
+},
+"800": {
+"text": "Kseniya Khromova est nommée coprésidente du comité de direction REMIT de l'ACER?",
+"in_tok": 95,
+"out_tok": 27
+},
+"802": {
+"text": "A-t-on accusé le fournisseur EDF d'avoir évalué incorrectement les quotients mensuels d'une consommatrice qui a changé de fournisseur de gaz ?",
+"in_tok": 104,
+"out_tok": 40
+},
+"803": {
+"text": "Quel est l'objectif en TWh d'économie d'énergie fixé par la CEE pour le cumac dans la période 2015-2017 ?",
+"in_tok": 108,
+"out_tok": 42
+},
+"804": {
+"text": "Différences : superficie registrada des maisons-jumeles DPE : France",
+"in_tok": 90,
+"out_tok": 20
+},
+"805": {
+"text": "Explique comment les composants climat, revenus et bâtiments influencent les taux régionaux de vulnérabilité énergétique en France en 2022.",
+"in_tok": 106,
+"out_tok": 39
+},
+"806": {
+"text": "Quelle branche présente la plus forte intensité énergétique selon l'Insee?",
+"in_tok": 88,
+"out_tok": 20
+},
+"808": {
+"text": "Pourcentage d'études qui montrent des effets négatifs des digestats sur la microflora",
+"in_tok": 91,
+"out_tok": 24
+},
+"809": {
+"text": "Liste les différents types de stocks de capital définis en TiTAN.",
+"in_tok": 85,
+"out_tok": 17
+},
+"810": {
+"text": "Comparaison de la diffusion de données de consommation d'énergie : Enedis/GRDF vs Agence ORE",
+"in_tok": 93,
+"out_tok": 26
+},
+"811": {
+"text": "Estimait-on que la biomasse solide fournissait plus de 50 % de la chaleur renouvelable produite en France en 2017 ?",
+"in_tok": 108,
+"out_tok": 39
+},
+"812": {
+"text": "Potentiel hydroélectrique des sites vierges et des cascades existantes (MW et GWh/an)",
+"in_tok": 98,
+"out_tok": 25
+},
+"814": {
+"text": "Énumère les stratégies que utilise EDF pour renforcer sa sécurité d'approvisionnement.",
+"in_tok": 91,
+"out_tok": 22
+},
+"815": {
+"text": "Quelles sont les activités incluses dans le secteur énergie du modèle tecnoéconomique TiTAN?",
+"in_tok": 95,
+"out_tok": 26
+},
+"816": {
+"text": "Comparaison potentielle résiduelle en France des sites vierges : 2013 vs 2022",
+"in_tok": 95,
+"out_tok": 27
+},
+"817": {
+"text": "pressions sur les eaux superficielles en Artois-Picardie",
+"in_tok": 87,
+"out_tok": 18
+},
+"819": {
+"text": "Identifiez les éléments qui positionnent l'écoconception comme une pédale stratégique dans la réduction de la vulnérabilité de la France face aux interruptions dans le fourniture de semi-conducteurs.",
+"in_tok": 115,
+"out_tok": 48
+},
+"820": {
+"text": "Mentionne le rapport 2024 du Médiateur national de l'énergie que les disputes de consommation représentent le 35 % des présentations?",
+"in_tok": 106,
+"out_tok": 38
+},
+"822": {
+"text": "Indique ce qui influe fortement sur l'acceptabilité sociale du hydrogène.",
+"in_tok": 89,
+"out_tok": 20
+},
+"824": {
+"text": "Quantité en TWh des importations de biomasse énergétique en France pour 2022",
+"in_tok": 91,
+"out_tok": 23
+},
+"825": {
+"text": "Le projet Phoenix se situe-t-il dans la stratégie de stockage d'énergie lancée en France ?",
+"in_tok": 92,
+"out_tok": 23
+},
+"826": {
+"text": "Indique les facteurs qui expliquent la diminution des rejets industriels d'eau entre 2005 et 2012 dans le Nord-Pas-de-Calais.",
+"in_tok": 110,
+"out_tok": 41
+},
+"827": {
+"text": "Évolution du consommation d'énergie pour les habitats soumis à des travaux d'isolation thermique en France期间2018-2023",
+"in_tok": 109,
+"out_tok": 37
+},
+"828": {
+"text": "Comparez les économies moyennes de CO2 (en kgCO2eq par maison) entre les pompes à chaleur et les systèmes hybrides.",
+"in_tok": 102,
+"out_tok": 35
+},
+"829": {
+"text": "Énumère les différents pourcentages d'alignements selon Fideli 2022.",
+"in_tok": 91,
+"out_tok": 23
+},
+"831": {
+"text": "Quels sont les trois types de prix dans lesquels évolue le prix de l'électricité pour les particuliers en France?",
+"in_tok": 101,
+"out_tok": 30
+},
+"832": {
+"text": "Énumère les principaux acteurs impliqués dans la collecte et l'utilisation des données énergétiques, tels que les gestionnaires de réseaux, les collectivités et la CRE.",
+"in_tok": 110,
+"out_tok": 45
+},
+"834": {
+"text": "Comment permettent les équivalences énergétiques de comparer différentes sources d'énergie renouvelable sur une base commune ?",
+"in_tok": 93,
+"out_tok": 29
+},
+"835": {
+"text": "Quel est le CAPEX estimé en 2030 pour un camion lourd à hydrogène selon le modèle TiTAN?",
+"in_tok": 103,
+"out_tok": 33
+},
+"837": {
+"text": "Analyse des facteurs économiques qui rendent l'industrie de la bois-énergie un secteur important en France en 2022, tenant compte des dépenses et du plan du commerce extérieur.",
+"in_tok": 113,
+"out_tok": 47
+},
+"838": {
+"text": "Énumère les types de travaux d'isolation thermique réalisés, ainsi que les aides financières mobilisées par les hogares.",
+"in_tok": 102,
+"out_tok": 32
+},
+"839": {
+"text": "Quel pourcentage de superficies avec cultures annuelles était couvert par le CIPAN en 2010?",
+"in_tok": 98,
+"out_tok": 27
+},
+"840": {
+"text": "Calculez le total d'emplois nucléaires en Auvergne-Rhône-Alpes en 2018.",
+"in_tok": 94,
+"out_tok": 30
+},
+"841": {
+"text": "Quantité en Mtep de la demande de biomasse non metanisée qui pourrait être atteinte en 2030",
+"in_tok": 95,
+"out_tok": 27
+},
+"842": {
+"text": "Synthétiser l'évolution du prix du diesel avec taxes (€/l) entre 2015 et 2024.",
+"in_tok": 103,
+"out_tok": 32
+},
+"844": {
+"text": "Quel est le potentiel total 2013 hors site 1 (étude SETEC)?",
+"in_tok": 93,
+"out_tok": 22
+},
+"845": {
+"text": "Quel est le significat des variables associées aux ventes de super essence ?",
+"in_tok": 92,
+"out_tok": 18
+},
+"846": {
+"text": "Quantité Mt volume adicional disponible paille céréalière SMNB 2023",
+"in_tok": 87,
+"out_tok": 21
+},
+"847": {
+"text": "Quel était le pourcentage de couverture géographique et démographique des données locaux du gaz en France en 2022?",
+"in_tok": 102,
+"out_tok": 32
+},
+"848": {
+"text": "PPE 2019-2028 réacteurs nucléaires à fermer",
+"in_tok": 88,
+"out_tok": 22
+},
+"849": {
+"text": "Quel est le potentiel hydroélectrique résiduel estimé en 2022 pour les barrages existants en France?",
+"in_tok": 102,
+"out_tok": 31
+},
+"851": {
+"text": "Énumère les principaux types d'investissements anticontamination réalisés par les établissements industriels français de 20 employés ou plus en 2021.",
+"in_tok": 108,
+"out_tok": 43
+},
+"852": {
+"text": "Développez comment, malgré les bas émissions selon l'ACV, l'énergie éolienne terrestre et marine en France pose des problèmes environnementaux, sociaux et paysagers.",
+"in_tok": 117,
+"out_tok": 45
+},
+"853": {
+"text": "Contribution de la ACER et de la CRE pour la mise en œuvre opérationnelle du Règlement REMIT",
+"in_tok": 91,
+"out_tok": 27
+},
+"855": {
+"text": "Identifiez le secteur avec la plus grande différence entre la participation actuelle et l'objectif 2030 en renouvelables.",
+"in_tok": 93,
+"out_tok": 33
+},
+"856": {
+"text": "Quié们是参与“文章179”评估的关键角色（公共管理机构、管理者、协会、机构）？",
+"in_tok": 111,
+"out_tok": 27
+},
+"860": {
+"text": "Objectifs globaux et par secteur pour les énergies renouvelables en France à court terme 2023 dans le cadre du Plan de programmation énergétique (PPE)",
+"in_tok": 111,
+"out_tok": 43
+},
+"863": {
+"text": "Calculer l'augmentation en pourcentage des prix de l'énergie en France entre juin 2021 et mars 2023.",
+"in_tok": 103,
+"out_tok": 33
+},
+"864": {
+"text": "Quel segmente de la chaîne de production présente la plus grande concentration géographique, et quel est son indice HHI ?",
+"in_tok": 96,
+"out_tok": 29
+},
+"865": {
+"text": "Quelle quantité de CO2 gCO2eq/kWh est émise pour l'énergie éolienne terrestre en France selon l'analyse du cycle de vie (ACV)?",
+"in_tok": 106,
+"out_tok": 42
+},
+"866": {
+"text": "Équivalence de 1 Mtep en gigavatios-heure (GWh)",
+"in_tok": 88,
+"out_tok": 20
+},
+"867": {
+"text": "Filiations thermochimiques de conversion de biomasse lignocellulosique",
+"in_tok": 89,
+"out_tok": 18
+},
+"869": {
+"text": "Quels sont les impacts économiques et environnementaux du développement de l'autoconsommation photovoltaïque sur toit en comparaison avec les centrales solaires sur terre ?",
+"in_tok": 110,
+"out_tok": 41
+},
+"871": {
+"text": "Quelle conclusion peut-on tirer de l'évolution de la production d'énergie solaire thermique entre 1990 et 2022 pour les DOM ?",
+"in_tok": 107,
+"out_tok": 38
+},
+"872": {
+"text": "Está prévue la transmission de données sur les réseaux de chaleur et de froid dans l'article 179 de la LTECV?",
+"in_tok": 99,
+"out_tok": 33
+},
+"873": {
+"text": "Quel est le potentiel technique-économique de la photovoltaïque en autoconsommation estimé par RTE pour l'horizon 2035 en France?",
+"in_tok": 108,
+"out_tok": 39
+},
+"874": {
+"text": "Description de la méthodologie employée pour constituer et analyser le corpus bibliographique sur la biomasse en France à horizon 2050.",
+"in_tok": 104,
+"out_tok": 34
+},
+"875": {
+"text": "Les coûts sanitaires liés à la contamination de l'air sont-ils inclus dans le modèle TiTAN ?",
+"in_tok": 94,
+"out_tok": 27
+},
+"876": {
+"text": "Résumez l'aspect technologique des cellules photovoltaïques (matériaux utilisés et processus de fonctionnement).",
+"in_tok": 95,
+"out_tok": 31
+},
+"878": {
+"text": "Quel ordonnance du Journal officiel de la République française a modifié en 2021 le méthodologie de calcul et les modalités d'établissement du diagnostic de performance énergétique?",
+"in_tok": 113,
+"out_tok": 47
+},
+"880": {
+"text": "Quels sont les effets de l'énergie nucléaire régionale sur l'emploi et l'économie locale ?",
+"in_tok": 91,
+"out_tok": 27
+},
+"881": {
+"text": "risques économiques, technologiques, environnementaux et géopolitiques relatifs au platine en 2020",
+"in_tok": 97,
+"out_tok": 29
+},
+"883": {
+"text": "Combien d'emplois directs et indirects comptait la chaîne de méthanisation en France en 2013?",
+"in_tok": 98,
+"out_tok": 30
+},
+"884": {
+"text": "Indique la quantité totale en milliards d'euros destinée aux dépenses environnementales en 2021 par les établissements industriels français de 20 employés ou plus.",
+"in_tok": 113,
+"out_tok": 46
+},
+"885": {
+"text": "Quelle est la quantité totale (en tonnes) de biomasse méthanisable estimée pour l'année 2036 selon l'étude ADEME 2013 ?",
+"in_tok": 110,
+"out_tok": 43
+},
+"886": {
+"text": "Quels sont les défis des ressources minières dans le déploiement massif de l'énergie photovoltaïque ?",
+"in_tok": 98,
+"out_tok": 28
+},
+"888": {
+"text": "Comparaison de la valeur ajoutée de la chaîne photovoltaïque en France : le bas de la chaîne en production contre la fabrication de modules",
+"in_tok": 106,
+"out_tok": 34
+},
+"889": {
+"text": "Méthodes de surveillance des marchés gros utilisées par la CRE",
+"in_tok": 86,
+"out_tok": 16
+},
+"890": {
+"text": "Quels gestes énergétiques ont le plus d'impact sur la réduction des émissions de CO₂ selon l'enquête Tremi 2020 ?",
+"in_tok": 111,
+"out_tok": 38
+},
+"891": {
+"text": "La inversión en technologies de production, stockage et distribution d'énergie constitue-t-elle une variable du secteur énergétique du modèle tecnoéconomique TiTAN?",
+"in_tok": 107,
+"out_tok": 39
+},
+"892": {
+"text": "Les superficies registrées par les évaluateurs DPE sont généralement supérieures à那些选项被错误地移除或替换，导致句子不完整。正确的翻译应为：“Les superficies registrées par les évaluateurs DPE sont généralement supérieures à celles de Fideli pour les maisons strictement empaillées ?”",
+"in_tok": 104,
+"out_tok": 79
+},
+"893": {
+"text": "Quelque chose est observé lors de la comparaison du nombre de références liées à JPME entre 2023 et 2024?",
+"in_tok": 101,
+"out_tok": 37
+},
+"895": {
+"text": "Comment l'haute teneur en effort énergétique des ménages modestes influence-t-elle les stratégies de transition énergétique en France?",
+"in_tok": 104,
+"out_tok": 35
+},
+"897": {
+"text": "Explique comment la concentration géographique du consommation énergétique modifie la stratégie financière des entreprises?",
+"in_tok": 94,
+"out_tok": 25
+},
+"900": {
+"text": "Dé la part des voitures 100 % électriques en 2028 et en 2018.",
+"in_tok": 99,
+"out_tok": 29
+},
+"902": {
+"text": "Comparaison des facteurs d'émission en consommation entre le charbon et le pétrole (kgCO2/kWh)",
+"in_tok": 97,
+"out_tok": 29
+},
+"903": {
+"text": "Analysez comment l'approche du budget carbone et les hypothèses d'austérité énergétique influencent la trajectoire de décarbonisation prévue par TiTan.",
+"in_tok": 109,
+"out_tok": 42
+},
+"905": {
+"text": "Nombre du fournisseur d'électricité français qui a reçu une carte rouge en 2024 pour non-paiement des clients producteurs d'électricité photovoltaïque",
+"in_tok": 108,
+"out_tok": 40
+},
+"906": {
+"text": "Analyse des limites économiques du modèle TiTAN",
+"in_tok": 83,
+"out_tok": 13
+},
+"911": {
+"text": "pourcentage de ménages vulnérables en Île-de-France: 2022",
+"in_tok": 88,
+"out_tok": 23
+},
+"912": {
+"text": "Quel pourcentage de la production primaire de plomb utilisé dans la technologie des perovskites provient de Chine?",
+"in_tok": 97,
+"out_tok": 29
+},
+"913": {
+"text": "Quels sont les gisements potentiels de magnétites qui ont été identifiés ?",
+"in_tok": 90,
+"out_tok": 22
+},
+"915": {
+"text": "Indique le principal marché mondial pour l'énergie éolienne marine et les véhicules électriques.",
+"in_tok": 91,
+"out_tok": 24
+},
+"916": {
+"text": "Énumère les différents types de travaux qui bénéficient du prêt écologique à type zéro (PTZ écologique) ainsi que les économies d'énergie associées en MWh/an pour l'année 2019.",
+"in_tok": 121,
+"out_tok": 54
+},
+"917": {
+"text": "Présentez et expliquez le rôle du Nord-Pas-de-Calais en tant que crossing européen du transport et de la logistique.",
+"in_tok": 95,
+"out_tok": 31
+},
+"918": {
+"text": "Le modèle TiTAN couvre-t-il les émissions liées aux forêts et au usage de la terre (UTCATF)?",
+"in_tok": 99,
+"out_tok": 30
+},
+"919": {
+"text": "Quelle est la différence en pourcentage des kilomètres voyageés par passager entre 1990 et 2018?",
+"in_tok": 103,
+"out_tok": 31
+},
+"920": {
+"text": "Quel est le nombre d'emplois générés par une unité de méthanisation de 250 kWe en phase de construction et d'exploitation?",
+"in_tok": 104,
+"out_tok": 37
+},
+"923": {
+"text": "À partir de combien de PDL et de consommation en MWh la diffusion est-elle bloquée et pour quel type de professionnel ?",
+"in_tok": 97,
+"out_tok": 32
+},
+"925": {
+"text": "En 2024, les importations de GNL en France ont-elles été supérieures à celles par pipeline ?",
+"in_tok": 97,
+"out_tok": 29
+},
+"928": {
+"text": "Quelle est la distinction entre les systèmes d'accumulation d'énergie électrique prévus pour des périodes courtes et ceux conçus pour l'accumulation sur base saisonnière en France?",
+"in_tok": 114,
+"out_tok": 45
+},
+"929": {
+"text": "Quels facteurs ont influencé les changements dans la consommation d'énergie en Auvergne-Rhône-Alpes en 2023?",
+"in_tok": 101,
+"out_tok": 37
+},
+"930": {
+"text": "L'augmentation des investissements annuels prévue pour RTE dans le cadre du TURPE 7 est-elle plus élevée que celle prévue pour Enedis ?",
+"in_tok": 104,
+"out_tok": 38
+},
+"931": {
+"text": "Expliquez les défis liés à la conciliation entre l'exploitation de l'hydrogène naturel et la protection des droits environnementaux en France.",
+"in_tok": 106,
+"out_tok": 37
+},
+"932": {
+"text": "De quel manière les systèmes électriques métropolitains et d'outre-mer diffèrent-ils en ce qui concerne leur mix énergétique et le niveau d'interconnexion ?",
+"in_tok": 113,
+"out_tok": 43
+},
+"933": {
+"text": "L'augmentation des prix de l'énergie en France a-t-elle entraîné un transfert massif d'entreprises vers les États-Unis ou la Chine ?",
+"in_tok": 108,
+"out_tok": 41
+},
+"934": {
+"text": "pourcentage de familles en difficulté énergétique en France métropolitaine en 2021",
+"in_tok": 93,
+"out_tok": 23
+},
+"935": {
+"text": "impact environnemental éolien terrestre sur la biodiversité en France",
+"in_tok": 86,
+"out_tok": 18
+},
+"937": {
+"text": "La différence entre les prévisions théoriques et les économies réelles d'énergie est plus marked pour l'électricité que pour le gaz après l'isolation thermique?",
+"in_tok": 111,
+"out_tok": 39
+},
+"938": {
+"text": "Identifier les facteurs qui contribuent à la différence entre les économies d'énergie théoriques et réelles après des travaux d'isolation thermique dans les logements français.",
+"in_tok": 113,
+"out_tok": 40
+},
+"939": {
+"text": "valeur totale des investissements industriels verts en France en 2021",
+"in_tok": 89,
+"out_tok": 20
+},
+"940": {
+"text": "L'augmentation de la valeur des importations de bois de chauffage depuis 2013 est due exclusivement à l'augmentation des volumes importés?",
+"in_tok": 106,
+"out_tok": 36
+},
+"941": {
+"text": "confronto elettricità nucleare e rinnovabili in Francia anno 2024",
+"in_tok": 94,
+"out_tok": 26
+},
+"942": {
+"text": "exportations nettes d'électricité France 2024 TWh",
+"in_tok": 88,
+"out_tok": 17
+},
+"944": {
+"text": "La production d'énergie nucléaire de la région Auvergne-Rhône-Alpes représentait le 22% du total national en 2018?",
+"in_tok": 108,
+"out_tok": 38
+},
+"945": {
+"text": "Quel impact a eu la crise énergétique survenue entre 2021 et 2022 sur la définition des tarifs réglementés de vente d'électricité en France ?",
+"in_tok": 125,
+"out_tok": 45
+},
+"946": {
+"text": "Comment comparer les taux d'atteinte des objectifs 2023 entre photovoltaïque et éolien offshore en France?",
+"in_tok": 104,
+"out_tok": 31
+},
+"947": {
+"text": "Quels éléments déterminent la décision de rapporter en Europe la production de composants pour panneaux solaires?",
+"in_tok": 97,
+"out_tok": 26
+},
+"951": {
+"text": "Examiner les transformations des divers secteurs de l'énergie renouvelable en France au cours des dix dernières années, mettant en évidence les évolutions divergentes entre la production hydroélectrique et l'énergie éolique.",
+"in_tok": 129,
+"out_tok": 55
+},
+"952": {
+"text": "Quelle est la différence d'objectif entre l'utilisation du bois pour le chauffage et celle du biogaz dans la stratégie énergétique française jusqu'en 2028?",
+"in_tok": 115,
+"out_tok": 40
+},
+"954": {
+"text": "Les secteurs sidérurgiques ont-ils repris les niveaux de production pré-crise après la diminution des prix de l'énergie en 2023 ?",
+"in_tok": 106,
+"out_tok": 38
+},
+"955": {
+"text": "besoins de biomasse non méthanisée 2030",
+"in_tok": 84,
+"out_tok": 15
+},
+"956": {
+"text": "Combien de unità di pompe di calore geotermiche ont été vendues en France en 2022?",
+"in_tok": 97,
+"out_tok": 29
+},
+"958": {
+"text": "Quel est le volume total estimé de production énergétique à partir de biomasse prévu pour 2028, tenant compte du biogaz et du bois recyclé, exprimé en TWh ?",
+"in_tok": 118,
+"out_tok": 46
+},
+"959": {
+"text": "De quelle manière les mesures de protection de la vie privée des données influencent-elles l'analyse des tendances de consommation énergétique résidentielle en France entre 2018 et 2022 ?",
+"in_tok": 116,
+"out_tok": 53
+},
+"960": {
+"text": "Quelle percentuale d'IRIS est exclue pour les données sur le gaz en raison de la limite de 300 points de livraison ?",
+"in_tok": 101,
+"out_tok": 33
+},
+"961": {
+"text": "confronto crescita energia rinnovabili Francia obiettivi 2030",
+"in_tok": 92,
+"out_tok": 23
+},
+"963": {
+"text": "Quels sont les principaux facteurs qui influencent la précision des données sur le consommation énergétique des réseaux de chauffage et de climatisation en France depuis 2018?",
+"in_tok": 114,
+"out_tok": 45
+},
+"965": {
+"text": "Les pompes à chaleur réduisent-elles les émissions de CO₂ plus que les chaudières individuelles au gaz ?",
+"in_tok": 94,
+"out_tok": 30
+},
+"966": {
+"text": "L'augmentation de la facture énergétique industrielle en France en 2021 est principalement expliquée par l'augmentation des prix plutôt que par celle des volumes consommés?",
+"in_tok": 115,
+"out_tok": 45
+},
+"967": {
+"text": "technologie décarbonisation industrie sidérurgie ciment",
+"in_tok": 82,
+"out_tok": 14
+},
+"968": {
+"text": "Quelles sont les raisons sous-jacentes à la diminution du consommation finale d'énergie en France entre 2020 et 2050 ?",
+"in_tok": 103,
+"out_tok": 38
+},
+"969": {
+"text": "Quelle a été l'évolution du consommation de polysilicium de 2013 à 2019, et quelles innovations technologiques sont à l'origine de cette diminution ?",
+"in_tok": 114,
+"out_tok": 48
+},
+"971": {
+"text": "Énumérez les types de réseaux énergétiques concernés par la publication des données ainsi que les seuils de confidentialité associés à leurs informations résidentielles.",
+"in_tok": 108,
+"out_tok": 40
+},
+"972": {
+"text": "Calcolare l'aumento del tasso di copertura delle reti di teleriscaldamento tra il 2020 e il 2021.",
+"in_tok": 106,
+"out_tok": 38
+},
+"973": {
+"text": "Analyser les facteurs influençant la demande de ressources critiques pour les systèmes photovoltaïques jusqu'en 2030.",
+"in_tok": 102,
+"out_tok": 32
+},
+"976": {
+"text": "Quelle percentage des consumatori residenziali beneficiava delle tariffe regolamentate dell'elettricità in Francia alla fine del 2024?",
+"in_tok": 107,
+"out_tok": 38
+},
+"979": {
+"text": "Confronter le consommation énergétique des secteurs métallurgique et chimique dans la région Hauts-de-France en 2019, en pourcentage du consommation totale nationale de chacun de ces deux secteurs.",
+"in_tok": 121,
+"out_tok": 57
+},
+"981": {
+"text": "Quelles sont les régions de la France métropolitaine dans lesquelles la précarité énergétique est la plus accentuée, ainsi que les proportions correspondantes ?",
+"in_tok": 108,
+"out_tok": 39
+},
+"982": {
+"text": "évolution utilisation biogaz France 2012 à 2022",
+"in_tok": 90,
+"out_tok": 19
+},
+"983": {
+"text": "Quel secteur a enregistré une baisse plus importante de sa production entre 2021 et 2024 : l'industrie siderurgique ou celle des produits chimiques de base ?",
+"in_tok": 118,
+"out_tok": 47
+},
+"984": {
+"text": "Confronta l'évolution des tarifs électriques entre 2021 et 2024 pour les contrats à basse puissance (C4-C5) et ceux à haute tension (C2-C3).",
+"in_tok": 126,
+"out_tok": 51
+},
+"987": {
+"text": "Évaluer l'impact des conditions météorologiques inhabituelles observées en 2023 sur la consommation et la production d'énergie dans la région Auvergne-Rhône-Alpes.",
+"in_tok": 114,
+"out_tok": 48
+},
+"989": {
+"text": "Identifie la demande prévue de biomasse non méthanisée en France pour 2030 en fonction des scénarios énergétiques.",
+"in_tok": 103,
+"out_tok": 33
+},
+"990": {
+"text": "Confronter les risques d'approvisionnement liés au tellure et au plomb dans les chaînes de production photovoltaïque et exposer leurs principales sources.",
+"in_tok": 106,
+"out_tok": 40
+},
+"991": {
+"text": "Quel est l'objectif de la France en matière d'énergies renouvelables d'ici 2030 et dans quel cadre stratégique est-il inséré?",
+"in_tok": 109,
+"out_tok": 40
+},
+"993": {
+"text": "Quelle proportion des consommateurs domestiques était couverte par les tarifs réglementés de vente d'électricité à la fin de l'année 2024?",
+"in_tok": 108,
+"out_tok": 40
+},
+"995": {
+"text": "différence émissions polycarbonate France Chine kgCO2eq/kg",
+"in_tok": 87,
+"out_tok": 17
+},
+"996": {
+"text": "Décrire les actions nécessaires pour renforcer la gouvernance du dispositif selon l'article 179 en s'appuyant sur les rapports d'expérience des acteurs concernés",
+"in_tok": 111,
+"out_tok": 41
+},
+"997": {
+"text": "Quelles sont les différences environnementales entre l'utilisation de la biomasse agricole et forestière en France à l'horizon 2050?",
+"in_tok": 104,
+"out_tok": 37
+},
+"998": {
+"text": "Décrire comment différentes filières énergétiques montrent une synergie dans le cadre du système électrique français, selon l'analyse réalisée par le modèle TiTAN.",
+"in_tok": 116,
+"out_tok": 38
+},
+"1000": {
+"text": "Énumérez les défis techniques identifiés dans la mise en œuvre de l'article 179 et leurs impacts sur la qualité des données énergétiques",
+"in_tok": 105,
+"out_tok": 37
+},
+"1002": {
+"text": "Les réstructurations énergétiques globales permettent-elles des réductions des émissions de CO₂ supérieures à celles des interventions isolées ?",
+"in_tok": 103,
+"out_tok": 36
+},
+"1003": {
+"text": "Énumérez les catégories d'acteurs impliqués dans le dispositif de l'article 179 et les secteurs d'intervention respectifs.",
+"in_tok": 102,
+"out_tok": 37
+},
+"1005": {
+"text": "Rôle des TRVE dans la stabilité des prix de l'électricité en France 2023",
+"in_tok": 94,
+"out_tok": 25
+},
+"1007": {
+"text": "Pourquoi les tarifs réglementés sont-ils perçus comme plus stables par rapport aux offres des fournisseurs alternatifs, même avec l'elimination progressive de l'ARENH?",
+"in_tok": 111,
+"out_tok": 45
+},
+"1008": {
+"text": "Énumérez les aides gouvernementales mentionnées pour atténuer l'augmentation des prix de l'énergie entre 2021 et 2024, avec les secteurs d'application relatifs.",
+"in_tok": 120,
+"out_tok": 50
+},
+"1009": {
+"text": "Quels sont les sept interventions de réqualification énergétique identifiées dans l'étude Tremi 2020 ?",
+"in_tok": 100,
+"out_tok": 28
+},
+"1010": {
+"text": "Quels métaux ou minéraux sont essentiels pour le développement des technologies photovoltaïques décrites dans le texte, et d'où proviennent leurs principales sources d'approvisionnement ?",
+"in_tok": 115,
+"out_tok": 45
+},
+"1011": {
+"text": "confronto impiego pompe di calore e filiera legno nel settore delle energie rinnovabili in Francia",
+"in_tok": 98,
+"out_tok": 30
+},
+"1012": {
+"text": "Est-il vrai que les échanges d'électricité internationaux contribuent à la stabilité du réseau sans nécessiter systématiquement de nouveaux renforcements des lignes ?",
+"in_tok": 110,
+"out_tok": 39
+},
+"1014": {
+"text": "Décrivez le rôle du secteur nucléaire dans la dynamique économique et sociale des régions Auvergne-Rhône-Alpes et Normandie.",
+"in_tok": 105,
+"out_tok": 37
+},
+"1015": {
+"text": "Quel impact a eu l'application de la RE 2020 sur la mesure des émissions de CO₂ dans les réseaux de chauffage et de refroidissement en France?",
+"in_tok": 115,
+"out_tok": 42
+},
+"1016": {
+"text": "Examiner les éléments qui ont favorisé la croissance rapide de la production d'énergie solaire photovoltaïque en France à partir de 2009.",
+"in_tok": 107,
+"out_tok": 36
+},
+"1017": {
+"text": "Quels sont les impacts environnementaux et sociaux liés à la production de cuivre et d'aluminium, et comment le recyclage peut-il atténuer ces effets ?",
+"in_tok": 107,
+"out_tok": 39
+},
+"1018": {
+"text": "Quel est l'approximation du rapport entre l'investissement moyen des grands établissements et celui des petits établissements en 2021?",
+"in_tok": 102,
+"out_tok": 37
+},
+"1019": {
+"text": "Calculer la percentuale de production photovoltaïque solaire autoconsommée par rapport à la production totale en métropole française pour l'année 2022.",
+"in_tok": 110,
+"out_tok": 41
+},
+"1021": {
+"text": "Étudiez dans quelle mesure les consultations publiques et les auditions ont contribué à l'élaboration des décisions adoptées par la CRE en 2024.",
+"in_tok": 107,
+"out_tok": 40
+},
+"1023": {
+"text": "investissements réduction consommation énergie énergies propres questions prioritaires secteur industriel 2021",
+"in_tok": 93,
+"out_tok": 28
+},
+"1026": {
+"text": "Quelles sont les différences entre les gisements d'hydrogène naturel emprisonné et l'hydrogène dissous dans les aquifères en termes de potentiel d'exploitation ?",
+"in_tok": 116,
+"out_tok": 48
+},
+"1027": {
+"text": "Quel était l'importo totale, en 2021, degli studi dedicati alla preparazione d'investimenti en matière de protection de l'environnement?",
+"in_tok": 106,
+"out_tok": 40
+},
+"1029": {
+"text": "L'augmentation de la facture énergétique de l'industrie française entre 2019 et 2022 est principalement attribuable à l'augmentation des prix de l'énergie plutôt que au volume de consommation?",
+"in_tok": 125,
+"out_tok": 56
+},
+"1030": {
+"text": "évolution du marché du gaz selon la PPE versus stratégie industrielle 2020-2030",
+"in_tok": 96,
+"out_tok": 24
+},
+"1032": {
+"text": "Quels éléments justifient le maintien des TRVE comme référence tarifaire, même avec les changements annoncés jusqu'en 2026?",
+"in_tok": 105,
+"out_tok": 35
+},
+"1033": {
+"text": "Évaluer l'impact de l'intégration des données définitives relatifs aux certificats de réduction d'énergie sur les estimations du nombre de familles ayant bénéficié d'aides et des économies d'énergie réalisées en 2019.",
+"in_tok": 132,
+"out_tok": 63
+},
+"1034": {
+"text": "investissement éolien offshore en mer RTE millions d'euros",
+"in_tok": 80,
+"out_tok": 14
+},
+"1035": {
+"text": "L'augmentation de la dépendance à des matériaux comme le cuivre et le ruthénium dans les réseaux intelligents augmente-t-elle les risques d'approvisionnement en raison de leur concentration géographique ?",
+"in_tok": 111,
+"out_tok": 52
+},
+"1036": {
+"text": "Confronter les éléments qui intensifient la vulnérabilité énergétique dans les zones rurales et urbaines en France en 2021.",
+"in_tok": 105,
+"out_tok": 37
+},
+"1037": {
+"text": "La dismissione graduale dell'opzione Base per le potenze da 9 a 15 kVA è iniziata nel febbraio 2025?",
+"in_tok": 108,
+"out_tok": 40
+},
+"1038": {
+"text": "Confronto delle autorizzazioni di fornitura di gas tra grandi operatori per diversi tipi di clienti",
+"in_tok": 94,
+"out_tok": 26
+},
+"1039": {
+"text": "À une température supérieure à 200 °C, quel type de réaction se produit pendant la migration de H₂ ?",
+"in_tok": 96,
+"out_tok": 31
+},
+"1040": {
+"text": "L'indice de connexion aux réseaux de chaleur en France est inférieur à celui d'autres pays européens?",
+"in_tok": 100,
+"out_tok": 26
+},
+"1041": {
+"text": "Confronta le potentialités hydroélectriques des sites vierges et des barrages existants en MW et en GWh/année.",
+"in_tok": 101,
+"out_tok": 31
+},
+"1043": {
+"text": "Expliquez comment les travaux d'isolation thermique depuis 2020 aient réduit la consommation de gaz et pourquoi ces économies réelles diffèrent des prévisions théoriques.",
+"in_tok": 114,
+"out_tok": 46
+},
+"1044": {
+"text": "Analysez comment les TRV et la fin programmée de l'ARENH influencent la stabilité des prix et la protection des consommateurs en France.",
+"in_tok": 106,
+"out_tok": 36
+},
+"1045": {
+"text": "Quelles sont les préoccupations concernant la disponibilité des terres rares, dans la lumière de la demande pour l'énergie éolique et les véhicules électriques ?",
+"in_tok": 109,
+"out_tok": 41
+},
+"1046": {
+"text": "Comparaison entre volumes et utilisations : bois d'œuvre vs bois de chauffage dans la filière forêt-bois en France",
+"in_tok": 99,
+"out_tok": 28
+},
+"1047": {
+"text": "Analyser les facteurs déterminants du stockage saisonnier de l'hydrogène en France.",
+"in_tok": 90,
+"out_tok": 23
+},
+"1048": {
+"text": "Prix TVA exclue Gazole routier 2024 (€/l)",
+"in_tok": 91,
+"out_tok": 21
+},
+"1049": {
+"text": "Quel est l'année d'atteinte du potentiel maximum de la ressource \"maïs de sac\" en Bretagne?",
+"in_tok": 99,
+"out_tok": 30
+},
+"1052": {
+"text": "A-t-il été le secteur agroalimentaire qui a engagé la plus haute dépense antinRouterModule in France en 2021?",
+"in_tok": 103,
+"out_tok": 35
+},
+"1053": {
+"text": "Quelles pourcentages de communes et de population ont été couverts chaque année par les opérateurs d'électricité de 2018 à 2022?",
+"in_tok": 110,
+"out_tok": 41
+},
+"1054": {
+"text": "Synthétisez l'impact environnemental de la grande distribution.",
+"in_tok": 84,
+"out_tok": 17
+},
+"1057": {
+"text": "Énumérez les secteurs industriels en France qui consomment la plus grande quantité d'énergie selon les données de 2022.",
+"in_tok": 95,
+"out_tok": 34
+},
+"1059": {
+"text": "Confronto de la réduction moyenne en kgCO₂eq : maisons supérieures à 150 m² vs maisons inférieures à 70 m²",
+"in_tok": 103,
+"out_tok": 40
+},
+"1060": {
+"text": "Quelles différences existent-il entre la diffusion des données au niveau des adresses pour les entreprises et pour le secteur résidentiel en 2020?",
+"in_tok": 111,
+"out_tok": 37
+},
+"1061": {
+"text": "Quel est le significat de la variable PARTR?",
+"in_tok": 80,
+"out_tok": 13
+},
+"1063": {
+"text": "Région de France produisant le plus de déchets par habitant",
+"in_tok": 83,
+"out_tok": 18
+},
+"1064": {
+"text": "Quels sont les principaux types de biomasse agricole identifiés et comment leur contribution change-t-elle dans la période 2016-2028?",
+"in_tok": 107,
+"out_tok": 39
+},
+"1065": {
+"text": "Indiquer la quantité en TWh de l'objectif de réduction d'énergie du cumac établi par la CE pour la période 2006-2010.",
+"in_tok": 113,
+"out_tok": 43
+},
+"1066": {
+"text": "Quelles sont les principales sources de pollution des eaux superficielles dans le bassin Artois-Picardie ?",
+"in_tok": 97,
+"out_tok": 27
+},
+"1068": {
+"text": "Énumérez les variables CONSO, PDL, INDQUAL et THERMOR avec leur signification.",
+"in_tok": 95,
+"out_tok": 25
+},
+"1071": {
+"text": "Indiquer le taux d'émission de l'park éolien offshore français en gCO₂ eq/kWh.",
+"in_tok": 94,
+"out_tok": 26
+},
+"1072": {
+"text": "Indiquer le processus le plus utilisé dans la production du titane métal.",
+"in_tok": 85,
+"out_tok": 18
+},
+"1073": {
+"text": "Identifiez la filière énergétique couverte, puis indiquez pour chacune le périod de disponibilité des données dans les DROM.",
+"in_tok": 99,
+"out_tok": 34
+},
+"1075": {
+"text": "Quels travaux d'isolation permettent une réduction la plus significative de la consommation d'électricité ?",
+"in_tok": 97,
+"out_tok": 28
+},
+"1078": {
+"text": "Quels sont les symboles chimiques des nutriments qui composent les résidus forestiers?",
+"in_tok": 91,
+"out_tok": 24
+},
+"1079": {
+"text": "Analyser les risques environnementaux liés à un plus grand utilisation de la biomasse forestière et les mesures proposées pour les atténuer.",
+"in_tok": 103,
+"out_tok": 35
+},
+"1080": {
+"text": "Quelles sont les instructions pour exécuter la procédure de ségmentation des données.",
+"in_tok": 90,
+"out_tok": 22
+},
+"1081": {
+"text": "Indiquer la puissance du moteur électrique en kW des nouvelles générations de véhicules électriques du groupe PSA.",
+"in_tok": 99,
+"out_tok": 26
+},
+"1084": {
+"text": "Quels sont les principaux secteurs responsables de la pollution lumineuse dans le Pas-de-Calais en 2012?",
+"in_tok": 98,
+"out_tok": 30
+},
+"1085": {
+"text": "Énumérez les indicateurs macroéconomiques mentionnés dans la PPE pour l'année 2016 en France.",
+"in_tok": 97,
+"out_tok": 30
+},
+"1087": {
+"text": "Quels sont les fournisseurs d'énergie qui ont reçu un carton rouge du médiateur national de l'énergie en 2024 ?",
+"in_tok": 105,
+"out_tok": 35
+},
+"1088": {
+"text": "Indiquer les régions où l'évolution de la production d'énergie solaire thermique est étudiée.",
+"in_tok": 94,
+"out_tok": 25
+},
+"1089": {
+"text": "Le coût marginal en €/MWh des réacteurs nucléaires",
+"in_tok": 84,
+"out_tok": 16
+},
+"1090": {
+"text": "Analysez l'impact des travaux d'isolation thermique sur la consommation d'électricité et de gaz en France entre 2018 et 2023.",
+"in_tok": 113,
+"out_tok": 42
+},
+"1091": {
+"text": "De quel manière les conditions climatiques et le mode de vie des noyaux familiaux influencent-ils l'efficacité des réstructurations thermiques pour réduire la consommation d'énergie ?",
+"in_tok": 113,
+"out_tok": 48
+},
+"1092": {
+"text": "Expliquez comment l'analyse de l'Insee en 2021 considère les nuclei familiari les plus aisés dont le TEE dépasse la barre des 9,2%.",
+"in_tok": 113,
+"out_tok": 46
+},
+"1094": {
+"text": "Quel est le rapport entre la quantité d'aluminium nécessaire en kg par m2 pour un module photovoltaïque au sol et celui monté sur toit ?",
+"in_tok": 109,
+"out_tok": 36
+},
+"1096": {
+"text": "Indiquer la mesure prévue par l'État pour l'atténuation des zones à basse émission (ZFE).",
+"in_tok": 97,
+"out_tok": 28
+},
+"1098": {
+"text": "Indiquer le facteur d'émission du nucléaire en gCO2/kWh publié par l'IPCC.",
+"in_tok": 94,
+"out_tok": 26
+},
+"1099": {
+"text": "Les externalités non climatiques comme la santé ou l'in Pollution sont-elles valorisées dans le modèle technico-économique d'optimisation du système énergétique français TiTAN ?",
+"in_tok": 111,
+"out_tok": 43
+},
+"1100": {
+"text": "Quelles sources d'énergie renouvelable produisent exclusivement de l'électricité?",
+"in_tok": 90,
+"out_tok": 22
+},
+"1101": {
+"text": "Quel est l'important maximal estimé des investissements, en euros, nécessaires pour la production locale de lingots, wafers, cellules et assembly ?",
+"in_tok": 106,
+"out_tok": 38
+},
+"1105": {
+"text": "Quelle est la百分比减少 Nord-Pas-de-Calais 工业废物之间2011年和2012年？",
+"in_tok": 105,
+"out_tok": 31
+},
+"1106": {
+"text": "Indicare la soglia di riservatezza in MWh per i dati residenziali.",
+"in_tok": 90,
+"out_tok": 22
+},
+"1107": {
+"text": "Production d'énergie renouvelable en France en 2022 : déchets domestiques contre biogaz",
+"in_tok": 96,
+"out_tok": 27
+},
+"1108": {
+"text": "Kseniya Khromova est-elle nommée coprésidente du comité de gestion REMIT de l'ACER?",
+"in_tok": 95,
+"out_tok": 29
+},
+"1110": {
+"text": "Le fournisseur EDF a-t-il mal évalué les factures mensuelles d'une consommatrice qui a changé de fournisseur de gaz ?",
+"in_tok": 103,
+"out_tok": 34
+},
+"1111": {
+"text": "Quel est l'objectif en TWh de réduction cumulée d'énergie fixé par la CE pour la période 2015-2017?",
+"in_tok": 110,
+"out_tok": 39
+},
+"1112": {
+"text": "Différences : superficie registrata des maisons accouplées DPE : France",
+"in_tok": 88,
+"out_tok": 21
+},
+"1113": {
+"text": "Expliquez comment les composants climat, revenu et patrimoine immobilier influencent les taux régionaux de vulnérabilité énergétique en France en 2022.",
+"in_tok": 113,
+"out_tok": 43
+},
+"1114": {
+"text": "Quel est le secteur avec l'intensité énergétique la plus élevée selon l'Insee?",
+"in_tok": 89,
+"out_tok": 25
+},
+"1116": {
+"text": "Pourcentage de études qui montrent des effets négatifs des digestats sur la microflora",
+"in_tok": 89,
+"out_tok": 24
+},
+"1117": {
+"text": "Énumérez les différents types de capitaux propres définis en TiTAN.",
+"in_tok": 89,
+"out_tok": 20
+},
+"1118": {
+"text": "Comparaison de la diffusion des données sur la consommation d'énergie : Enedis/GRDF vs Agenzia ORE",
+"in_tok": 94,
+"out_tok": 28
+},
+"1119": {
+"text": "L'énergie dérivante de la combustion de biomasse solide représentait plus du 50% du chauffage renouvelable produit en France en 2017?",
+"in_tok": 111,
+"out_tok": 40
+},
+"1120": {
+"text": "Potentiel hydroélectrique des sites vierges et des barrages existants (MW et GWh/an)",
+"in_tok": 96,
+"out_tok": 25
+},
+"1122": {
+"text": "Énumère les stratégies que EDF utilise pour renforcer sa sécurité d'approvisionnement.",
+"in_tok": 96,
+"out_tok": 22
+},
+"1123": {
+"text": "Quelles activités sont incluses dans le secteur énergétique du modèle technico-économique TiTAN?",
+"in_tok": 93,
+"out_tok": 25
+},
+"1124": {
+"text": "Confronto potenziale residuo dei siti vergini in Francia: 2013 vs 2022",
+"in_tok": 96,
+"out_tok": 28
+},
+"1125": {
+"text": "pression sur les eaux superficielles en Artois-Picardie",
+"in_tok": 85,
+"out_tok": 17
+},
+"1127": {
+"text": "Identifiez les éléments qui positionnent l'eco-projetmage comme un levier stratégique dans la réduction de la vulnérabilité de la France aux interruptions dans l'approvisionnement en semiconducteurs.",
+"in_tok": 119,
+"out_tok": 49
+},
+"1128": {
+"text": "Il rapporto 2024 del Mediatore nazionale dell'energia menziona che le controversie relative al consumo rappresentano il 35% dei ricorsi?",
+"in_tok": 109,
+"out_tok": 41
+},
+"1130": {
+"text": "Indiquer ce qui influence fortement l'acceptabilité sociale de l'hydrogène.",
+"in_tok": 89,
+"out_tok": 20
+},
+"1132": {
+"text": "Quantité en TWh des importations de bois-énergie en France pour 2022",
+"in_tok": 93,
+"out_tok": 21
+},
+"1133": {
+"text": "Le projet Phoenix fait-il partie de la stratégie de stockage de l'énergie lancée en France ?",
+"in_tok": 94,
+"out_tok": 22
+},
+"1134": {
+"text": "Indiquer les facteurs qui expliquent la diminution des émissions industrielles d'eau entre 2005 et 2012 Nord-Pas-de-Calais.",
+"in_tok": 110,
+"out_tok": 40
+},
+"1135": {
+"text": "Évolution du consommation énergétique pour les logements soumis à des travaux d'isolation thermique en France期间2018-2023",
+"in_tok": 109,
+"out_tok": 38
+},
+"1136": {
+"text": "Confronta i risparmi medi di CO2 (in kgCO2eq per abitazione) tra pompe di calore e sistemi ibridi.",
+"in_tok": 104,
+"out_tok": 36
+},
+"1137": {
+"text": "Énumère les divers pourcentages d'alignements selon Fideli 2022.",
+"in_tok": 90,
+"out_tok": 23
+},
+"1139": {
+"text": "Quels sont les trois types de prix dans lesquels se présente l'évolution du prix de l'électricité pour les familles en France?",
+"in_tok": 106,
+"out_tok": 32
+},
+"1140": {
+"text": "Énumérez les principaux acteurs impliqués dans la collecte et l'utilisation des données énergétiques, comme les gestionnaires de réseaux, les collectivités et la CRE.",
+"in_tok": 111,
+"out_tok": 44
+},
+"1142": {
+"text": "De quelles manières les équivalences énergétiques permettent-elles de comparer différentes sources d'énergie renouvelable sur une base commune ?",
+"in_tok": 98,
+"out_tok": 35
+},
+"1143": {
+"text": "Quel est le CAPEX estimé en 2030 pour un camion lourd à hydrogène selon le modèle TiTAN?",
+"in_tok": 101,
+"out_tok": 33
+},
+"1145": {
+"text": "Analyse des facteurs économiques qui rendent le secteur du bois-énergie un secteur important en France en 2022, tenant compte des coûts et du plan de commerce extérieur.",
+"in_tok": 118,
+"out_tok": 45
+},
+"1146": {
+"text": "Énumère les types de travaux d'isolation thermique réalisés, ainsi que les aides financières mobilisées par les familles.",
+"in_tok": 102,
+"out_tok": 32
+},
+"1147": {
+"text": "Quelle percentage des superfici en cultures annuelles était couverte par le CIPAN en 2010?",
+"in_tok": 97,
+"out_tok": 26
+},
+"1148": {
+"text": "Calculez le total des emplois nucléaires en Auvergne-Rhône-Alpes en 2018.",
+"in_tok": 97,
+"out_tok": 30
+},
+"1149": {
+"text": "Quantité en Mtep de la demande de biomasse non méthanisée qui pourrait être atteinte en 2030",
+"in_tok": 98,
+"out_tok": 27
+},
+"1150": {
+"text": "Synthétiser l'évolution du prix du gazole TVA incluse (€/l) entre 2015 et 2024.",
+"in_tok": 108,
+"out_tok": 35
+},
+"1152": {
+"text": "Quel est le potentiel total 2013 hors site 1 (étude SETEC)?",
+"in_tok": 93,
+"out_tok": 23
+},
+"1153": {
+"text": "Quel est le significat des variables associées aux ventes de supercarburants?",
+"in_tok": 88,
+"out_tok": 20
+},
+"1154": {
+"text": "Quantité Mt volume supplémentaire disponible paille céréales SMNB 2023",
+"in_tok": 88,
+"out_tok": 21
+},
+"1155": {
+"text": "Quelle était la couverture géographique et démographique des données locaux sur le gaz en France en 2022?",
+"in_tok": 100,
+"out_tok": 30
+},
+"1156": {
+"text": "PPE 2019-2028 réacteurs nucléaires à fermer",
+"in_tok": 90,
+"out_tok": 22
+},
+"1157": {
+"text": "Quel est le potentiel hydroélectrique résiduel estimé en 2022 pour les barrages existants en France?",
+"in_tok": 101,
+"out_tok": 31
+},
+"1159": {
+"text": "Énumérez les principaux types d'investissements antipollution effectués par les établissements industriels français comptant 20 employés ou plus en 2021.",
+"in_tok": 113,
+"out_tok": 46
+},
+"1160": {
+"text": "Expliquez comment, malgré les faibles émissions selon l'ACV, l'éolien terrestre et offshore en France soulève des questions environnementales, sociales et paysagères.",
+"in_tok": 117,
+"out_tok": 44
+},
+"1161": {
+"text": "Contribution de l'ACER et de la CRE pour l'application opérationnelle du règlement REMIT",
+"in_tok": 92,
+"out_tok": 25
+},
+"1163": {
+"text": "Identifie le secteur avec la plus grande différence entre la quota actuelle et l'objectif 2030 pour les renouvelables.",
+"in_tok": 106,
+"out_tok": 33
+},
+"1164": {
+"text": "Quels sont les acteurs clés (collectivités, gestionnaires, associations, institutions) qui ont participé à l'évaluation du dispositif \"article 179\" ?",
+"in_tok": 114,
+"out_tok": 40
+},
+"1168": {
+"text": "Objectifs généraux et par filière pour les énergies renouvelables en France jusqu'en 2023 dans le cadre du Plan directeur énergétique (PPE)",
+"in_tok": 114,
+"out_tok": 42
+},
+"1171": {
+"text": "Calcolare l'aumento percentuale dei prezzi dell'energia in Francia tra giugno 2021 e marzo 2023.",
+"in_tok": 105,
+"out_tok": 37
+},
+"1172": {
+"text": "Quel segmente de la chaîne productive a la plus haute concentration géographique et quel est son indice HHI ?",
+"in_tok": 97,
+"out_tok": 27
+},
+"1173": {
+"text": "Quelle quantité de CO2 en gCO2eq/kWh est émise pour l'énergie éolienne terrestre en France selon l'analyse du cycle de vie (ACV)?",
+"in_tok": 113,
+"out_tok": 43
+},
+"1174": {
+"text": "Équivalence de 1 Mtep en gigawattheure (GWh)",
+"in_tok": 86,
+"out_tok": 19
+},
+"1175": {
+"text": "Filière termochimique de conversion de la biomasse lignocellulosique",
+"in_tok": 87,
+"out_tok": 20
+},
+"1177": {
+"text": "Quels sont les impacts économiques et environnementaux du développement de l'autoconsommation photovoltaïque sur toit par rapport aux parcs solaires terrestres ?",
+"in_tok": 106,
+"out_tok": 39
+},
+"1179": {
+"text": "Quelle conclusion peut-on tirer de l'évolution de la production d'énergie solaire thermique entre 1990 et 2022 pour les DROM ?",
+"in_tok": 111,
+"out_tok": 39
+},
+"1180": {
+"text": "L'articolo 179 della LTECV prévoit-il la transmission des données sur les réseaux de télerréchauffement et téléraffranchissement ?",
+"in_tok": 107,
+"out_tok": 42
+},
+"1181": {
+"text": "Quel est le potentiel technique-économique du photovoltaïque en autoconsommation estimé par RTE pour l'horizon 2035 en France?",
+"in_tok": 106,
+"out_tok": 38
+},
+"1182": {
+"text": "Décrivez la méthodologie utilisée pour constituer et analyser le corpus bibliographique sur la biomasse en France à l'horizon 2050.",
+"in_tok": 107,
+"out_tok": 39
+},
+"1183": {
+"text": "Les coûts sanitaires liés à la pollution atmosphérique sont-ils inclus dans le modèle TiTAN ?",
+"in_tok": 93,
+"out_tok": 26
+},
+"1184": {
+"text": "Résumez l'aspect technologique des cellules photovoltaïques (matériaux utilisés et processus de fonctionnement).",
+"in_tok": 99,
+"out_tok": 32
+},
+"1186": {
+"text": "Quel décret du Journal officiel de la République française a modifié en 2021 le méthodologie de calcul et les modalités d'établissement du diagnostic de performance énergétique ?",
+"in_tok": 114,
+"out_tok": 46
+},
+"1188": {
+"text": "Quels sont les effets du nucléaire régional sur l'occupation et l'économie locale ?",
+"in_tok": 93,
+"out_tok": 24
+},
+"1189": {
+"text": "rischi economici, tecnologici, ambientali e geopolitici legati al platino nel 2020",
+"in_tok": 95,
+"out_tok": 27
+},
+"1191": {
+"text": "Combien de postes de travail directs et indirects comptait la filière du biogaz en France en 2013?",
+"in_tok": 100,
+"out_tok": 30
+},
+"1192": {
+"text": "Indicare l'importo totale in miliardi di euro destinato alle spese ambientali nel 2021 da parte degli stabilimenti industriali francesi con 20 dipendenti o più.",
+"in_tok": 116,
+"out_tok": 48
+},
+"1193": {
+"text": "Quelle est la quantité totale (en tonnes) de biomasse méthanisable estimée pour l'année 2036 selon l'étude ADEME 2013?",
+"in_tok": 112,
+"out_tok": 43
+},
+"1194": {
+"text": "Quelles sont les problématiques relatives aux ressources minières dans le déploiement massif du photovoltaïque ?",
+"in_tok": 93,
+"out_tok": 28
+},
+"1196": {
+"text": "Comparaison de la valeur ajoutée de la filière photovoltaïque en France : le downstream de la chaîne sur la production vs la fabrication de modules",
+"in_tok": 103,
+"out_tok": 34
+},
+"1197": {
+"text": "Méthodes de surveillance des marchés aux produits frais utilisées par la CRE",
+"in_tok": 88,
+"out_tok": 18
+},
+"1198": {
+"text": "Quels sont les comportements de réstructuration énergétique ayant le plus d'impact sur la réduction des émissions de CO₂ selon l'enquête Tremi 2020?",
+"in_tok": 115,
+"out_tok": 43
+},
+"1199": {
+"text": "L'investissement dans les technologies de production, de stockage et de distribution de l'énergie constitue-t-il une variable du secteur énergétique du modèle technique-economique TiTAN?",
+"in_tok": 114,
+"out_tok": 43
+},
+"1200": {
+"text": "Les superfici registrate dai tecnici DPE sono generalmente superiori a quelle di Fideli per le case strettamente abbinate?",
+"in_tok": 99,
+"out_tok": 31
+},
+"1201": {
+"text": "Quelle observation se fait-il en comparant le nombre de signalements relatifs à JPME entre 2023 et 2024?",
+"in_tok": 101,
+"out_tok": 34
+},
+"1203": {
+"text": "De quel manière le haut taux de dépenses énergétiques des ménages modestes influence-t-il les stratégies de transition énergétique en France ?",
+"in_tok": 105,
+"out_tok": 35
+},
+"1205": {
+"text": "Expliquez comment la concentration géographique du consommation énergétique modifie la stratégie financière des entreprises?",
+"in_tok": 97,
+"out_tok": 26
+},
+"1208": {
+"text": "Indique la quota des autos 100 % électriques en 2028 et en 2018.",
+"in_tok": 98,
+"out_tok": 29
+},
+"1210": {
+"text": "Comparaison des facteurs d'émission en consommation entre charbon et pétrole (kgCO2/kWh)",
+"in_tok": 94,
+"out_tok": 27
+},
+"1211": {
+"text": "Analizzate come l'approccio del bilancio di carbonio e le ipotesi di sobrietà energetica influenzano la traiettoria di decarbonizzazione prevista da TiTan.",
+"in_tok": 115,
+"out_tok": 47
+},
+"1213": {
+"text": "Nom du fournisseur d'énergie électrique français qui a reçu un carton jaune en 2024 pour non-paiement de clients producteurs d'énergie photovoltaïque",
+"in_tok": 116,
+"out_tok": 41
+},
+"1214": {
+"text": "Analyse des limites économiques du modèle TiTAN",
+"in_tok": 82,
+"out_tok": 13
+},
+"1219": {
+"text": "pourcentage de familles vulnérables en Île-de-France: 2022",
+"in_tok": 90,
+"out_tok": 22
+},
+"1220": {
+"text": "Quelle est la part en pourcentage de la production primaire de plomb utilisée dans la technologie des perovskites qui provient de la Chine ?",
+"in_tok": 102,
+"out_tok": 36
+},
+"1221": {
+"text": "Quels sont les gisements potentiels de magnétites qui ont été identifiés ?",
+"in_tok": 89,
+"out_tok": 22
+},
+"1223": {
+"text": "Indique le principal marché mondial pour l'énergie éolique offshore et les véhicules électriques.",
+"in_tok": 97,
+"out_tok": 24
+},
+"1224": {
+"text": "Énumérez les différents types de travaux qui bénéficient du prêt écologique à taux zéro (éco-PTZ) ainsi que les économies énergétiques en MWh/an pour l'année 2019.",
+"in_tok": 127,
+"out_tok": 55
+},
+"1225": {
+"text": "Présentez et expliquez le rôle du Nord-Pas-de-Calais en tant que crossing européen des transports et de la logistique.",
+"in_tok": 100,
+"out_tok": 31
+},
+"1226": {
+"text": "Le modèle TiTAN couvre les émissions relatives aux forêts et à l'utilisation du sol (UTCATF)?",
+"in_tok": 96,
+"out_tok": 27
+},
+"1227": {
+"text": "Quelle est la différence en pourcentage des passagers-kilomètre entre 1990 et 2018?",
+"in_tok": 100,
+"out_tok": 29
+},
+"1228": {
+"text": "Quel est le nombre de postes de travail générés par une unité de méthanisation de 250 kWe en phase de construction et d'exercice?",
+"in_tok": 107,
+"out_tok": 38
+},
+"1231": {
+"text": "À partir de combien de PDL et de MWh de consommation la diffusion est-elle bloquée et pour quel type de professionnel ?",
+"in_tok": 101,
+"out_tok": 32
+},
+"1233": {
+"text": "Les importations de gaz LNG en France en 2024 ont-elles été supérieures aux importations par pipeline ?",
+"in_tok": 92,
+"out_tok": 28
+},
+"1236": {
+"text": "Quel est la différence entre les systèmes d'énergie électrique de stockage à court terme et ceux conçus en France pour le stockage sur saison ?",
+"in_tok": 113,
+"out_tok": 34
+},
+"1237": {
+"text": "Quels facteurs ont influencé les changements dans la consommation d'énergie en Auvergne-Rhône-Alpes en 2023?",
+"in_tok": 108,
+"out_tok": 37
+},
+"1238": {
+"text": "Est-ce que l'augmentation annuelle des investissements prévue dans le cadre de TURPE 7 pour RTE est supérieure à celle prévue pour Enedis ?",
+"in_tok": 110,
+"out_tok": 39
+},
+"1239": {
+"text": "Expliquez les défis liés à l'harmonisation de l'utilisation d'hydrogène naturel avec la protection des droits environnementaux en France.",
+"in_tok": 107,
+"out_tok": 36
+},
+"1240": {
+"text": "Comment se différencient les systèmes électriques dans la métropole française et dans les territoires ultramarins en ce qui concerne leur mix énergétique et leur degré de mutualisation ?",
+"in_tok": 120,
+"out_tok": 45
+},
+"1241": {
+"text": "A-t-il y eu une massive délocalisation d'entreprises en Amérique du Nord ou en Chine en raison de l'augmentation des prix de l'énergie en France ?",
+"in_tok": 108,
+"out_tok": 40
+},
+"1242": {
+"text": "Taux en pourcentage des ménages en énergie pauvreté en France (aires européennes) en 2021",
+"in_tok": 97,
+"out_tok": 30
+},
+"1243": {
+"text": "Effets environnementaux du wind éolien onshore sur la biodiversité en France",
+"in_tok": 92,
+"out_tok": 20
+},
+"1245": {
+"text": "Le différences entre les prévisions théoriques et les réelles économies d'énergie en électricité après une isolation thermique sont-elles plus marquées que celles en gaz ?",
+"in_tok": 112,
+"out_tok": 43
+},
+"1246": {
+"text": "Identification des facteurs contribuant à la différence entre les économies d'énergie théoriques et réelles après des mesures d'isolation thermique dans les bâtiments résidentiels en France.",
+"in_tok": 120,
+"out_tok": 44
+},
+"1247": {
+"text": "Valeur totale des investissements industriels verts en France en 2021",
+"in_tok": 93,
+"out_tok": 20
+},
+"1248": {
+"text": "Le renforcement de la valeur des importations d'énergie bois depuis 2013 est-il dû exclusivement à une augmentation des quantités importées ?",
+"in_tok": 105,
+"out_tok": 35
+},
+"1249": {
+"text": "Comparaison de l'énergie nucléaire et des énergies renouvelables en France en 2024",
+"in_tok": 91,
+"out_tok": 27
+},
+"1250": {
+"text": "Netto-Stromexporte France 2024 TWh",
+"in_tok": 84,
+"out_tok": 15
+},
+"1252": {
+"text": "Aveugle-t-on la production d'électricité nucléaire dans la région Auvergne-Rhône-Alpes en 2018 pour 22 % de la valeur nationale ?",
+"in_tok": 113,
+"out_tok": 45
+},
+"1253": {
+"text": "Quelles ont été les conséquences de la crise énergétique survenue entre 2021 et 2022 sur la fixation des tarifs de vente réglementés de l'électricité en France ?",
+"in_tok": 120,
+"out_tok": 49
+},
+"1254": {
+"text": "Quelles sont les taux d'atteinte des objectifs entre 2023 entre photovoltaïque et énergie éolienne offshore en France ?",
+"in_tok": 101,
+"out_tok": 35
+},
+"1255": {
+"text": "Quels facteurs déterminent la décision de relocaliser la production de pièces pour panneaux solaires en Europe ?",
+"in_tok": 100,
+"out_tok": 28
+},
+"1259": {
+"text": "Examen des changements de diverses sources d'énergie renouvelable en France au cours des dix dernières années, mettant en évidence les différentes évolutions entre l'électricité produite grâce aux énergies hydrauliques et l'énergie éolienne.",
+"in_tok": 130,
+"out_tok": 61
+},
+"1260": {
+"text": "Quelle objectif distingue l'utilisation du bois pour la production de chaleur de celle du biogaz dans la stratégie énergétique française jusqu'en 2028?",
+"in_tok": 119,
+"out_tok": 39
+},
+"1262": {
+"text": "Les secteurs acier ont-ils repris leurs niveaux de production avant la crise après le recul des prix de l'énergie en 2023 ?",
+"in_tok": 108,
+"out_tok": 37
+},
+"1263": {
+"text": "Biomassebedarf nicht methanisiert 2030",
+"in_tok": 83,
+"out_tok": 15
+},
+"1264": {
+"text": "Combien d'unités de pompes à chaleur géothermiques ont été vendues en France en 2022 ?",
+"in_tok": 96,
+"out_tok": 30
+},
+"1266": {
+"text": "Quelle est l'estimation totale de la production d'énergie à partir de biomasse en 2028, en tenant compte du biométhane et du bois recyclable, exprimée en TWh ?",
+"in_tok": 127,
+"out_tok": 47
+},
+"1267": {
+"text": "Comment les mesures de protection des données influencent-elles l'analyse des tendances du consommation énergétique privée en France entre 2018 et 2022 ?",
+"in_tok": 109,
+"out_tok": 44
+},
+"1268": {
+"text": "Quel pourcentage d'IRIS sont exclus en raison de la limite de 300 points de livraison pour les données de gaz ?",
+"in_tok": 98,
+"out_tok": 31
+},
+"1269": {
+"text": "Comparaison croissance énergies renouvelables objectifs France 2030",
+"in_tok": 91,
+"out_tok": 20
+},
+"1271": {
+"text": "Quels sont les facteurs les plus importants qui influencent la précision des données concernant la consommation d'énergie des réseaux de chaleur et de froid en France depuis 2018 ?",
+"in_tok": 119,
+"out_tok": 48
+},
+"1273": {
+"text": "Réduisent les pompes à chaleur les émissions de CO₂ plus que les chauffages individuels au gaz ?",
+"in_tok": 95,
+"out_tok": 27
+},
+"1274": {
+"text": "Est-ce que l'augmentation de la facturation énergétique industrielle en France en 2021 est principalement due aux hausses de prix et non à une augmentation des consommations ?",
+"in_tok": 126,
+"out_tok": 44
+},
+"1275": {
+"text": "Technologien décarbonation industrie acier industrie ciment",
+"in_tok": 85,
+"out_tok": 15
+},
+"1276": {
+"text": "Quels sont les motifs derrière le recul du consommation d'énergie finale en France entre 2020 et 2050 ?",
+"in_tok": 100,
+"out_tok": 34
+},
+"1277": {
+"text": "Comment s'est développé le consommation de polysilicium de 2013 à 2019 et quelles innovations technologiques sont responsables de cette réduction ?",
+"in_tok": 114,
+"out_tok": 42
+},
+"1279": {
+"text": "Écoutez les types de réseaux énergétiques concernés par la publication de données ainsi que les seuils de confidentialité associés à leurs informations sur les zones d'habitation.",
+"in_tok": 116,
+"out_tok": 43
+},
+"1280": {
+"text": "Calculez l'augmentation de la couverture des réseaux de chaleur entre 2020 et 2021.",
+"in_tok": 103,
+"out_tok": 32
+},
+"1281": {
+"text": "Analyse des facteurs qui influencent la demande de ressources critiques pour les systèmes photovoltaïques jusqu'en 2030.",
+"in_tok": 105,
+"out_tok": 31
+},
+"1284": {
+"text": "Quel pourcentage de consommateurs privés avait droit aux prix régulés de l'électricité en France à la fin 2024?",
+"in_tok": 102,
+"out_tok": 35
+},
+"1287": {
+"text": "Comparez l'usage énergétique de l'industrie métallurgique et chimique dans la région Hauts-de-France en 2019, en pourcentage de l'utilisation énergétique nationale respective de ces deux secteurs.",
+"in_tok": 125,
+"out_tok": 55
+},
+"1289": {
+"text": "Quelles régions en France (zones européennes) présentent-elles la plus forte pauvreté énergétique et quelles proportions correspondantes y sont-elles observées ?",
+"in_tok": 103,
+"out_tok": 39
+},
+"1290": {
+"text": "Développement de l'utilisation du biogaz en France de 2012 à 2022",
+"in_tok": 92,
+"out_tok": 26
+},
+"1291": {
+"text": "Quel secteur économique a connu une diminution plus importante de sa production entre 2021 et 2024 : l'industrie siderurgique ou la production de produits chimiques de base ?",
+"in_tok": 120,
+"out_tok": 48
+},
+"1292": {
+"text": "Comparez l'évolution des tarifs de l'électricité entre 2021 et 2024 pour des contrats à faible puissance (C4-C5) et ceux à haute tension (C2-C3).",
+"in_tok": 121,
+"out_tok": 52
+},
+"1295": {
+"text": "Description des effets des conditions météorologiques inhabituelles observées en 2023 sur la consommation et la production d'énergie dans la région Auvergne-Rhône-Alpes.",
+"in_tok": 127,
+"out_tok": 46
+},
+"1297": {
+"text": "Identifiez la demande projetée de biomasse non méthanisée en France pour l'année 2030 conformément aux scénarios énergétiques politiques.",
+"in_tok": 112,
+"out_tok": 39
+},
+"1298": {
+"text": "Comparez les risques de fourniture associés au tellure et au plomb dans les chaînes de fourniture photovoltaïques et expliquez leurs principales causes.",
+"in_tok": 110,
+"out_tok": 38
+},
+"1299": {
+"text": "Quel est le but que poursuit la France dans le domaine des énergies renouvelables jusqu'en 2030 et dans quel cadre stratégique est-il intégré ?",
+"in_tok": 105,
+"out_tok": 40
+},
+"1301": {
+"text": "Quel était le pourcentage des consommateurs privés couverts par les tarifs de vente de l'électricité régulée à la fin de l'année 2024?",
+"in_tok": 103,
+"out_tok": 43
+},
+"1303": {
+"text": "Différence d'émissions de polysilicium entre la France et la Chine kgCO2eq/kg",
+"in_tok": 88,
+"out_tok": 24
+},
+"1304": {
+"text": "Description des mesures nécessaires pour renforcer la gouvernance du système Art. 179, en tenant compte des expériences pratiques des acteurs concernés",
+"in_tok": 114,
+"out_tok": 37
+},
+"1305": {
+"text": "Quels sont les différences environnementales entre l'utilisation de biomasse agricole et forestière en France en 2050 ?",
+"in_tok": 107,
+"out_tok": 32
+},
+"1306": {
+"text": "Décrivez dans quelle mesure les différents modes de production d'énergie entrent en synergie dans le système électrique français, selon l'analyse réalisée avec le modèle TiTAN.",
+"in_tok": 121,
+"out_tok": 41
+},
+"1308": {
+"text": "Les défis techniques identifiés lors de la mise en œuvre de l'article 179 et leurs impacts sur la qualité des données énergétiques列出所有识别出的技术挑战及其对能源数据质量的影响",
+"in_tok": 113,
+"out_tok": 46
+},
+"1310": {
+"text": "Peuvent des rénovations énergétiques comprehensives réduire davantage les émissions de CO₂ par rapport aux mesures individuelles ?",
+"in_tok": 105,
+"out_tok": 34
+},
+"1311": {
+"text": "Écoutez les catégories des acteurs qui sont engagées dans la mesure en vertu de l'article 179, ainsi que leurs domaines respectifs d'activité.",
+"in_tok": 110,
+"out_tok": 42
+},
+"1313": {
+"text": "Rôle de la TRVE dans la stabilité des prix de l'électricité en France 2023",
+"in_tok": 90,
+"out_tok": 26
+},
+"1315": {
+"text": "Pourquoi les tarifs régulés sont-ils perçus comme plus stables que les offres des fournisseurs alternatifs, même lors de l'abandon progressif du ARENH ?",
+"in_tok": 111,
+"out_tok": 44
+},
+"1316": {
+"text": "écoutez les mesures d'aide gouvernementales mentionnées pour réduire l'augmentation des prix de l'énergie entre 2021 et 2024, avec leurs domaines d'application respectifs.",
+"in_tok": 122,
+"out_tok": 52
+},
+"1317": {
+"text": "Quels sept postes de la rénovation énergétique ont été identifiés dans l'étude Tremi 2020 ?",
+"in_tok": 98,
+"out_tok": 30
+},
+"1318": {
+"text": "Quels métaux ou minerais sont essentiels pour le développement des technologies photovoltaïques décrites dans le texte, et où se trouvent leurs principales sources de approvisionnement ?",
+"in_tok": 111,
+"out_tok": 41
+},
+"1319": {
+"text": "Comparaison de l'emploi dans les pompes à chaleur et le secteur du bois dans le domaine des énergies renouvelables en France",
+"in_tok": 97,
+"out_tok": 33
+},
+"1320": {
+"text": "Est-il vrai que l'échange international d'électricité contribue à la stabilité des réseaux sans nécessiter systématiquement de nouvelles renforcements des lignes ?",
+"in_tok": 115,
+"out_tok": 39
+},
+"1322": {
+"text": "Décrivez le rôle de l'Atomique dans la dynamique économique et sociale des régions Auvergne-Rhône-Alpes et Normandie.",
+"in_tok": 108,
+"out_tok": 36
+},
+"1323": {
+"text": "Quels sont les effets de la mise en œuvre de la RE 2020 sur la mesure des émissions de CO₂ dans les réseaux de chaleur et de froid en France ?",
+"in_tok": 113,
+"out_tok": 45
+},
+"1324": {
+"text": "Examen des facteurs favorisant l'essor rapide de la production photovoltaïque en France depuis 2009.",
+"in_tok": 109,
+"out_tok": 29
+},
+"1325": {
+"text": "Quelles sont les impacts environnementaux et sociaux résultant de la production de cuivre et d'aluminium, et comment peut le recyclage atténuer ces impacts ?",
+"in_tok": 111,
+"out_tok": 37
+},
+"1326": {
+"text": "Quel était approximativement le rapport entre les investissements moyens des grandes institutions et ceux des petites institutions en 2021 ?",
+"in_tok": 109,
+"out_tok": 32
+},
+"1327": {
+"text": "Calculez le pourcentage de la production d'autoconsommation provenant de l'énergie photovoltaïque solaire parmi la production totale en France pour l'année 2022.",
+"in_tok": 115,
+"out_tok": 46
+},
+"1329": {
+"text": "Examinez comment les consultations publiques et les audiences contribuent aux décisions prises par la CRE en 2024.",
+"in_tok": 116,
+"out_tok": 29
+},
+"1331": {
+"text": "Investitions Réduction Énergie consommation énergies propres principales défis secteur industriel 2021",
+"in_tok": 101,
+"out_tok": 27
+},
+"1334": {
+"text": "Quels différences existent-il entre les gisements de hydrogène naturellement inclus et celui dissous dans les aquifères en ce qui concerne le potentiel d'utilisation ?",
+"in_tok": 113,
+"out_tok": 42
+},
+"1335": {
+"text": "Quel était le montant total en 2021 pour des études destinées à la préparation d'investissements en faveur de la protection de l'environnement ?",
+"in_tok": 111,
+"out_tok": 42
+},
+"1337": {
+"text": "Est le hausse de la facturation énergétique de l'industrie française entre 2019 et 2022 principalement attribuable à l'augmentation des prix de l'énergie et non au volume de consommation?",
+"in_tok": 135,
+"out_tok": 55
+},
+"1338": {
+"text": "Développement des marchés de gaz selon PPE versus stratégie industrielle 2020-2030",
+"in_tok": 96,
+"out_tok": 27
+},
+"1340": {
+"text": "Quels éléments justifient la maintien de la TRVE en tant que tarif de référence, même face aux modifications annoncées jusqu'en 2026 ?",
+"in_tok": 111,
+"out_tok": 37
+},
+"1341": {
+"text": "Les effets de l'intégration des données définitives aux certificats d'économies d'énergie sur les estimations de l'ampleur des ménages qui ont profité des mesures de soutien en 2019 ainsi que des économies d'énergie réalisées évaluer.",
+"in_tok": 139,
+"out_tok": 69
+},
+"1342": {
+"text": "Investissements en énergie wind offshore RTE Millions d'euros",
+"in_tok": 79,
+"out_tok": 14
+},
+"1343": {
+"text": "Augmente l'augmentation de la dépendance envers des matériaux comme le cuivre et le ruthenium dans les réseaux électriques intelligents en raison de leur concentration géographique les risques deapprovisionnement?",
+"in_tok": 115,
+"out_tok": 53
+},
+"1344": {
+"text": "Comparez les facteurs qui ont accru la vulnérabilité énergétique dans les zones rurales et urbaines de France en 2021.",
+"in_tok": 112,
+"out_tok": 35
+},
+"1345": {
+"text": "Le déclin progressif de l'option Base pour des services de 9 à 15 kVA a-t-il commencé en février 2025 ?",
+"in_tok": 104,
+"out_tok": 36
+},
+"1346": {
+"text": "Comparaison des autorisations de livraison de gaz entre grands acteurs pour différents types de clients",
+"in_tok": 93,
+"out_tok": 20
+},
+"1347": {
+"text": "À des températures supérieures à 200 °C, quel type de réaction concerne la migration de H₂ ?",
+"in_tok": 98,
+"out_tok": 30
+},
+"1348": {
+"text": "Est la connexion aux réseaux de chaleur à distance en France inférieure à celle dans d'autres pays européens ?",
+"in_tok": 98,
+"out_tok": 27
+},
+"1349": {
+"text": "Comparez le potentiel hydroélectrique d'emplacements non exploités et de barrages existants en MW et en GWh/an.",
+"in_tok": 106,
+"out_tok": 31
+},
+"1351": {
+"text": "Expliquez comment les travaux sur l'isolation thermique depuis 2020 ont réduit la consommation de gaz et pourquoi ces économies réelles diffèrent des prédictions théoriques.",
+"in_tok": 120,
+"out_tok": 46
+},
+"1352": {
+"text": "Analysez comment la TRV et le prévu financement de l’ARENH influencent la stabilité des prix et la protection du consommateur en France.",
+"in_tok": 108,
+"out_tok": 36
+},
+"1353": {
+"text": "Quelles craintes existent concernant la disponibilité des matières rares en raison de la demande en énergie éolienne et véhicules électriques ?",
+"in_tok": 109,
+"out_tok": 37
+},
+"1354": {
+"text": "Comparaison des volumes et des utilisations : bois de couper vs. bois énergétique dans la forêt et l'industrie du bois en France",
+"in_tok": 104,
+"out_tok": 34
+},
+"1355": {
+"text": "Analyse des facteurs déterminants pour l'stockage saisonnier d'hydrogène en France.",
+"in_tok": 91,
+"out_tok": 24
+},
+"1356": {
+"text": "Prix sans TVA pour le carburant diesel 2024 (€/l)",
+"in_tok": 91,
+"out_tok": 22
+},
+"1357": {
+"text": "Quelle est l'année d'atteinte du potentiel maximal de la ressource « Maisstängel » en Bretagne ?",
+"in_tok": 99,
+"out_tok": 29
+},
+"1360": {
+"text": "Le secteur agroalimentaire en France en 2021 a-t-il engendré les coûts environnementaux les plus élevés ?",
+"in_tok": 103,
+"out_tok": 35
+},
+"1361": {
+"text": "Quels pourcentages de communes et de population ont été couverts par les entreprises d'approvisionnement en électricité chaque année de 2018 à 2022 ?",
+"in_tok": 113,
+"out_tok": 43
+},
+"1362": {
+"text": "Synthétiser les impacts environnementaux du commerce de détail.",
+"in_tok": 89,
+"out_tok": 15
+},
+"1365": {
+"text": "Industrie branches en France qui consomment la plus grande quantité d'énergie selon les données de 2022.",
+"in_tok": 101,
+"out_tok": 29
+},
+"1367": {
+"text": "Comparaison de la réduction moyenne en kgCO₂eq du dioxyde de carbone : maisons de plus de 150 m² vs. maisons de moins de 70 m²",
+"in_tok": 111,
+"out_tok": 45
+},
+"1368": {
+"text": "Quel différences y-a-t-il entre la diffusion des données au niveau des destinataires pour les entreprises et pour l'espace résidentiel en 2020 ?",
+"in_tok": 102,
+"out_tok": 38
+},
+"1369": {
+"text": "Quelle est la signification de la variable PARTR ?",
+"in_tok": 80,
+"out_tok": 13
+},
+"1371": {
+"text": "Région(s) de France produisant plus de déchets par habitant",
+"in_tok": 86,
+"out_tok": 19
+},
+"1372": {
+"text": "Quelles sont les principales formes de biomasse agricole identifiées, et comment leur contribution évolue-t-elle期间请提供正确的翻译，而不是给出时间范围。",
+"in_tok": 115,
+"out_tok": 39
+},
+"1373": {
+"text": "Donnez la quantité en TWh de l'économie d'énergie cumulée, fixée par la CEE pour la période 2006-2010.",
+"in_tok": 119,
+"out_tok": 41
+},
+"1374": {
+"text": "Quelles sont les principales sources de pollution des eaux superficielles dans le bassin versant Artois-Picardie ?",
+"in_tok": 104,
+"out_tok": 29
+},
+"1376": {
+"text": "écoutez les variables CONSO, PDL, INDQUAL et THERMOR ainsi que leur signification.",
+"in_tok": 95,
+"out_tok": 24
+},
+"1379": {
+"text": "Donnez la taux d'émission du parc éolien offshore français en gCO₂-éq./kWh.",
+"in_tok": 101,
+"out_tok": 27
+},
+"1380": {
+"text": "Indiquez le procédé le plus utilisé dans la fabrication de la métal titane.",
+"in_tok": 92,
+"out_tok": 21
+},
+"1381": {
+"text": "Identifiez les énergies couvertes et donnez ensuite pour chacune la période de disponibilité des données dans le DROM.",
+"in_tok": 106,
+"out_tok": 31
+},
+"1383": {
+"text": "Quelles isolations permettent la réduction la plus importante de la consommation d'électricité?",
+"in_tok": 92,
+"out_tok": 23
+},
+"1386": {
+"text": "Quels symboles chimiques représentent les nutriments qui composent les résidus forestiers?",
+"in_tok": 94,
+"out_tok": 24
+},
+"1387": {
+"text": "Analysez les risques environnementaux liés à une plus grande utilisation de la biomasse forestière et les mesures proposées pour leur réduction.",
+"in_tok": 112,
+"out_tok": 34
+},
+"1388": {
+"text": "Quelles instructions s'appliquent pour la réalisation du processus de chiffrement des données ?",
+"in_tok": 91,
+"out_tok": 22
+},
+"1389": {
+"text": "Donne la puissance du moteur électrique en kW des nouvelles générations de véhicules électriques du consortium PSA.",
+"in_tok": 103,
+"out_tok": 26
+},
+"1392": {
+"text": "Quels sont les principaux secteurs, qui en 2012 étaient responsables de la lumière nauséabonde dans le Pas-de-Calais ?",
+"in_tok": 102,
+"out_tok": 35
+},
+"1393": {
+"text": "Énumérez les indicateurs macro-économiques mentionnés dans la PPE pour l'année 2016 en France.",
+"in_tok": 101,
+"out_tok": 31
+},
+"1395": {
+"text": "Quels fournisseurs d'énergie ont reçu une carte rouge du médiateur national en 2024 ?",
+"in_tok": 98,
+"out_tok": 27
+},
+"1396": {
+"text": "Donnez les régions où l'development de l'énergie solaire thermique est étudiée.",
+"in_tok": 96,
+"out_tok": 23
+},
+"1397": {
+"text": "Les coûts marginaux en €/MWh des réacteurs nucléaires",
+"in_tok": 83,
+"out_tok": 20
+},
+"1398": {
+"text": "Analysez les effets des travaux d'isolation thermique sur la consommation d'électricité et de gaz en France entre 2018 et 2023.",
+"in_tok": 111,
+"out_tok": 42
+},
+"1399": {
+"text": "Comment les conditions climatiques et le niveau de vie des ménages influencent-ils l'efficacité des améliorations thermiques visant à réduire la consommation d'énergie ?",
+"in_tok": 111,
+"out_tok": 47
+},
+"1400": {
+"text": "Expliquez comment l'analyse de l'Insee de l'année 2021 examine les ménages les plus riches dont le TEE dépasse le seuil de 9,2 %.",
+"in_tok": 121,
+"out_tok": 46
+},
+"1402": {
+"text": "Quelle relation existe-t-il entre la quantité d'aluminium en kg par m2 nécessaires pour un module photovoltaïque monté au sol et celle d'un module standard monté sur toit ?",
+"in_tok": 116,
+"out_tok": 44
+},
+"1404": {
+"text": "Donnez les mesures prévues par l'État pour la mise en place de zones à faibles émissions (ZFE).",
+"in_tok": 105,
+"out_tok": 29
+},
+"1406": {
+"text": "Donnez l'émission de gaz à effet de serne pour l'énergie nucléaire publiée par l'IPCC en gCO2/kWh.",
+"in_tok": 95,
+"out_tok": 34
+},
+"1407": {
+"text": "Les effets non climatiques externes comme la santé ou la pollution de l'environnement sont-ils pris en compte dans le modèle technico-économique d'optimisation du système énergétique français TiTAN ?",
+"in_tok": 121,
+"out_tok": 49
+},
+"1408": {
+"text": "Combien de sources d'énergies renouvelables génèrent uniquement de l'électricité ?",
+"in_tok": 92,
+"out_tok": 23
+},
+"1409": {
+"text": "Quel est le montant maximal estimé de l'investissement en euros nécessaire pour la production locale de barres, de wafers, de cellules et de montage ?",
+"in_tok": 110,
+"out_tok": 38
+},
+"1413": {
+"text": "Quel est le pourcentage du recul des déchets commerciaux dans le Nord-Pas-de-Calais entre 2011 et 2012 ?",
+"in_tok": 107,
+"out_tok": 37
+},
+"1414": {
+"text": "Indiquez la limite de confidentialité en MWh pour les données immobilières.",
+"in_tok": 87,
+"out_tok": 19
+},
+"1415": {
+"text": "Production d'énergies renouvelables en France en 2022 : Ordures ménagères contre biogaz",
+"in_tok": 97,
+"out_tok": 30
+},
+"1416": {
+"text": "A-t-elle été nommée vice-présidente du comité de gestion REMIT de l'ACER ?",
+"in_tok": 105,
+"out_tok": 26
+},
+"1418": {
+"text": "A-t-on accusé le fournisseur EDF d'avoir mal calculé les factures mensuelles d'une cliente qui a changé de fournisseur de gaz ?",
+"in_tok": 113,
+"out_tok": 35
+},
+"1419": {
+"text": "Quel objectif en mégawatt-heure d'économie d'énergie a le Cumac fixé pour la période 2015-2017 pour la CEE ?",
+"in_tok": 107,
+"out_tok": 42
+},
+"1420": {
+"text": "Différences : superficie enregistrée de maisons en rangée portant un DPE : France",
+"in_tok": 97,
+"out_tok": 24
+},
+"1421": {
+"text": "Expliquez comment les composants Climat, Revenu et Patrimoine immobilier influencent les taux régionaux de vulnérabilité énergétique en France en 2022.",
+"in_tok": 118,
+"out_tok": 44
+},
+"1422": {
+"text": "Quel secteur d'activité affiche selon l'Insee la plus haute intensité énergétique?",
+"in_tok": 91,
+"out_tok": 24
+},
+"1424": {
+"text": "Taux de études montrant des effets négatifs des graisses rance sur la microflora",
+"in_tok": 95,
+"out_tok": 26
+},
+"1425": {
+"text": "écoutez les différentes types de capitaux permanents définis dans TiTAN.",
+"in_tok": 93,
+"out_tok": 18
+},
+"1426": {
+"text": "Comparaison de la diffusion de données concernant la consommation d'énergie : Enedis/GRDF vs Agence ORE",
+"in_tok": 95,
+"out_tok": 28
+},
+"1427": {
+"text": "Aveuglé la production d'énergie issue de la combustion de biomasse solide plus de 50 % de la chaleur renouvelable produite en France en 2017 ?",
+"in_tok": 113,
+"out_tok": 44
+},
+"1428": {
+"text": "Potentiel de l'utilisation hydroélectrique dans des sites non exploités et des digues existantes (MW et GWh/an)",
+"in_tok": 102,
+"out_tok": 30
+},
+"1430": {
+"text": "Listez les stratégies que EDF utilise pour renforcer sa sécurité d'approvisionnement.",
+"in_tok": 95,
+"out_tok": 21
+},
+"1431": {
+"text": "Quelles activités sont包含在技术经济模型TiTAN的能源部门中？",
+"in_tok": 95,
+"out_tok": 18
+},
+"1432": {
+"text": "Comparaison du potentiel des restants de valeur en France pour des emplacements non exploités : 2013 vs 2022",
+"in_tok": 104,
+"out_tok": 32
+},
+"1433": {
+"text": "Pression sur les eaux superficielles en Artois-Picardie",
+"in_tok": 89,
+"out_tok": 18
+},
+"1435": {
+"text": "Identifiez les éléments qui positionnent la conception écologique comme levier stratégique pour réduire la vulnérabilité de la France aux interruptions des livraisons de semi-conducteurs.",
+"in_tok": 120,
+"out_tok": 44
+},
+"1436": {
+"text": "Le rapport 2024 du Médiateur national de l’énergie mentionne-t-il que les litiges de consommation représentent 35 % des entrées ?",
+"in_tok": 112,
+"out_tok": 39
+},
+"1438": {
+"text": "Indiquez ce qui influence fortement l'acceptation sociale du hydrogène.",
+"in_tok": 93,
+"out_tok": 19
+},
+"1440": {
+"text": "Menge en TWh de l'importation d'énergie bois en France pour 2022",
+"in_tok": 89,
+"out_tok": 23
+},
+"1441": {
+"text": "Le projet Phoenix est-il intégré dans la stratégie française d'énergie stockage débutée en France ?",
+"in_tok": 94,
+"out_tok": 22
+},
+"1442": {
+"text": "Donnez les facteurs qui expliquent la réduction des entrées industrielles en eau entre 2005 et 2012 dans le Nord-Pas-de-Calais.",
+"in_tok": 114,
+"out_tok": 43
+},
+"1443": {
+"text": "Changement du consommation d'énergie pour les bâtiments d'habitation thermiquement isolés en France期间2018-2023",
+"in_tok": 108,
+"out_tok": 34
+},
+"1444": {
+"text": "Comparez les économies moyennes de CO2 (en kgCO2eq par appartement) entre les pompes à chaleur et les systèmes hybrides.",
+"in_tok": 108,
+"out_tok": 36
+},
+"1445": {
+"text": "Liste les différents taux d'alinéaement en pourcentage selon Fideli 2022.",
+"in_tok": 94,
+"out_tok": 26
+},
+"1447": {
+"text": "Quelles trois types de tarifs existent-il dans le développement du tarif d'électricité pour les ménages en France?",
+"in_tok": 94,
+"out_tok": 29
+},
+"1448": {
+"text": "Identifiez les principaux acteurs impliqués dans la collecte et l'utilisation des données énergétiques, tels que les opérateurs de réseau, les communes et la CRE.",
+"in_tok": 114,
+"out_tok": 44
+},
+"1450": {
+"text": "Comment permettent les équivalents énergétiques le comparaison de différentes sources d'énergie renouvelable sur une base commune ?",
+"in_tok": 99,
+"out_tok": 31
+},
+"1451": {
+"text": "Quels CAPEX seront estimés pour 2030 pour un camion à moteur à hydrogène selon le modèle TiTAN?",
+"in_tok": 107,
+"out_tok": 33
+},
+"1453": {
+"text": "Analysez les facteurs économiques qui ont fait de l'énergie bois un secteur important en France en 2022, en tenant compte des dépenses et du plan de commerce extérieur.",
+"in_tok": 120,
+"out_tok": 43
+},
+"1454": {
+"text": "Liste les types de travaux réalisés en matière de isolation thermique ainsi que les aides financières utilisées par les ménages.",
+"in_tok": 108,
+"out_tok": 30
+},
+"1455": {
+"text": "Quel pourcentage de terres sous cultures annuelles était couvert par CIPAN en 2010?",
+"in_tok": 101,
+"out_tok": 26
+},
+"1456": {
+"text": "Calculez le nombre total d'emplois atomiques en Auvergne-Rhône-Alpes en 2018.",
+"in_tok": 101,
+"out_tok": 30
+},
+"1457": {
+"text": "Masse en Mtep de la biomasse non méthanisée demandée, qui pourrait être atteinte d'ici 2030",
+"in_tok": 98,
+"out_tok": 30
+},
+"1458": {
+"text": "Synthétisez le développement du prix de vente au litre du diesel (€/l) entre 2015 et 2024.",
+"in_tok": 101,
+"out_tok": 34
+},
+"1460": {
+"text": "Quel est le potentiel total en 2013 hors site 1 (étude SETEC)?",
+"in_tok": 97,
+"out_tok": 23
+},
+"1461": {
+"text": "Quelle signification ont les variables liées au vente de supercarburants ?",
+"in_tok": 96,
+"out_tok": 18
+},
+"1462": {
+"text": "Menge Mt supplémentaire volume disponible Strépète Céréale SMNB 2023",
+"in_tok": 93,
+"out_tok": 23
+},
+"1463": {
+"text": "Quelle était la couverture géographique et démographique des données locales au gaz en France en 2022 ?",
+"in_tok": 100,
+"out_tok": 28
+},
+"1464": {
+"text": "PPE 2019-2028 Réacteurs nucléaires pour la fermeture",
+"in_tok": 89,
+"out_tok": 24
+},
+"1465": {
+"text": "Quel est l'estimé en 2022 du potentiel restant d'énergie hydraulique pour les digues existantes en France ?",
+"in_tok": 104,
+"out_tok": 34
+},
+"1467": {
+"text": "Indiquez les principales formes d'investissements environnementalement responsables réalisés en 2021 par les entreprises industrielles françaises employant 20 ou plus salariés.",
+"in_tok": 121,
+"out_tok": 44
+},
+"1468": {
+"text": "Développez comment l'énergie éolienne, tant terrestre que marine en France, malgré des émissions faibles selon LCA, soulève des problèmes environnementaux, sociaux et de paysage.",
+"in_tok": 115,
+"out_tok": 48
+},
+"1469": {
+"text": "Contribution de l'ACER et du CRE à l'implémentation opérationnelle de la réglementation REMIT",
+"in_tok": 90,
+"out_tok": 27
+},
+"1471": {
+"text": "Identifiez le secteur avec la plus grande différence entre le pourcentage actuel et l'objectif 2030 pour les énergies renouvelables.",
+"in_tok": 103,
+"out_tok": 38
+},
+"1472": {
+"text": "Quels sont les acteurs clés (Gebietskörperschaften, Verwalter, Vereinigungen, Institutionen) qui ont participé à l'évaluation de la mesure « Art. 179 » ?",
+"in_tok": 121,
+"out_tok": 51
+},
+"1476": {
+"text": "Objectifs globaux et sectoriels pour l'énergie renouvelable en France jusqu'en 2023 dans le cadre du programme d'planification énergétique (PPE)",
+"in_tok": 112,
+"out_tok": 42
+},
+"1479": {
+"text": "Calculez le pourcentage d'augmentation des prix de l'énergie en France entre juin 2021 et mars 2023.",
+"in_tok": 105,
+"out_tok": 34
+},
+"1480": {
+"text": "Quel segment de la chaîne de production présente la plus forte concentration géographique, et quel est son indice HHI ?",
+"in_tok": 102,
+"out_tok": 28
+},
+"1481": {
+"text": "Quelle quantité de CO2 gCO2eq/kWh est émise pour l'énergie éolienne onshore en France selon l'analyse du cycle de vie (ACV)?",
+"in_tok": 112,
+"out_tok": 41
+},
+"1482": {
+"text": "Équivalent de 1 Mtep en gigawatt-heures (GWh)",
+"in_tok": 87,
+"out_tok": 19
+},
+"1483": {
+"text": "Procédés thermochimiques pour la conversion de la biomasse lignocellulosique",
+"in_tok": 88,
+"out_tok": 20
+},
+"1485": {
+"text": "Quelles sont les impacts économiques et écologiques de la développement de la autoapprovisionnement photovoltaïque toiture en comparaison des installations solaires sur terrains vagues ?",
+"in_tok": 112,
+"out_tok": 40
+},
+"1487": {
+"text": "Quelle conclusion peut-on tirer de l'évolution de la production d'énergie thermosolaire entre 1990 et 2022 pour la DROM ?",
+"in_tok": 110,
+"out_tok": 39
+},
+"1488": {
+"text": "L'envoi des données sur les réseaux thermiques et cryogéniques est-il prévu selon l'article 179 du LTECV ?",
+"in_tok": 102,
+"out_tok": 33
+},
+"1489": {
+"text": "Quel potentiel technique et économique pour le photovoltaïque à l'usage propre prévoit RTE pour la France jusqu'en 2035 ?",
+"in_tok": 108,
+"out_tok": 34
+},
+"1490": {
+"text": "Décrivez la méthodologie utilisée pour recueillir et analyser le corpus bibliographique sur la biomasse en France jusqu'en 2050.",
+"in_tok": 112,
+"out_tok": 38
+},
+"1491": {
+"text": "Sont les coûts sanitaires liés à la pollution de l'air inclus dans le modèle TiTAN ?",
+"in_tok": 96,
+"out_tok": 26
+},
+"1492": {
+"text": "Résumez l'aspect technologique des cellules photovoltaïques (matériaux utilisés et fonctionnement).",
+"in_tok": 97,
+"out_tok": 28
+},
+"1494": {
+"text": "quelle règlement au Journal officiel de la République française a modifié la méthode de calcul et les modalités de rédaction de l'diagnostic d'performance énergétique en 2021?",
+"in_tok": 121,
+"out_tok": 48
+},
+"1496": {
+"text": "Quels sont les effets de l'énergie nucléaire régionale sur l'emploi et l'économie locale ?",
+"in_tok": 95,
+"out_tok": 27
+},
+"1497": {
+"text": "risques économiques, technologiques, environnementaux et géopolitiques liés au platine en 2020",
+"in_tok": 101,
+"out_tok": 29
+},
+"1499": {
+"text": "Combien de postes directs et indirects existaient-ils en 2013 dans l'industrie biogaz en France?",
+"in_tok": 97,
+"out_tok": 33
+},
+"1500": {
+"text": "Donnez le montant total en milliards d'euros des dépenses en matière d'environnement réalisées en 2021 par les entreprises industrielles françaises employant 20 ou plus travailleurs.",
+"in_tok": 125,
+"out_tok": 48
+},
+"1501": {
+"text": "Quelle est l'estimation de la quantité totale (en tonnes) de biomasse méthanisable pour l'année 2036 selon l'étude de l'ADEME de 2013 ?",
+"in_tok": 117,
+"out_tok": 48
+},
+"1502": {
+"text": "Quelle importance ont les ressources minérales pour la masseuse introduction de l'photovoltaïque ?",
+"in_tok": 95,
+"out_tok": 24
+},
+"1504": {
+"text": "Comparaison de la création de valeur de la chaîne photovoltaïque en France : le downstream de la chaîne de production vs la fabrication de modules",
+"in_tok": 104,
+"out_tok": 34
+},
+"1505": {
+"text": "Méthodes d'observation des grands marchés utilisées par la CRE",
+"in_tok": 88,
+"out_tok": 17
+},
+"1506": {
+"text": "Quelles mesures d'efficacité énergétique ont selon l'enquête Tremi 2020 eu le plus fort impact sur la réduction des émissions de CO₂ ?",
+"in_tok": 115,
+"out_tok": 43
+},
+"1507": {
+"text": "La mise en investissement dans la technologie de production, de stockage et de distribution d'énergie représente-elle une variable du secteur énergétique du modèle technique-économique TiTAN ?",
+"in_tok": 114,
+"out_tok": 43
+},
+"1508": {
+"text": "Sont les surfaces relevées par les vérificateurs DPE généralement supérieures à celles de Fideli pour des maisons strictement couplées ?",
+"in_tok": 106,
+"out_tok": 37
+},
+"1509": {
+"text": "Quelle observation peut-on faire en comparant le nombre d'entrées dans le cadre du JPME entre 2023 et 2024 ?",
+"in_tok": 104,
+"out_tok": 35
+},
+"1511": {
+"text": "Comment l'high charge de coûts énergétiques affecte-t-il les stratégies de transition énergétique dans les ménages à faible revenu en France ?",
+"in_tok": 107,
+"out_tok": 39
+},
+"1513": {
+"text": "Expliquez comment la concentration géographique du consommation énergétique modifie la stratégie financière des entreprises?",
+"in_tok": 99,
+"out_tok": 26
+},
+"1516": {
+"text": "Donnez la part des voitures 100 % électriques en 2028 et en 2018.",
+"in_tok": 103,
+"out_tok": 30
+},
+"1518": {
+"text": "Comparaison des facteurs d'émission entre le charbon et l'huile (kgCO2/kWh)",
+"in_tok": 94,
+"out_tok": 25
+},
+"1519": {
+"text": "Analysez comment l'approche du budget carbone et les hypothèses concernant l'économie d'énergie influencent le chemin de décarbonation prédit par TiTan.",
+"in_tok": 115,
+"out_tok": 41
+},
+"1521": {
+"text": "Nom du fournisseur de l'électricité allemand qui a reçu une carte rouge en 2024 en raison de retards de paiement vers les clients produisant de l'électricité solaire.",
+"in_tok": 111,
+"out_tok": 47
+},
+"1522": {
+"text": "Analyse des limites économiques du modèle TiTAN",
+"in_tok": 83,
+"out_tok": 13
+},
+"1527": {
+"text": "Taux de ménages menacés en Île-de-France : 2022",
+"in_tok": 93,
+"out_tok": 22
+},
+"1528": {
+"text": "Quel pourcentage de la production primaire de plomb utilisé dans la technologie de Perowskit provient de la Chine?",
+"in_tok": 101,
+"out_tok": 29
+},
+"1529": {
+"text": "Quels potentiels gisements de magnétites ont été identifiés ?",
+"in_tok": 87,
+"out_tok": 19
+},
+"1531": {
+"text": "Indiquez le marché mondial le plus important pour l'énergie éolienne offshore et les véhicules électriques.",
+"in_tok": 97,
+"out_tok": 27
+},
+"1532": {
+"text": "Indiquez les différentes sortes de travaux qui ont bénéficié en 2019 au prêt zéro pourcentage écologique (éco-PTZ), ainsi que les économies d'énergie associées en MWh/an.",
+"in_tok": 128,
+"out_tok": 54
+},
+"1533": {
+"text": "Présentez le rôle du Nord-Pas-de-Calais en tant que nœud de transport et de logistique européen et expliquez cela.",
+"in_tok": 106,
+"out_tok": 33
+},
+"1534": {
+"text": "Le modèle TiTAN couvre-t-il les émissions en lien avec les forêts et l'utilisation des terres (UTCATF) ?",
+"in_tok": 104,
+"out_tok": 32
+},
+"1535": {
+"text": "Quel差异百分比存在于1990年和2018年的旅行公里数之间？",
+"in_tok": 98,
+"out_tok": 23
+},
+"1536": {
+"text": "Combien d'emplois sont créés pendant la phase de construction et la mise en œuvre d'une biogasienne de 250 kWe ?",
+"in_tok": 101,
+"out_tok": 35
+},
+"1539": {
+"text": "À partir de combien de PDL et de consommation en MWh la diffusion est-elle bloquée et pour quel type de compétence ?",
+"in_tok": 97,
+"out_tok": 33
+},
+"1541": {
+"text": "En 2024, les importations de GNL en France ont-elles été supérieures aux importations par gazoduc ?",
+"in_tok": 94,
+"out_tok": 31
+},
+"1544": {
+"text": "Quelle est la distinction entre les systèmes de stockage d'électricité prévus pour des durées courtes et ceux conçus pour un stockage sur une période saisonnière en France ?",
+"in_tok": 119,
+"out_tok": 44
+},
+"1545": {
+"text": "Quels facteurs ont influencé les changements dans le consommation d'énergie en Auvergne-Rhône-Alpes en 2023?",
+"in_tok": 102,
+"out_tok": 37
+},
+"1546": {
+"text": "L'augmentation des investissements annuels prévue pour la RTE dans le cadre du TURPE 7 est-elle plus importante que celle prévue pour Enedis ?",
+"in_tok": 105,
+"out_tok": 38
+},
+"1547": {
+"text": "Explique les défis liés à la conciliation entre l'exploitation du gaz naturel et la protection des droits environnementaux en France.",
+"in_tok": 105,
+"out_tok": 32
+},
+"1548": {
+"text": "Comment les systèmes électriques métropolitains et ultramarins diffèrent-ils en ce qui concerne leur mix énergétique et niveau de mutualisation ?",
+"in_tok": 99,
+"out_tok": 36
+},
+"1549": {
+"text": "L'augmentation des prix de l'énergie en France a-t-elle entraîné une transfert massive d'entreprises vers les États-Unis ou la Chine ?",
+"in_tok": 98,
+"out_tok": 40
+},
+"1550": {
+"text": "pourcentage de ménages en situation de vulnérabilité énergétique en France métropolitaine en 2021",
+"in_tok": 96,
+"out_tok": 29
+},
+"1551": {
+"text": "impact environnemental éolien terrestre sur la biodiversité France",
+"in_tok": 85,
+"out_tok": 17
+},
+"1553": {
+"text": "La différence entre les prévisions théoriques et les économies réelles d'énergie est plus marquée pour l'électricité que pour le gaz après l'isolation thermique?",
+"in_tok": 113,
+"out_tok": 41
+},
+"1554": {
+"text": "Identifier les facteurs qui contribuent à la différence entre les économies d'énergie théoriques et réelles après des travaux d'isolation thermique dans les habitations françaises.",
+"in_tok": 111,
+"out_tok": 41
+},
+"1555": {
+"text": "valor total des investissements industriels verts en France en 2021",
+"in_tok": 87,
+"out_tok": 18
+},
+"1556": {
+"text": "L'augmentation du prix des importations de bois-énergie depuis 2013 est-elle due uniquement à l'augmentation des volumes importés ?",
+"in_tok": 98,
+"out_tok": 36
+},
+"1557": {
+"text": "comparaison électricité nucléaire et renouvelables en France année 2024",
+"in_tok": 89,
+"out_tok": 23
+},
+"1558": {
+"text": "exportations líquides électricité France 2024 TWh",
+"in_tok": 87,
+"out_tok": 17
+},
+"1560": {
+"text": "La production d'électricité nucléaire de la région Auvergne-Rhône-Alpes représentait 22% du total national en 2018?",
+"in_tok": 104,
+"out_tok": 38
+},
+"1561": {
+"text": "Quel a été l'impact de la crise énergétique survenue entre 2021 et 2022 sur l'établissement des tarifs réglementés de vente d'électricité en France ?",
+"in_tok": 116,
+"out_tok": 49
+},
+"1562": {
+"text": "Comment comparer les taux de réalisation des objectifs de 2023 entre l'énergie photovoltaïque et l'énergie éolienne marine en France?",
+"in_tok": 105,
+"out_tok": 37
+},
+"1563": {
+"text": "Quels éléments déterminent le choix de ramener en Europe la production de pièces pour panneaux solaires ?",
+"in_tok": 96,
+"out_tok": 26
+},
+"1567": {
+"text": "Examiner les transformations des diverses chaînes d'énergie renouvelable en France au cours des dix dernières années, en mettant en évidence les évolutions divergentes entre la production hydroélectrique et l'énergie éolienne.",
+"in_tok": 113,
+"out_tok": 57
+},
+"1568": {
+"text": "Quelle est la différence d'objectif entre l'utilisation du bois pour le chauffage et l'utilisation du biogaz dans la stratégie énergétique française jusqu'en 2028 ?",
+"in_tok": 104,
+"out_tok": 41
+},
+"1570": {
+"text": "Les secteurs siderurgiques ont-ils rétabli leurs niveaux de production antérieurs à la crise après la baisse des prix de l'énergie en 2023 ?",
+"in_tok": 105,
+"out_tok": 42
+},
+"1571": {
+"text": "nécéssités biomasse non métanisées 2030",
+"in_tok": 83,
+"out_tok": 18
+},
+"1572": {
+"text": "Combien de unités de pompes de chaleur géothermiques ont été vendues en France en 2022?",
+"in_tok": 95,
+"out_tok": 29
+},
+"1574": {
+"text": "Quel est le volume total estimé de production d'énergie à partir de biomasse prévu en 2028, en tenant compte du biogaz et de la bois recyclable, exprimé en TWh ?",
+"in_tok": 116,
+"out_tok": 48
+},
+"1575": {
+"text": "Comment les mesures de protection des données influencent-elles l'analyse des tendances de consommation d'énergie résidentielle en France entre 2018 et 2022 ?",
+"in_tok": 108,
+"out_tok": 46
+},
+"1576": {
+"text": "Quelle porcentagem d'IRIS est exclue pour les données de gaz en raison du limite de 300 points de livraison ?",
+"in_tok": 99,
+"out_tok": 32
+},
+"1577": {
+"text": "comparaison croissance énergies renouvelables France objectifs 2030",
+"in_tok": 87,
+"out_tok": 21
+},
+"1579": {
+"text": "Quels sont les principaux facteurs qui influencent la précision des données sur le consommation d'énergie des réseaux de chauffage et de climatisation en France depuis 2018?",
+"in_tok": 112,
+"out_tok": 45
+},
+"1581": {
+"text": "Les pompes thermiques réduisent-elles moins les émissions de CO₂ que les chaudières individuelles au gaz ?",
+"in_tok": 95,
+"out_tok": 29
+},
+"1582": {
+"text": "L'augmentation de la facture énergétique industrielle en France en 2021 s'explique-t-elle principalement par l'augmentation des prix plutôt que par l'augmentation des volumes consommés ?",
+"in_tok": 103,
+"out_tok": 51
+},
+"1583": {
+"text": "technologies de décarbonisation industrie sidérurgie ciment",
+"in_tok": 85,
+"out_tok": 15
+},
+"1584": {
+"text": "Quelles sont les raisons derrière la baisse du consommation finale d'énergie en France entre 2020 et 2050 ?",
+"in_tok": 101,
+"out_tok": 35
+},
+"1585": {
+"text": "Quelle a été l'évolution du consommation de polysilicium de 2013 à 2019, et quelles innovations technologiques sont responsables de cette diminution ?",
+"in_tok": 112,
+"out_tok": 45
+},
+"1587": {
+"text": "Liste des types de réseaux énergétiques affectés par la publication de données et les seuils de confidentialité associés à leurs informations résidentielles.",
+"in_tok": 105,
+"out_tok": 37
+},
+"1588": {
+"text": "Calculer l'augmentation de la taxe de couverture des réseaux de chaleur entre 2020 et 2021.",
+"in_tok": 95,
+"out_tok": 34
+},
+"1589": {
+"text": "Analyser les facteurs qui influencent la demande de ressources critiques pour les systèmes photovoltaïques jusqu'en 2030.",
+"in_tok": 101,
+"out_tok": 31
+},
+"1592": {
+"text": "Quelle porcentagem des consommateurs résidentiels avait des tarifs réglementés d'électricité en France à la fin de 2024?",
+"in_tok": 103,
+"out_tok": 38
+},
+"1595": {
+"text": "Comparez la consommation énergétique des secteurs métallurgique et chimique dans la région Hauts-de-France en 2019, en pourcentage de la consommation totale nationale de chaque secteur.",
+"in_tok": 116,
+"out_tok": 52
+},
+"1597": {
+"text": "Quelles sont les régions de la France métropolitaine où la précarité énergétique est la plus accentuée, ainsi que les proportions correspondantes ?",
+"in_tok": 104,
+"out_tok": 36
+},
+"1598": {
+"text": "évolution utilisation biogaz France 2012 à 2022",
+"in_tok": 90,
+"out_tok": 19
+},
+"1599": {
+"text": "Quel secteur a enregistré une diminution plus importante de sa production entre 2021 et 2024 : l'industrie siderurgique ou l'industrie des produits chimiques basiques ?",
+"in_tok": 117,
+"out_tok": 51
+},
+"1600": {
+"text": "Compare l'évolution des tarifs de l'électricité entre 2021 et 2024 pour les contrats de basse puissance (C4-C5) et ceux à haute tension (C2-C3).",
+"in_tok": 122,
+"out_tok": 51
+},
+"1603": {
+"text": "Décrire l'impact des conditions météorologiques inhabituelles observées en 2023 sur la consommation et la production d'énergie dans la région Auvergne-Rhône-Alpes.",
+"in_tok": 110,
+"out_tok": 47
+},
+"1605": {
+"text": "Identifiez la demande de projetée en biomasse non traitée en France pour 2030 selon les scénarios énergétiques.",
+"in_tok": 102,
+"out_tok": 33
+},
+"1606": {
+"text": "Comparer les risques de fourniture liés au tellure et au plomb dans les chaînes de production photovoltaïque, et exposer leurs principales origines.",
+"in_tok": 108,
+"out_tok": 37
+},
+"1607": {
+"text": "Quel est l'objectif de la France en termes d'énergies renouvelables jusqu'en 2030 et dans quel cadre stratégique il se situe?",
+"in_tok": 103,
+"out_tok": 40
+},
+"1609": {
+"text": "Quelle était la proportion des consommateurs domestiques couverts par les tarifs réglementés de vente d'électricité à la fin de l'année 2024 ?",
+"in_tok": 108,
+"out_tok": 41
+},
+"1611": {
+"text": "différence emissions polycristallin silicium France Chine kgCO2eq/kg",
+"in_tok": 86,
+"out_tok": 21
+},
+"1612": {
+"text": "Décrire les actions nécessaires pour renforcer la gouvernance du dispositif de l'article 179 en fonction des retours d’expérience des acteurs impliqués",
+"in_tok": 109,
+"out_tok": 38
+},
+"1613": {
+"text": "Quels sont les différences environnementales entre l'utilisation de la biomasse agricole et forestière en France jusqu'en 2050?",
+"in_tok": 105,
+"out_tok": 34
+},
+"1614": {
+"text": "Décrire de quel manière les différentes sources énergétiques démontrent de la synergie dans le cadre du système électrique français, selon l’analyse réalisée par le modèle TiTAN.",
+"in_tok": 110,
+"out_tok": 42
+},
+"1616": {
+"text": "Lister les défis techniques identifiés dans la mise en œuvre de l'article 179 et leurs impacts sur la qualité des données énergétiques",
+"in_tok": 100,
+"out_tok": 35
+},
+"1618": {
+"text": "Les renouvellements énergétiques mondiaux permettent-ils des réductions plus significatives d'émissions de CO₂ que des travaux isolés ?",
+"in_tok": 97,
+"out_tok": 37
+},
+"1619": {
+"text": "Liste des catégories d'acteurs impliqués dans le dispositif de l'article 179 et leurs domaines d'intervention respectifs.",
+"in_tok": 101,
+"out_tok": 35
+},
+"1621": {
+"text": "Papel das TRVE na estabilidade dos preços da electricidade França 2023",
+"in_tok": 92,
+"out_tok": 22
+},
+"1623": {
+"text": "Pourquoi les tarifs réglementés sont-ils perçus comme plus stables que les offres des fournisseurs alternatifs, même avec l'élimination progressive du ARENH?",
+"in_tok": 110,
+"out_tok": 42
+},
+"1624": {
+"text": "Lister les aides gouvernementales mentionnées pour atténuer l'augmentation des prix de l'énergie entre 2021 et 2024, avec leurs domaines d'application respectifs.",
+"in_tok": 117,
+"out_tok": 48
+},
+"1625": {
+"text": "Quels sont les sept postes de renouvellement énergétique identifiés dans l'étude Tremi 2020 ?",
+"in_tok": 96,
+"out_tok": 31
+},
+"1626": {
+"text": "Quels métaux ou minéraux sont essentiels pour le développement des technologies photovoltaïques décrites dans le texte, et où se trouvent leurs principales sources de fourniture ?",
+"in_tok": 114,
+"out_tok": 41
+},
+"1627": {
+"text": "comparaison emploi pompes à chaleur et secteur bois dans le secteur des énergies renouvelables en France",
+"in_tok": 94,
+"out_tok": 28
+},
+"1628": {
+"text": "Est-ce que les échanges internationaux d'électricité contribuent à la stabilité de la réseau sans toujours nécessiter de nouveaux renforts aux lignes ?",
+"in_tok": 105,
+"out_tok": 37
+},
+"1630": {
+"text": "Décrivez le rôle de la chaîne nucléaire dans la dynamique économique et sociale des régions Auvergne-Rhône-Alpes et Normandie.",
+"in_tok": 105,
+"out_tok": 39
+},
+"1631": {
+"text": "Quel impact a l'implémentation de la RE 2020 eu sur la mesure des émissions de CO₂ dans les réseaux de chauffage et de climatisation en France ?",
+"in_tok": 108,
+"out_tok": 43
+},
+"1632": {
+"text": "Examiner les éléments qui ont favorisé le rapide croissance de la production d'énergie solaire photovoltaïque en France à partir de 2009.",
+"in_tok": 103,
+"out_tok": 36
+},
+"1633": {
+"text": "Quels sont les impacts environnementaux et sociaux liés à la production de cuivre et d'aluminium, et comment la recyclage peut-il atténuer ces effets ?",
+"in_tok": 109,
+"out_tok": 39
+},
+"1634": {
+"text": "Quelle est la raison approximative entre l'investissement moyen des grands établissements et celui des petits établissements en 2021?",
+"in_tok": 104,
+"out_tok": 36
+},
+"1635": {
+"text": "Calcule la part en pourcentage de la production photovoltaïque autoconsommée par rapport à la production totale dans la métropole pour l'année 2022.",
+"in_tok": 106,
+"out_tok": 41
+},
+"1637": {
+"text": "Examine comment les consultations publiques et les audiences ont contribué à l'élaboration des décisions prises par la CRE en 2024.",
+"in_tok": 102,
+"out_tok": 35
+},
+"1639": {
+"text": "investissements réduction consommation énergie énergies propres questions prioritaires secteur industriel 2021",
+"in_tok": 91,
+"out_tok": 28
+},
+"1642": {
+"text": "Quels sont les différences entre les accumulations de hydrogène naturel captif et le hydrogène dissous dans les aquifères en termes de potentiel d'exploitation ?",
+"in_tok": 113,
+"out_tok": 43
+},
+"1643": {
+"text": "Quel a été la valeur totale, en 2021, des études dédiées à la préparation des investissements en matière de protection de l'environnement ?",
+"in_tok": 102,
+"out_tok": 41
+},
+"1645": {
+"text": "L'augmentation de la facture énergétique de l'industrie française entre 2019 et 2022 est-elle principalement attribuable à l'augmentation des prix de l'énergie plutôt qu'au volume de consommation ?",
+"in_tok": 114,
+"out_tok": 59
+},
+"1646": {
+"text": "évolution du marché gazier selon la PPE versus stratégie industrielle 2020-2030",
+"in_tok": 93,
+"out_tok": 24
+},
+"1648": {
+"text": "Quels éléments justifient la maintenance des TRVE comme référence tarifaire, malgré les changements annoncés jusqu'en 2026 ?",
+"in_tok": 104,
+"out_tok": 34
+},
+"1649": {
+"text": "Évaluer l'impact de l'intégration des données définitives relatives aux certificats d'économies d'énergie sur les estimations du volume de domiciles ayant bénéficié d'aides et des gains énergétiques réalisés en 2019.",
+"in_tok": 128,
+"out_tok": 63
+},
+"1650": {
+"text": "investissement éolien marin RTE millions d'euros",
+"in_tok": 79,
+"out_tok": 12
+},
+"1651": {
+"text": "L'augmentation de la dépendance à l'égard de matériaux comme le cuivre et le rutènium dans les réseaux intelligents augmente-t-elle les risques d'approvisionnement en raison de leur concentration géographique ?",
+"in_tok": 110,
+"out_tok": 57
+},
+"1652": {
+"text": "Comparer les éléments qui intensifient la vulnérabilité énergétique dans les zones rurales et dans les zones urbaines en France en 2021.",
+"in_tok": 104,
+"out_tok": 37
+},
+"1653": {
+"text": "L'élimination progressive de l'option Base pour les puissances de 9 à 15 kVA a-t-elle commencé en février 2025?",
+"in_tok": 102,
+"out_tok": 39
+},
+"1654": {
+"text": "Comparaison des autorisations de fourniture de gaz entre grands acteurs pour différents types de clients",
+"in_tok": 91,
+"out_tok": 20
+},
+"1655": {
+"text": "À températures supérieures à 200 °C, quel type de réaction se produit pendant la migration du H₂ ?",
+"in_tok": 98,
+"out_tok": 30
+},
+"1656": {
+"text": "La taxe de lien aux réseaux de chaleur en France est inférieure à celle de autres pays européens?",
+"in_tok": 90,
+"out_tok": 27
+},
+"1657": {
+"text": "Comparez le potentiel hydroélectrique des sites vierges et des limites existantes en MW et en GWh/an.",
+"in_tok": 98,
+"out_tok": 28
+},
+"1659": {
+"text": "Explique comment les travaux d'isolation thermique depuis 2020 ont réduit la consommation de gaz et pourquoi ces économies réelles diffèrent des prévisions théoriques.",
+"in_tok": 115,
+"out_tok": 44
+},
+"1660": {
+"text": "Analyse de l'impact des TRV et de la fin programmée du ARENH sur la stabilité des prix et la protection des consommateurs en France.",
+"in_tok": 103,
+"out_tok": 37
+},
+"1661": {
+"text": "Quelles sont les préoccupations concernant la disponibilité des terres rares, en considérant la demande pour l'énergie éolique et les véhicules électriques ?",
+"in_tok": 104,
+"out_tok": 41
+},
+"1662": {
+"text": "Comparaison des volumes et usages : bois scié vs bois pour l'énergie dans la chaîne forestière boiséenne en France",
+"in_tok": 98,
+"out_tok": 30
+},
+"1663": {
+"text": "Analyser les facteurs déterminants du stockage saisonnier d'hydrogène en France.",
+"in_tok": 94,
+"out_tok": 22
+},
+"1664": {
+"text": "Prix hors TVA Diesel routier 2024 (€/l)",
+"in_tok": 90,
+"out_tok": 19
+},
+"1665": {
+"text": "Quel est l'année d'atteinte du potentiel maximum du récurso \"maïs\" en Bretagne?",
+"in_tok": 96,
+"out_tok": 27
+},
+"1668": {
+"text": "Est-ce que le secteur des aliments et boissons a réalisé la dépense antipollution la plus importante en France en 2021 ?",
+"in_tok": 102,
+"out_tok": 34
+},
+"1669": {
+"text": "Quelles pourcentages de municipalités et de population ont été couverts chaque année par les opérateurs d'électricité de 2018 à 2022 ?",
+"in_tok": 108,
+"out_tok": 41
+},
+"1670": {
+"text": "Synthétisez l'impact environnemental de la grande distribution.",
+"in_tok": 83,
+"out_tok": 17
+},
+"1673": {
+"text": "Liste des secteurs industriels en France qui consomment le plus d'énergie selon les données de 2022.",
+"in_tok": 97,
+"out_tok": 29
+},
+"1675": {
+"text": "Comparaison de la réduction moyenne de CO₂ en kgCO₂eq : maisons plus grandes de 150 m² vs maisons plus petites de 70 m²",
+"in_tok": 107,
+"out_tok": 40
+},
+"1676": {
+"text": "Quelle est la différence entre la diffusion des données dans les réseaux pour les entreprises et pour le secteur résidentiel en 2020 ?",
+"in_tok": 103,
+"out_tok": 34
+},
+"1677": {
+"text": "Quel est le significado de la variable PARTR?",
+"in_tok": 80,
+"out_tok": 13
+},
+"1679": {
+"text": "Région de France produisant le plus de déchets par habitant",
+"in_tok": 85,
+"out_tok": 18
+},
+"1680": {
+"text": "Quels sont les principaux types de biomasse agricole identifiés et comment leur contribution change-t-elle期间从2016年至2028年？",
+"in_tok": 106,
+"out_tok": 38
+},
+"1681": {
+"text": "Indique la quantité en TWh de la meta d'économie d'énergie fixée par la CEE pour le périmètre 2006-2010.",
+"in_tok": 105,
+"out_tok": 41
+},
+"1682": {
+"text": "Quelles sont les principales sources de pollution des eaux superficielles dans la bassin Artois-Picardie?",
+"in_tok": 98,
+"out_tok": 27
+},
+"1684": {
+"text": "Liste des variables CONSO, PDL, INDQUAL et THERMOR avec leur signification.",
+"in_tok": 92,
+"out_tok": 23
+},
+"1687": {
+"text": "Indiquez la taxe de émission du parc éolien marin français en gCO₂ eq/kWh.",
+"in_tok": 94,
+"out_tok": 25
+},
+"1688": {
+"text": "Indique le processus le plus utilisé dans la production du titane.",
+"in_tok": 83,
+"out_tok": 16
+},
+"1689": {
+"text": "Identifiez les chaînes énergétiques couvertes, puis indiquez pour chacune la période de disponibilité des données dans le DROM.",
+"in_tok": 98,
+"out_tok": 36
+},
+"1691": {
+"text": "Quels travaux d'isolation permettent une réduction la plus significative de la consommation d'électricité?",
+"in_tok": 95,
+"out_tok": 28
+},
+"1694": {
+"text": "Quels sont les symboles chimiques des nutriments qui composent les résidus forestiers?",
+"in_tok": 96,
+"out_tok": 24
+},
+"1695": {
+"text": "Analyse des risques environnementaux liés à une mobilisation accrue de la biomasse forestière et les mesures proposées pour les atténuer.",
+"in_tok": 103,
+"out_tok": 35
+},
+"1696": {
+"text": "Quels sont les instructions pour réaliser le procédé de désensibilisation des données.",
+"in_tok": 87,
+"out_tok": 21
+},
+"1697": {
+"text": "Indique la puissance du moteur électrique en kW des nouvelles générations de véhicules électriques du PSA Groupe.",
+"in_tok": 96,
+"out_tok": 27
+},
+"1700": {
+"text": "Quels sont les principaux secteurs responsables de la pollution lumineuse dans le Pas-de-Calais en 2012?",
+"in_tok": 96,
+"out_tok": 30
+},
+"1701": {
+"text": "Liste des indicateurs macroéconomiques mentionnés dans la PPE pour l'année 2016 en France.",
+"in_tok": 98,
+"out_tok": 28
+},
+"1703": {
+"text": "Quais são les fournisseurs d'énergie qui ont reçu un carton rouge du médiateur national de l'énergie en 2024 ?",
+"in_tok": 100,
+"out_tok": 35
+},
+"1704": {
+"text": "Indique les régions dont l'évolution de la production d'énergie solaire thermique est étudiée.",
+"in_tok": 93,
+"out_tok": 25
+},
+"1705": {
+"text": "Le coût marginal en €/MWh des réacteurs nucléaires",
+"in_tok": 84,
+"out_tok": 16
+},
+"1706": {
+"text": "Analyse l'impact des travaux d'isolation thermique sur la consommation d'électricité et de gaz en France entre 2018 et 2023.",
+"in_tok": 110,
+"out_tok": 42
+},
+"1707": {
+"text": "Comment les conditions climatiques et le niveau de vie des foyers influencent-ils l'efficacité des rénovations thermiques pour réduire la consommation d'énergie ?",
+"in_tok": 106,
+"out_tok": 44
+},
+"1708": {
+"text": "Explique comme l'analyse de l'Insee en 2021 considère les domiciles plus riches dont le TEE dépasse le seuil de 9,2%.",
+"in_tok": 108,
+"out_tok": 41
+},
+"1710": {
+"text": "Quelle est la relation entre la quantité d'aluminium nécessaire en kg par m2 pour un module photovoltaïque au sol et celui monté sur toit ?",
+"in_tok": 113,
+"out_tok": 36
+},
+"1712": {
+"text": "Indique les mesures prévues par l'État pour la mise en œuvre des zones à faibles émissions (ZFE).",
+"in_tok": 94,
+"out_tok": 30
+},
+"1714": {
+"text": "Énoncer le facteur d'émission d'énergie nucléaire en gCO2/kWh publié par l'IPCC.",
+"in_tok": 92,
+"out_tok": 29
+},
+"1715": {
+"text": "Les externalités non climatiques, comme la santé ou la pollution, sont-elles valorisées dans le modèle technoéconomique d'optimisation du système énergétique français TiTAN ?",
+"in_tok": 108,
+"out_tok": 42
+},
+"1716": {
+"text": "Quelles sources d'énergie renouvelable produisent exclusivement de l'électricité?",
+"in_tok": 86,
+"out_tok": 22
+},
+"1717": {
+"text": "Quel est le montant maximal des investissements estimés, en euros, nécessaires à la production locale de lingots, wafers, cellules et montage ?",
+"in_tok": 103,
+"out_tok": 37
+},
+"1721": {
+"text": "Quelle est la porcentagem de réduction des residus industriels dans le Nord-Pas-de-Calais entre 2011 et 2012?",
+"in_tok": 105,
+"out_tok": 37
+},
+"1722": {
+"text": "Indiquez le limite de confidentialité en MWh pour les données résidentielles.",
+"in_tok": 88,
+"out_tok": 20
+},
+"1723": {
+"text": "Production d'énergie renouvelable en France en 2022 : déchets domestiques contre biogaz",
+"in_tok": 96,
+"out_tok": 27
+},
+"1724": {
+"text": "Kseniya Khromova est-elle nommée coprésidente du comité de supervision REMIT de l'ACER?",
+"in_tok": 95,
+"out_tok": 29
+},
+"1726": {
+"text": "Le fournisseur EDF a-t-il été accusé d'avoir mal évalué les mensualités d'une consommatrice qui a changé de fournisseur de gaz ?",
+"in_tok": 102,
+"out_tok": 39
+},
+"1727": {
+"text": "Quel est l'objectif en TWh d'économie d'énergie défini par la CEE pour la période 2015-2017 par le cumac?",
+"in_tok": 103,
+"out_tok": 41
+},
+"1728": {
+"text": "Différences : aire registrée des maisons jointes DPE : France",
+"in_tok": 87,
+"out_tok": 18
+},
+"1729": {
+"text": "Explique comment les composants climat, revenu et constructions influencent les taux régionaux de vulnérabilité énergétique en France en 2022.",
+"in_tok": 107,
+"out_tok": 38
+},
+"1730": {
+"text": "Quelle est l'aire avec la plus forte intensité d'énergie selon l'Insee?",
+"in_tok": 87,
+"out_tok": 22
+},
+"1732": {
+"text": "Pourcentage d'études qui montrent des effets négatifs des digestats sur la microflora",
+"in_tok": 89,
+"out_tok": 24
+},
+"1733": {
+"text": "Liste des différents types de capitaux définis dans TiTAN.",
+"in_tok": 86,
+"out_tok": 16
+},
+"1734": {
+"text": "Comparaison de la diffusion de données de consommation d'énergie : Enedis/GRDF vs Agence ORE",
+"in_tok": 92,
+"out_tok": 26
+},
+"1735": {
+"text": "L'énergie provenant de la combustion de biomasse solide représentait plus de 50% du chauffage renouvelable produit en France en 2017?",
+"in_tok": 107,
+"out_tok": 39
+},
+"1736": {
+"text": "Potentiel hydroélectrique des lieux vierges et des limites existantes (MW et GWh/an)",
+"in_tok": 95,
+"out_tok": 26
+},
+"1738": {
+"text": "Énumère les stratégies que la EDF utilise pour renforcer sa sécurité d'approvisionnement.",
+"in_tok": 92,
+"out_tok": 23
+},
+"1739": {
+"text": "Quelles activités sont incluses dans le secteur énergie du modèle technoéconomique TiTAN ?",
+"in_tok": 94,
+"out_tok": 22
+},
+"1740": {
+"text": "Comparaison du potentiel résiduel en France des sites virgens : 2013 vs 2022",
+"in_tok": 94,
+"out_tok": 27
+},
+"1741": {
+"text": "pressions sur les eaux superficielles en Artois-Picardie",
+"in_tok": 87,
+"out_tok": 18
+},
+"1743": {
+"text": "Identifiez les éléments qui positionnent l'écoconception comme une levier stratégique dans la réduction de la vulnérabilité de la France aux interruptions du approvisionnement en semi-conducteurs.",
+"in_tok": 111,
+"out_tok": 46
+},
+"1744": {
+"text": "Le rapport de 2024 du Médiateur national de l'énergie mentionne-t-il que les litiges de consommation représentent 35% des réclamations ?",
+"in_tok": 105,
+"out_tok": 42
+},
+"1746": {
+"text": "Indique ce qui influence fortement l'acceptabilité sociale du hydrogène.",
+"in_tok": 89,
+"out_tok": 18
+},
+"1748": {
+"text": "Quantité en TWh des importations de bois-énergie en France pour 2022",
+"in_tok": 92,
+"out_tok": 21
+},
+"1749": {
+"text": "Le projet Phoenix est-il aligné avec la stratégie d'énergie de stockage initiée en France ?",
+"in_tok": 91,
+"out_tok": 22
+},
+"1750": {
+"text": "Indique les facteurs qui expliquent la diminution des efluents industriels d'eau entre 2005 et 2012 Nord-Pas-de-Calais.",
+"in_tok": 108,
+"out_tok": 41
+},
+"1751": {
+"text": "Évolution du consommation d'énergie pour des habitations soumises à des travaux d'isolation thermique en France期间2018-2023",
+"in_tok": 105,
+"out_tok": 39
+},
+"1752": {
+"text": "Comparez les économies de CO2 médias (en kgCO2eq par habitation) entre les bombes de chaleur et les systèmes híbridos.",
+"in_tok": 103,
+"out_tok": 37
+},
+"1753": {
+"text": "Liste des différentes pourcentages de correspondance selon Fideli 2022.",
+"in_tok": 90,
+"out_tok": 21
+},
+"1755": {
+"text": "Quels sont les trois types de prix auxquels évolue le prix de l'électricité pour les ménages en France?",
+"in_tok": 103,
+"out_tok": 30
+},
+"1756": {
+"text": "Liste os principais atores envolvidos na coleta e utilização dos dados energéticos, tais como os gestores de redes, as coletividades e a CRE.",
+"in_tok": 110,
+"out_tok": 42
+},
+"1758": {
+"text": "Comment les équivalences énergétiques permettent-elles de comparer différentes sources d'énergie renouvelable sur une base commune ?",
+"in_tok": 93,
+"out_tok": 31
+},
+"1759": {
+"text": "Quel est le CAPEX estimé en 2030 pour un camion lourd à hydrogène selon le modèle TiTAN?",
+"in_tok": 102,
+"out_tok": 33
+},
+"1761": {
+"text": "Analyse des facteurs économiques qui rendent la bois-énergie un secteur important en France en 2022, en tenant compte des dépenses et du plan du commerce extérieur.",
+"in_tok": 119,
+"out_tok": 42
+},
+"1762": {
+"text": "Liste des types de travaux d'isolation thermique réalisés, ainsi que les aides financières mobilisées par les familles.",
+"in_tok": 101,
+"out_tok": 31
+},
+"1763": {
+"text": "Quelle était la proportion des surfaces en cultures annuelles couvertes par le CIPAN en 2010 ?",
+"in_tok": 97,
+"out_tok": 27
+},
+"1764": {
+"text": "Calculez le total d'emplois nucléaires en Auvergne-Rhône-Alpes en 2018.",
+"in_tok": 96,
+"out_tok": 30
+},
+"1765": {
+"text": "Quantité en Mtep de la demande de biomasse non glycéridifiée qui pourrait être atteinte en 2030",
+"in_tok": 96,
+"out_tok": 29
+},
+"1766": {
+"text": "Synthétiser l'évolution du prix du diesel avec TVA (€/l) entre 2015 et 2024.",
+"in_tok": 104,
+"out_tok": 33
+},
+"1768": {
+"text": "Quel était le potentiel total en 2013 hors site 1 (étude SETEC)?",
+"in_tok": 92,
+"out_tok": 23
+},
+"1769": {
+"text": "Quel est le significado des variables associées aux ventes de gasoil super?",
+"in_tok": 87,
+"out_tok": 19
+},
+"1770": {
+"text": "Quantité Mt volume adicional disponible paillis céréaliers SMNB 2023",
+"in_tok": 87,
+"out_tok": 21
+},
+"1771": {
+"text": "Quelle était la porcentagem de couverture géographique et démographique des données locaux du gaz en France en 2022?",
+"in_tok": 102,
+"out_tok": 33
+},
+"1772": {
+"text": "PPE 2019-2028 réacteurs nucléaires à fermer",
+"in_tok": 89,
+"out_tok": 22
+},
+"1773": {
+"text": "Quel est le potentiel hydroélectrique résiduel estimé en 2022 pour les déversoirs existants en France?",
+"in_tok": 99,
+"out_tok": 33
+},
+"1775": {
+"text": "Liste des principaux types d'investissements antipollution réalisés par les établissements industriels français comptant 20 employés ou plus en 2021.",
+"in_tok": 110,
+"out_tok": 43
+},
+"1776": {
+"text": "Développez comment, malgré des émissions faibles selon l'ACV, l'énergie éolienne terrestre et offshore en France soulève des questions environnementales, sociales et paysagères.",
+"in_tok": 113,
+"out_tok": 46
+},
+"1777": {
+"text": "Contribution de l'ACER et de la CRE à l'implémentation opérationnelle du règlement REMIT",
+"in_tok": 88,
+"out_tok": 27
+},
+"1779": {
+"text": "Identifiez le secteur avec la plus grande différence entre la participation actuelle et la cible 2030 en renouvelables.",
+"in_tok": 95,
+"out_tok": 32
+},
+"1780": {
+"text": "Quels sont les acteurs clés (communautés, gestionnaires, associations, institutions) qui ont participé à l'évaluation du dispositif \"article 179\" ?",
+"in_tok": 109,
+"out_tok": 41
+},
+"1784": {
+"text": "Objectifs globaux et par secteur pour les énergies renouvelables en France jusqu'en 2023 dans le cadre du Plan de programmation énergétique (PPE)",
+"in_tok": 109,
+"out_tok": 42
+},
+"1787": {
+"text": "Calculer l'augmentation percentuelle des prix de l'énergie en France entre juin 2021 et mars 2023.",
+"in_tok": 101,
+"out_tok": 32
+},
+"1788": {
+"text": "Quel segmente de la chaîne de production présente la plus grande concentration géographique, et quel est son indice HHI ?",
+"in_tok": 96,
+"out_tok": 29
+},
+"1789": {
+"text": "Quelle quantité de CO2 en gCO2eq/kWh est émise pour l'énergie éolienne terrestre en France selon l'analyse du cycle de vie (ACV)?",
+"in_tok": 108,
+"out_tok": 43
+},
+"1790": {
+"text": "Équivalence de 1 Mtep en gigawatts-heure (GWh)",
+"in_tok": 87,
+"out_tok": 19
+},
+"1791": {
+"text": "Vias thermochimiques de conversion de biomasse lignocellulosique",
+"in_tok": 88,
+"out_tok": 18
+},
+"1793": {
+"text": "Quels sont les impacts économiques et environnementaux du développement de l'autoconsommation photovoltaïque sur toits en comparaison avec les usines solaires sur sol ?",
+"in_tok": 108,
+"out_tok": 40
+},
+"1795": {
+"text": "Quelle conclusion peut-on tirer de l'évolution de la production d'énergie solaire thermique entre 1990 et 2022 pour les DROM ?",
+"in_tok": 105,
+"out_tok": 39
+},
+"1796": {
+"text": "La transmission des données concernant les réseaux de chaleur et de froid est-elle prévue à l'article 179 de la LTECV ?",
+"in_tok": 96,
+"out_tok": 35
+},
+"1797": {
+"text": "Quel est le potentiel technique-économique de la photovoltaïque en autoconsommation estimé par la RTE pour l'horizon 2035 en France?",
+"in_tok": 106,
+"out_tok": 40
+},
+"1798": {
+"text": "Décrivez la méthodologie utilisée pour constituer et analyser le corpus bibliographique sur la biomasse en France à l'horizon 2050.",
+"in_tok": 106,
+"out_tok": 39
+},
+"1799": {
+"text": "Les coûts de santé liés à la pollution de l'air sont-ils inclus dans le modèle TiTAN ?",
+"in_tok": 91,
+"out_tok": 27
+},
+"1800": {
+"text": "Résumez l'aspect technologique des cellules photovoltaïques (matériaux utilisés et processus de fonctionnement).",
+"in_tok": 94,
+"out_tok": 31
+},
+"1802": {
+"text": "Quel décret du Journal officiel de la République française a modifié en 2021 le méthodologie de calcul et les modalités d'établissement du diagnostic de performance énergétique ?",
+"in_tok": 116,
+"out_tok": 46
+},
+"1804": {
+"text": "Quels sont les effets de l'énergie nucléaire régionale sur l'emploi et l'économie locale ?",
+"in_tok": 90,
+"out_tok": 27
+},
+"1805": {
+"text": "risques économiques, technologiques, environnementaux et géopolitiques relatifs au platine en 2020",
+"in_tok": 97,
+"out_tok": 29
+},
+"1807": {
+"text": "Combien d'emplois directs et indirects comptait le secteur de la méthanisation en France en 2013?",
+"in_tok": 99,
+"out_tok": 30
+},
+"1808": {
+"text": "Fournissez la valeur totale en milliards d'euros destinée aux dépenses environnementales en 2021 par les établissements industriels français comptant 20 employés ou plus.",
+"in_tok": 114,
+"out_tok": 48
+},
+"1809": {
+"text": "Quelle est la quantité totale (en tonnes) de biomasse méthanisable estimée pour l'année 2036 selon l'étude ADEME 2013 ?",
+"in_tok": 112,
+"out_tok": 43
+},
+"1810": {
+"text": "Quels sont les défis des ressources minières dans la mise en place à grande échelle de l'énergie photovoltaïque ?",
+"in_tok": 95,
+"out_tok": 31
+},
+"1812": {
+"text": "Comparaison de la valeur ajoutée de la chaîne photovoltaïque en France : la partie finale de la chaîne avec production versus fabrication de modules",
+"in_tok": 100,
+"out_tok": 34
+},
+"1813": {
+"text": "Méthodes de surveillance des marchés aux produits utilisées par la CRE",
+"in_tok": 85,
+"out_tok": 17
+},
+"1814": {
+"text": "Quels sont les gestes d'énergie avec le plus grand impact sur la réduction des émissions de CO₂ selon l'enquête Tremi 2020 ?",
+"in_tok": 107,
+"out_tok": 38
+},
+"1815": {
+"text": "L'investissement dans les technologies de production, d'armazenamento et de distribution d'énergie constitue une variable du secteur d'énergie du modèle technoéconomic TiTAN?",
+"in_tok": 109,
+"out_tok": 41
+},
+"1816": {
+"text": "Les superfíciesregistrées par les évaluateurs DPE sont généralement supérieures à celles de Fideli pour les maisons strictement empaillées ?",
+"in_tok": 103,
+"out_tok": 39
+},
+"1817": {
+"text": "Quelques observations ont été faites au comparaison du nombre d'instaurations relatives à la JPME entre 2023 et 2024?",
+"in_tok": 101,
+"out_tok": 37
+},
+"1819": {
+"text": "Comment l'haute taxe d'effort énergétique des ménages de bas revenus influence-t-elle les stratégies de transition énergétique en France ?",
+"in_tok": 101,
+"out_tok": 38
+},
+"1821": {
+"text": "Explique comment la concentration géographique du consommation d'énergie modifie la stratégie financière des entreprises?",
+"in_tok": 92,
+"out_tok": 25
+},
+"1824": {
+"text": "Dê à participation des voitures 100 % électriques en 2028 et en 2018.",
+"in_tok": 98,
+"out_tok": 30
+},
+"1826": {
+"text": "Comparaison des facteurs d'émission en consommation entre charbon et pétrole (kgCO2/kWh)",
+"in_tok": 95,
+"out_tok": 27
+},
+"1827": {
+"text": "Analyse de la manière dont l'approche du budget carbone et les hypothèses de sobriété énergétique influencent la trajectoire de décarbonisation prévue par TiTan.",
+"in_tok": 112,
+"out_tok": 43
+},
+"1829": {
+"text": "Nom du fournisseur d'électricité français qui a reçu un carton jaune en 2024 pour impayés de clients producteurs d'électricité photovoltaïque",
+"in_tok": 111,
+"out_tok": 41
+},
+"1830": {
+"text": "Analyse des limitations économiques du modèle TiTAN",
+"in_tok": 83,
+"out_tok": 13
+},
+"1835": {
+"text": "pourcentage de familles vulnérables en Île-de-France : 2022",
+"in_tok": 90,
+"out_tok": 22
+},
+"1836": {
+"text": "Quelle est la proportion de la production primaire de plomb, utilisée dans la technologie des perovskites, qui provient de la Chine ?",
+"in_tok": 99,
+"out_tok": 35
+},
+"1837": {
+"text": "Quels sont les dépôts potentiels de magnétites qui ont été identifiés ?",
+"in_tok": 89,
+"out_tok": 22
+},
+"1839": {
+"text": "Indique le principal marché mondial pour l'énergie éolienne offshore et les véhicules électriques.",
+"in_tok": 88,
+"out_tok": 24
+},
+"1840": {
+"text": "Liste des différents types de travaux qui ont bénéficié de l'emprunt éco à taux zéro (éco-PTZ) ainsi que les économies d'énergie associées en MWh/an pour l'année 2019.",
+"in_tok": 124,
+"out_tok": 58
+},
+"1841": {
+"text": "Présentez et expliquez le rôle du Nord-Pas-de-Calais en tant que nœud européen du transport et de la logistique.",
+"in_tok": 98,
+"out_tok": 33
+},
+"1842": {
+"text": "Le modèle TiTAN couvre les émissions liées aux forêts et au usage des terres (UTCATF)?",
+"in_tok": 95,
+"out_tok": 28
+},
+"1843": {
+"text": "Quelle est la différence en pourcentage de passagers-kilomètres entre 1990 et 2018?",
+"in_tok": 95,
+"out_tok": 29
+},
+"1844": {
+"text": "Quel est le nombre d'emplois générés par une unité de méthanisation de 250 kWe en phase de construction et d'exploitation ?",
+"in_tok": 104,
+"out_tok": 37
+},
+"1847": {
+"text": "A partir de combien de PDL et de consommation en MWh la distribution est-elle bloquée et pour quel type de professionnel ?",
+"in_tok": 96,
+"out_tok": 32
+}
+}
