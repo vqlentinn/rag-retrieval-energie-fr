@@ -8,6 +8,8 @@ Valentin Proux & Constantin Beraud. Projet de recherche de l'UE16 *Traitement Au
 
 ---
 
+**État :** projet terminé (UE16 TAL, 2026) : note de recherche et notebook reproductible.
+
 ## Résumé
 
 La qualité d'un système de RAG dépend d'abord de son étape de recherche. Nous comparons une quinzaine de systèmes de recherche, lexicaux (TF-IDF, BM25), denses (e5, BGE-M3, Solon), hybrides, avec reranker ou avec réécriture de la requête par un LLM local, sur [ViDoRe v3 Energy](https://hf.co/datasets/vidore/vidore_v3_energy) : 2 225 pages de rapports publics et 308 requêtes posées en 6 langues. Le protocole est rigoureux : séparation dev/test sans fuite entre langues, intervalles bootstrap, tests appariés corrigés, robustesse sur 20 séparations.
